@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-01",
+  "cities": 7,
+  "universities": 24,
+  "programs": 222,
+  "faculties": 133,
+  "dormitory_records": 48,
+  "club_records": 93,
+  "faq": 105,
+  "source_links": 153,
+  "dated_tuition_entries": 45,
+  "historical_threshold_program_entries": 71,
+  "distinct_historical_thresholds": 56,
+  "pytest": {
+    "passed": 380,
+    "warning_count": 1,
+    "seconds": 9.67,
+    "runner": "normal pytest; no socket workaround"
+  },
+  "python_browser_parity": {
+    "passed": 44,
+    "chat_turns": 28,
+    "forecast_cases": 16
+  },
+  "render_checks": {
+    "passed": 68,
+    "languages": [
+      "ru",
+      "kk"
+    ]
+  },
+  "browser": {
+    "page_checks": 170,
+    "passed": true,
+    "functional_checks": 12,
+    "functional_passed": true,
+    "origin": "http://127.0.0.1:8765"
+  },
+  "intent_model": {
+    "classes": 36,
+    "new_catalog_rule_intents": 4,
+    "unchanged": true
+  },
+  "limitations": [
+    "Historical cutoffs are observations from 2024/2025, not admission eligibility minima.",
+    "One observed cutoff uses an explicitly assumed sigma=12 scenario; no institution-specific probability calibration.",
+    "No university borrows AIU facts or forecasts.",
+    "Undated or unavailable tuition and dormitory prices remain null.",
+    "Quoted price years, entry cohorts, nationality and credit/year periods must be read with their conditions.",
+    "Static hosting stores submissions and feedback only on the visitor device."
+  ]
+}

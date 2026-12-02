@@ -1,0 +1,1092 @@
+[
+  {
+    "intent": "about_university",
+    "language": "ru",
+    "question": "В каком году появился Международный университет Астана"
+  },
+  {
+    "intent": "about_university",
+    "language": "ru",
+    "question": "AIU это частный университет в Астане"
+  },
+  {
+    "intent": "about_university",
+    "language": "ru",
+    "question": "Представьте Astana International University"
+  },
+  {
+    "intent": "about_university",
+    "language": "kk",
+    "question": "Астана халықаралық университеті қай жылы ашылған"
+  },
+  {
+    "intent": "about_university",
+    "language": "kk",
+    "question": "AIU Астанадағы жеке оқу орны ма"
+  },
+  {
+    "intent": "about_university",
+    "language": "kk",
+    "question": "Astana International University туралы таныстырыңыз"
+  },
+  {
+    "intent": "greeting",
+    "language": "ru",
+    "question": "Доброго дня, Qoldau!"
+  },
+  {
+    "intent": "greeting",
+    "language": "ru",
+    "question": "Здравствуйте, помощник AIU"
+  },
+  {
+    "intent": "greeting",
+    "language": "ru",
+    "question": "Привет, я новый студент"
+  },
+  {
+    "intent": "greeting",
+    "language": "kk",
+    "question": "Сәлем Qoldau көмекшісі"
+  },
+  {
+    "intent": "greeting",
+    "language": "kk",
+    "question": "Қайырлы күн, AIU боты"
+  },
+  {
+    "intent": "greeting",
+    "language": "kk",
+    "question": "Армысыз, мен жаңа студентпін"
+  },
+  {
+    "intent": "goodbye",
+    "language": "ru",
+    "question": "Пока, вернусь позже"
+  },
+  {
+    "intent": "goodbye",
+    "language": "ru",
+    "question": "На сегодня прощаюсь, до встречи"
+  },
+  {
+    "intent": "goodbye",
+    "language": "ru",
+    "question": "До свидания, Qoldau"
+  },
+  {
+    "intent": "goodbye",
+    "language": "kk",
+    "question": "Сау бол, кейін ораламын"
+  },
+  {
+    "intent": "goodbye",
+    "language": "kk",
+    "question": "Келесі кездескенше, Qoldau"
+  },
+  {
+    "intent": "goodbye",
+    "language": "kk",
+    "question": "Мен кетейін, аман болыңыз"
+  },
+  {
+    "intent": "thanks",
+    "language": "ru",
+    "question": "Благодарю, ты мне всё объяснил"
+  },
+  {
+    "intent": "thanks",
+    "language": "ru",
+    "question": "Спасибо за подробную подсказку"
+  },
+  {
+    "intent": "thanks",
+    "language": "ru",
+    "question": "Очень помогли, моя благодарность"
+  },
+  {
+    "intent": "thanks",
+    "language": "kk",
+    "question": "Толық түсіндіргеніңізге рахмет"
+  },
+  {
+    "intent": "thanks",
+    "language": "kk",
+    "question": "Көмегіңіз үшін үлкен алғыс"
+  },
+  {
+    "intent": "thanks",
+    "language": "kk",
+    "question": "Жауабыңызға ризамын, рақмет"
+  },
+  {
+    "intent": "admission_documents",
+    "language": "ru",
+    "question": "С каким пакетом бумаг приходить на поступление в AIU"
+  },
+  {
+    "intent": "admission_documents",
+    "language": "ru",
+    "question": "Нужно ли прикладывать аттестат к заявлению AIU"
+  },
+  {
+    "intent": "admission_documents",
+    "language": "ru",
+    "question": "Какие справки собрать абитуриенту АИУ"
+  },
+  {
+    "intent": "admission_documents",
+    "language": "kk",
+    "question": "AIU талапкеріне қандай құжат пакеті керек"
+  },
+  {
+    "intent": "admission_documents",
+    "language": "kk",
+    "question": "АХУ қабылдау өтінішіне аттестат қосыла ма"
+  },
+  {
+    "intent": "admission_documents",
+    "language": "kk",
+    "question": "Оқуға түсерде қандай анықтамалар жинауым қажет"
+  },
+  {
+    "intent": "admission_deadlines",
+    "language": "ru",
+    "question": "В какие числа АИУ принимает заявления в 2026"
+  },
+  {
+    "intent": "admission_deadlines",
+    "language": "ru",
+    "question": "Когда завершится набор абитуриентов AIU"
+  },
+  {
+    "intent": "admission_deadlines",
+    "language": "ru",
+    "question": "До какого дня можно подаваться в AIU"
+  },
+  {
+    "intent": "admission_deadlines",
+    "language": "kk",
+    "question": "AIU 2026 қабылдау күндері белгілі ме"
+  },
+  {
+    "intent": "admission_deadlines",
+    "language": "kk",
+    "question": "АХУ талапкерлерді қабылдауды қай кезде аяқтайды"
+  },
+  {
+    "intent": "admission_deadlines",
+    "language": "kk",
+    "question": "Өтінішті қабылдауға соңғы күн қайсы"
+  },
+  {
+    "intent": "tuition_fees",
+    "language": "ru",
+    "question": "Сколько стоит год психологии в AIU"
+  },
+  {
+    "intent": "tuition_fees",
+    "language": "ru",
+    "question": "Какая годовая цена на право в АИУ"
+  },
+  {
+    "intent": "tuition_fees",
+    "language": "ru",
+    "question": "Мне нужна стоимость обучения менеджменту"
+  },
+  {
+    "intent": "tuition_fees",
+    "language": "kk",
+    "question": "оқу ақысы құқықта қанша"
+  },
+  {
+    "intent": "tuition_fees",
+    "language": "kk",
+    "question": "AIU психологиясының жылдық төлемін айт"
+  },
+  {
+    "intent": "tuition_fees",
+    "language": "kk",
+    "question": "Менеджментте ақылы оқу бағасын білгім келеді"
+  },
+  {
+    "intent": "grants_scholarships",
+    "language": "ru",
+    "question": "Когда студенту AIU начислят стипендию"
+  },
+  {
+    "intent": "grants_scholarships",
+    "language": "ru",
+    "question": "Какие условия назначения повышенной стипендии АИУ"
+  },
+  {
+    "intent": "grants_scholarships",
+    "language": "ru",
+    "question": "Как оформить социальную стипендию в университете"
+  },
+  {
+    "intent": "grants_scholarships",
+    "language": "kk",
+    "question": "AIU студентіне шәкіртақы қашан аударылады"
+  },
+  {
+    "intent": "grants_scholarships",
+    "language": "kk",
+    "question": "АХУ жоғарылатылған шәкіртақы шарттары қандай"
+  },
+  {
+    "intent": "grants_scholarships",
+    "language": "kk",
+    "question": "Әлеуметтік шәкіртақыны рәсімдеу жолы қандай"
+  },
+  {
+    "intent": "grants_passing_scores",
+    "language": "ru",
+    "question": "На психологию грант в 2025 какой проходной"
+  },
+  {
+    "intent": "grants_passing_scores",
+    "language": "ru",
+    "question": "Сколько грантов выдали B057 по сельской квоте"
+  },
+  {
+    "intent": "grant_prediction",
+    "language": "ru",
+    "question": "Хватит 89 баллов для гранта по психологии"
+  },
+  {
+    "intent": "grants_passing_scores",
+    "language": "kk",
+    "question": "Психология грантына 2025 жылы өту балы неше"
+  },
+  {
+    "intent": "grants_passing_scores",
+    "language": "kk",
+    "question": "B057 ауыл квотасымен неше грант алған"
+  },
+  {
+    "intent": "grant_prediction",
+    "language": "kk",
+    "question": "Менің 89 балым психология грантына жете ме"
+  },
+  {
+    "intent": "minimum_score",
+    "language": "ru",
+    "question": "Какой минимальный порог ЕНТ на платный менеджмент"
+  },
+  {
+    "intent": "minimum_score",
+    "language": "ru",
+    "question": "Для зачисления на платное AIU хватит 75"
+  },
+  {
+    "intent": "minimum_score",
+    "language": "ru",
+    "question": "Что за нижний порог для платного иностранного языка"
+  },
+  {
+    "intent": "minimum_score",
+    "language": "kk",
+    "question": "Ақылы менеджментке ҰБТ ең төменгі шегі қанша"
+  },
+  {
+    "intent": "minimum_score",
+    "language": "kk",
+    "question": "AIU ақылы бөліміне қабылдануға 75 жеткілікті ме"
+  },
+  {
+    "intent": "minimum_score",
+    "language": "kk",
+    "question": "Шет тілі мамандығына ең аз қабылдау балы неше"
+  },
+  {
+    "intent": "courses_programs",
+    "language": "ru",
+    "question": "Где каталог всех специальностей AIU"
+  },
+  {
+    "intent": "courses_programs",
+    "language": "ru",
+    "question": "Можно ли выбрать программу переводческого дела"
+  },
+  {
+    "intent": "courses_programs",
+    "language": "ru",
+    "question": "Каким направлениям обучают в АИУ"
+  },
+  {
+    "intent": "courses_programs",
+    "language": "kk",
+    "question": "AIU мамандықтарының каталогын қайдан ашамын"
+  },
+  {
+    "intent": "courses_programs",
+    "language": "kk",
+    "question": "Аударма ісі бағдарламасын таңдауға бола ма"
+  },
+  {
+    "intent": "courses_programs",
+    "language": "kk",
+    "question": "АХУ қай білім бағыттарын оқытады"
+  },
+  {
+    "intent": "schedule",
+    "language": "ru",
+    "question": "Покажите пары нашей группы на среду"
+  },
+  {
+    "intent": "schedule",
+    "language": "ru",
+    "question": "Как отыскать учебное расписание АИУ"
+  },
+  {
+    "intent": "schedule",
+    "language": "ru",
+    "question": "Во сколько по расписанию начинается первая лекция"
+  },
+  {
+    "intent": "schedule",
+    "language": "kk",
+    "question": "Сәрсенбіге топтың жұптар кестесін көрсетіңіз"
+  },
+  {
+    "intent": "schedule",
+    "language": "kk",
+    "question": "АХУ оқу сабақтарының кестесін қалай іздеймін"
+  },
+  {
+    "intent": "schedule",
+    "language": "kk",
+    "question": "Кестеде алғашқы дәріс нешеде басталады"
+  },
+  {
+    "intent": "dormitory_info",
+    "language": "ru",
+    "question": "В AIU Dorms можно бесплатно стирать вещи"
+  },
+  {
+    "intent": "dormitory_info",
+    "language": "ru",
+    "question": "Что с кухней и Wi-Fi в общаге АИУ"
+  },
+  {
+    "intent": "dormitory_info",
+    "language": "ru",
+    "question": "Какие бытовые удобства дают жильцам AIU Dorms"
+  },
+  {
+    "intent": "dormitory_info",
+    "language": "kk",
+    "question": "AIU Dorms кір жуғыш машинасы тегін бе"
+  },
+  {
+    "intent": "dormitory_info",
+    "language": "kk",
+    "question": "АХУ жатақханасында асүй және вайфай қалай"
+  },
+  {
+    "intent": "dormitory_info",
+    "language": "kk",
+    "question": "AIU Dorms тұрғындарына қандай тұрмыстық жағдай бар"
+  },
+  {
+    "intent": "dormitory_addresses",
+    "language": "ru",
+    "question": "Где именно общага AIU на Аманат"
+  },
+  {
+    "intent": "dormitory_addresses",
+    "language": "ru",
+    "question": "Номер дома у общежития на Булбул"
+  },
+  {
+    "intent": "dormitory_addresses",
+    "language": "ru",
+    "question": "Адрес и вместимость Шертер общежития"
+  },
+  {
+    "intent": "dormitory_addresses",
+    "language": "kk",
+    "question": "Аманаттағы АХУ жатақханасының үйі қайсы"
+  },
+  {
+    "intent": "dormitory_addresses",
+    "language": "kk",
+    "question": "Бұлбұл жатақханасының үй нөмірін айтыңыз"
+  },
+  {
+    "intent": "dormitory_addresses",
+    "language": "kk",
+    "question": "Шертердегі жатақхана мекенжайы мен орын саны"
+  },
+  {
+    "intent": "dormitory_documents",
+    "language": "ru",
+    "question": "Какие бумаги собрать для заселения в AIU Dorms"
+  },
+  {
+    "intent": "dormitory_documents",
+    "language": "ru",
+    "question": "Сколько фотографий понадобится в общежитие АИУ"
+  },
+  {
+    "intent": "dormitory_documents",
+    "language": "ru",
+    "question": "Общежитие просит документы родителей"
+  },
+  {
+    "intent": "dormitory_documents",
+    "language": "kk",
+    "question": "AIU Dorms орналасуға қандай қағаз жинауым керек"
+  },
+  {
+    "intent": "dormitory_documents",
+    "language": "kk",
+    "question": "АХУ жатақханасына неше фотосурет апару қажет"
+  },
+  {
+    "intent": "dormitory_documents",
+    "language": "kk",
+    "question": "Жатақханаға ата ана құжаты сұрала ма"
+  },
+  {
+    "intent": "campus_address",
+    "language": "ru",
+    "question": "По какому адресу главный корпус АИУ"
+  },
+  {
+    "intent": "campus_address",
+    "language": "ru",
+    "question": "AIU на Кабанбай батыра какой дом"
+  },
+  {
+    "intent": "campus_address",
+    "language": "ru",
+    "question": "Куда ехать в главный университетский корпус"
+  },
+  {
+    "intent": "campus_address",
+    "language": "kk",
+    "question": "АХУ бас ғимаратының нақты адресі қандай"
+  },
+  {
+    "intent": "campus_address",
+    "language": "kk",
+    "question": "AIU Қабанбай батырда нешінші үй"
+  },
+  {
+    "intent": "campus_address",
+    "language": "kk",
+    "question": "Негізгі университет корпусына қайда бару керек"
+  },
+  {
+    "intent": "contacts",
+    "language": "ru",
+    "question": "Дайте контакты приёмного call-центра AIU"
+  },
+  {
+    "intent": "contacts",
+    "language": "ru",
+    "question": "На какой email писать в университет АИУ"
+  },
+  {
+    "intent": "contacts",
+    "language": "ru",
+    "question": "Хочу WhatsApp для связи с AIU"
+  },
+  {
+    "intent": "contacts",
+    "language": "kk",
+    "question": "AIU қабылдау call орталығының контактісін бер"
+  },
+  {
+    "intent": "contacts",
+    "language": "kk",
+    "question": "АХУ университетіне қай email арқылы жазамын"
+  },
+  {
+    "intent": "contacts",
+    "language": "kk",
+    "question": "AIU байланысқа WhatsApp нөмірі керек"
+  },
+  {
+    "intent": "double_degree",
+    "language": "ru",
+    "question": "Как устроена двойная дипломная программа AIU с BLCU"
+  },
+  {
+    "intent": "double_degree",
+    "language": "ru",
+    "question": "Есть возможность получить два диплома в АИУ"
+  },
+  {
+    "intent": "double_degree",
+    "language": "ru",
+    "question": "С кем AIU сотрудничает для double degree"
+  },
+  {
+    "intent": "double_degree",
+    "language": "kk",
+    "question": "AIU BLCU қос диплом бағдарламасы қалай өтеді"
+  },
+  {
+    "intent": "double_degree",
+    "language": "kk",
+    "question": "АХУ екі диплом алуға мүмкіндік бере ме"
+  },
+  {
+    "intent": "double_degree",
+    "language": "kk",
+    "question": "AIU double degree үшін кіммен серіктес"
+  },
+  {
+    "intent": "library",
+    "language": "ru",
+    "question": "Можно узнать часы библиотеки АИУ"
+  },
+  {
+    "intent": "library",
+    "language": "ru",
+    "question": "Как читателю AIU заказать книгу онлайн"
+  },
+  {
+    "intent": "library",
+    "language": "ru",
+    "question": "В каком помещении библиотека университета"
+  },
+  {
+    "intent": "library",
+    "language": "kk",
+    "question": "АХУ кітапханасының ашылатын уақытын білейін"
+  },
+  {
+    "intent": "library",
+    "language": "kk",
+    "question": "AIU оқырманы кітапты онлайн қалай тапсырады"
+  },
+  {
+    "intent": "library",
+    "language": "kk",
+    "question": "Университет кітапханасы қай бөлмеде"
+  },
+  {
+    "intent": "canteen",
+    "language": "ru",
+    "question": "Что подают на обед в столовой АИУ"
+  },
+  {
+    "intent": "canteen",
+    "language": "ru",
+    "question": "Где на территории AIU можно купить еду"
+  },
+  {
+    "intent": "canteen",
+    "language": "ru",
+    "question": "Хочу узнать цену питания в университетском буфете"
+  },
+  {
+    "intent": "canteen",
+    "language": "kk",
+    "question": "АХУ асханасында түскі асқа не береді"
+  },
+  {
+    "intent": "canteen",
+    "language": "kk",
+    "question": "AIU аумағында тамақты қайдан сатып аламын"
+  },
+  {
+    "intent": "canteen",
+    "language": "kk",
+    "question": "Университет буфетінде тамақ бағасын білейін"
+  },
+  {
+    "intent": "exams_retake",
+    "language": "ru",
+    "question": "Каким образом закрывать долг по экзамену АИУ"
+  },
+  {
+    "intent": "exams_retake",
+    "language": "ru",
+    "question": "Провалена сессия AIU, как сдавать повторно"
+  },
+  {
+    "intent": "exams_retake",
+    "language": "ru",
+    "question": "Сколько пересдач разрешают в университете"
+  },
+  {
+    "intent": "exams_retake",
+    "language": "kk",
+    "question": "АХУ емтихан қарызын қандай жолмен жабамын"
+  },
+  {
+    "intent": "exams_retake",
+    "language": "kk",
+    "question": "AIU сессиясынан өтпесем қайта қалай тапсырамын"
+  },
+  {
+    "intent": "exams_retake",
+    "language": "kk",
+    "question": "Университетте қайта тапсырудың саны неше"
+  },
+  {
+    "intent": "student_clubs",
+    "language": "ru",
+    "question": "Какие клубы есть в AIU"
+  },
+  {
+    "intent": "student_clubs",
+    "language": "ru",
+    "question": "Хочу список всех студенческих объединений АИУ"
+  },
+  {
+    "intent": "student_clubs",
+    "language": "ru",
+    "question": "Что у вас за внеучебные клубы для студентов"
+  },
+  {
+    "intent": "student_clubs",
+    "language": "kk",
+    "question": "AIU ішінде қандай клубтар бар екен"
+  },
+  {
+    "intent": "student_clubs",
+    "language": "kk",
+    "question": "АХУ студент бірлестіктерінің тізімі керек"
+  },
+  {
+    "intent": "student_clubs",
+    "language": "kk",
+    "question": "Студентке сабақтан тыс қандай үйірмелер ашылған"
+  },
+  {
+    "intent": "out_of_scope",
+    "language": "ru",
+    "question": "Сделай за меня уравнение из домашки"
+  },
+  {
+    "intent": "out_of_scope",
+    "language": "ru",
+    "question": "Какое средство выпить от температуры"
+  },
+  {
+    "intent": "out_of_scope",
+    "language": "ru",
+    "question": "Кто выиграет политические выборы"
+  },
+  {
+    "intent": "out_of_scope",
+    "language": "kk",
+    "question": "Үй тапсырмасындағы теңдеуді мен үшін шығар"
+  },
+  {
+    "intent": "out_of_scope",
+    "language": "kk",
+    "question": "Қызу көтерілсе қай дәріні ішуім керек"
+  },
+  {
+    "intent": "out_of_scope",
+    "language": "kk",
+    "question": "Саяси сайлауды кім жеңеді"
+  },
+  {
+    "intent": "club_aiu_tunes",
+    "language": "ru",
+    "question": "Подскажите, как записаться в AIU Tunes"
+  },
+  {
+    "intent": "club_aiu_tunes",
+    "language": "ru",
+    "question": "Музыкальное сообщество Tunes есть в университете"
+  },
+  {
+    "intent": "club_aiu_tunes",
+    "language": "ru",
+    "question": "Интересует деятельность AIU Tunes для студентов"
+  },
+  {
+    "intent": "club_aiu_tunes",
+    "language": "kk",
+    "question": "AIU Tunes клубына кіру жолын түсіндіріңіз"
+  },
+  {
+    "intent": "club_aiu_tunes",
+    "language": "kk",
+    "question": "Tunes музыка клубы университетте жұмыс істей ме"
+  },
+  {
+    "intent": "club_aiu_tunes",
+    "language": "kk",
+    "question": "Студенттер үшін AIU Tunes қызметі туралы білейін"
+  },
+  {
+    "intent": "club_media_guys",
+    "language": "ru",
+    "question": "Подскажите, как записаться в Media Guys"
+  },
+  {
+    "intent": "club_media_guys",
+    "language": "ru",
+    "question": "Медиакоманда Media Guys есть в университете"
+  },
+  {
+    "intent": "club_media_guys",
+    "language": "ru",
+    "question": "Интересует деятельность Media Guys для студентов"
+  },
+  {
+    "intent": "club_media_guys",
+    "language": "kk",
+    "question": "Media Guys клубына кіру жолын түсіндіріңіз"
+  },
+  {
+    "intent": "club_media_guys",
+    "language": "kk",
+    "question": "Media Guys медиа командасы университетте жұмыс істей ме"
+  },
+  {
+    "intent": "club_media_guys",
+    "language": "kk",
+    "question": "Студенттер үшін Media Guys қызметі туралы білейін"
+  },
+  {
+    "intent": "club_itea",
+    "language": "ru",
+    "question": "Подскажите, как записаться в ITea"
+  },
+  {
+    "intent": "club_itea",
+    "language": "ru",
+    "question": "Айти сообщество ITea есть в университете"
+  },
+  {
+    "intent": "club_itea",
+    "language": "ru",
+    "question": "Интересует деятельность ITea для студентов"
+  },
+  {
+    "intent": "club_itea",
+    "language": "kk",
+    "question": "ITea клубына кіру жолын түсіндіріңіз"
+  },
+  {
+    "intent": "club_itea",
+    "language": "kk",
+    "question": "ITea айти қауымдастығы университетте жұмыс істей ме"
+  },
+  {
+    "intent": "club_itea",
+    "language": "kk",
+    "question": "Студенттер үшін ITea қызметі туралы білейін"
+  },
+  {
+    "intent": "club_basketball",
+    "language": "ru",
+    "question": "Подскажите, как записаться в AIU Basketball"
+  },
+  {
+    "intent": "club_basketball",
+    "language": "ru",
+    "question": "Баскетбольная команда AIU есть в университете"
+  },
+  {
+    "intent": "club_basketball",
+    "language": "ru",
+    "question": "Интересует деятельность AIU Basketball для студентов"
+  },
+  {
+    "intent": "club_basketball",
+    "language": "kk",
+    "question": "AIU Basketball клубына кіру жолын түсіндіріңіз"
+  },
+  {
+    "intent": "club_basketball",
+    "language": "kk",
+    "question": "AIU баскетбол командасы университетте жұмыс істей ме"
+  },
+  {
+    "intent": "club_basketball",
+    "language": "kk",
+    "question": "Студенттер үшін AIU Basketball қызметі туралы білейін"
+  },
+  {
+    "intent": "club_volleyball",
+    "language": "ru",
+    "question": "Подскажите, как записаться в AIU Volleyball Team"
+  },
+  {
+    "intent": "club_volleyball",
+    "language": "ru",
+    "question": "Волейбольная команда AIU есть в университете"
+  },
+  {
+    "intent": "club_volleyball",
+    "language": "ru",
+    "question": "Интересует деятельность AIU Volleyball Team для студентов"
+  },
+  {
+    "intent": "club_volleyball",
+    "language": "kk",
+    "question": "AIU Volleyball Team клубына кіру жолын түсіндіріңіз"
+  },
+  {
+    "intent": "club_volleyball",
+    "language": "kk",
+    "question": "AIU волейбол командасы университетте жұмыс істей ме"
+  },
+  {
+    "intent": "club_volleyball",
+    "language": "kk",
+    "question": "Студенттер үшін AIU Volleyball Team қызметі туралы білейін"
+  },
+  {
+    "intent": "club_psychology",
+    "language": "ru",
+    "question": "Подскажите, как записаться в AIU Psychology Club"
+  },
+  {
+    "intent": "club_psychology",
+    "language": "ru",
+    "question": "Психологическое студенческое объединение есть в университете"
+  },
+  {
+    "intent": "club_psychology",
+    "language": "ru",
+    "question": "Интересует деятельность AIU Psychology Club для студентов"
+  },
+  {
+    "intent": "club_psychology",
+    "language": "kk",
+    "question": "AIU Psychology Club клубына кіру жолын түсіндіріңіз"
+  },
+  {
+    "intent": "club_psychology",
+    "language": "kk",
+    "question": "Студенттік психология клубы университетте жұмыс істей ме"
+  },
+  {
+    "intent": "club_psychology",
+    "language": "kk",
+    "question": "Студенттер үшін AIU Psychology Club қызметі туралы білейін"
+  },
+  {
+    "intent": "club_student_alliance",
+    "language": "ru",
+    "question": "Подскажите, как записаться в AIU Student Alliance"
+  },
+  {
+    "intent": "club_student_alliance",
+    "language": "ru",
+    "question": "Альянс защиты интересов студентов есть в университете"
+  },
+  {
+    "intent": "club_student_alliance",
+    "language": "ru",
+    "question": "Интересует деятельность AIU Student Alliance для студентов"
+  },
+  {
+    "intent": "club_student_alliance",
+    "language": "kk",
+    "question": "AIU Student Alliance клубына кіру жолын түсіндіріңіз"
+  },
+  {
+    "intent": "club_student_alliance",
+    "language": "kk",
+    "question": "Студент құқығын қорғайтын альянс университетте жұмыс істей ме"
+  },
+  {
+    "intent": "club_student_alliance",
+    "language": "kk",
+    "question": "Студенттер үшін AIU Student Alliance қызметі туралы білейін"
+  },
+  {
+    "intent": "club_journalists",
+    "language": "ru",
+    "question": "Подскажите, как записаться в AIU Journalists"
+  },
+  {
+    "intent": "club_journalists",
+    "language": "ru",
+    "question": "Сообщество студентов журналистов есть в университете"
+  },
+  {
+    "intent": "club_journalists",
+    "language": "ru",
+    "question": "Интересует деятельность AIU Journalists для студентов"
+  },
+  {
+    "intent": "club_journalists",
+    "language": "kk",
+    "question": "AIU Journalists клубына кіру жолын түсіндіріңіз"
+  },
+  {
+    "intent": "club_journalists",
+    "language": "kk",
+    "question": "Студент журналистер қауымдастығы университетте жұмыс істей ме"
+  },
+  {
+    "intent": "club_journalists",
+    "language": "kk",
+    "question": "Студенттер үшін AIU Journalists қызметі туралы білейін"
+  },
+  {
+    "intent": "club_ozge_theatre",
+    "language": "ru",
+    "question": "Подскажите, как записаться в Ozge theatre"
+  },
+  {
+    "intent": "club_ozge_theatre",
+    "language": "ru",
+    "question": "Театральное объединение Озге есть в университете"
+  },
+  {
+    "intent": "club_ozge_theatre",
+    "language": "ru",
+    "question": "Интересует деятельность Ozge theatre для студентов"
+  },
+  {
+    "intent": "club_ozge_theatre",
+    "language": "kk",
+    "question": "Ozge theatre клубына кіру жолын түсіндіріңіз"
+  },
+  {
+    "intent": "club_ozge_theatre",
+    "language": "kk",
+    "question": "Өзге студенттер театры университетте жұмыс істей ме"
+  },
+  {
+    "intent": "club_ozge_theatre",
+    "language": "kk",
+    "question": "Студенттер үшін Ozge theatre қызметі туралы білейін"
+  },
+  {
+    "intent": "club_zheti_zhargy",
+    "language": "ru",
+    "question": "Подскажите, как записаться в Zheti Zhargy"
+  },
+  {
+    "intent": "club_zheti_zhargy",
+    "language": "ru",
+    "question": "Научное объединение Жеті жарғы есть в университете"
+  },
+  {
+    "intent": "club_zheti_zhargy",
+    "language": "ru",
+    "question": "Интересует деятельность Zheti Zhargy для студентов"
+  },
+  {
+    "intent": "club_zheti_zhargy",
+    "language": "kk",
+    "question": "Zheti Zhargy клубына кіру жолын түсіндіріңіз"
+  },
+  {
+    "intent": "club_zheti_zhargy",
+    "language": "kk",
+    "question": "Жеті жарғы құқық ғылыми үйірмесі университетте жұмыс істей ме"
+  },
+  {
+    "intent": "club_zheti_zhargy",
+    "language": "kk",
+    "question": "Студенттер үшін Zheti Zhargy қызметі туралы білейін"
+  },
+  {
+    "intent": "club_adal_urpaq",
+    "language": "ru",
+    "question": "Подскажите, как записаться в Adal urpaq"
+  },
+  {
+    "intent": "club_adal_urpaq",
+    "language": "ru",
+    "question": "Антикоррупционное объединение Адал ұрпақ есть в университете"
+  },
+  {
+    "intent": "club_adal_urpaq",
+    "language": "ru",
+    "question": "Интересует деятельность Adal urpaq для студентов"
+  },
+  {
+    "intent": "club_adal_urpaq",
+    "language": "kk",
+    "question": "Adal urpaq клубына кіру жолын түсіндіріңіз"
+  },
+  {
+    "intent": "club_adal_urpaq",
+    "language": "kk",
+    "question": "Адал ұрпақ антикоррупция клубы университетте жұмыс істей ме"
+  },
+  {
+    "intent": "club_adal_urpaq",
+    "language": "kk",
+    "question": "Студенттер үшін Adal urpaq қызметі туралы білейін"
+  },
+  {
+    "intent": "club_french_speaking",
+    "language": "ru",
+    "question": "Подскажите, как записаться в French-speaking club"
+  },
+  {
+    "intent": "club_french_speaking",
+    "language": "ru",
+    "question": "Клуб для разговоров по французски есть в университете"
+  },
+  {
+    "intent": "club_french_speaking",
+    "language": "ru",
+    "question": "Интересует деятельность French-speaking club для студентов"
+  },
+  {
+    "intent": "club_french_speaking",
+    "language": "kk",
+    "question": "French-speaking club клубына кіру жолын түсіндіріңіз"
+  },
+  {
+    "intent": "club_french_speaking",
+    "language": "kk",
+    "question": "Французша тілдесу үйірмесі университетте жұмыс істей ме"
+  },
+  {
+    "intent": "club_french_speaking",
+    "language": "kk",
+    "question": "Студенттер үшін French-speaking club қызметі туралы білейін"
+  },
+  {
+    "intent": "grant_prediction",
+    "language": "ru",
+    "question": "Оцените лично мои перспективы получить грант при результате ЕНТ"
+  },
+  {
+    "intent": "grant_prediction",
+    "language": "ru",
+    "question": "Хотелось бы увидеть прогноз грантового конкурса для моих 103 баллов"
+  },
+  {
+    "intent": "grant_prediction",
+    "language": "ru",
+    "question": "Есть ли статистический шанс гранта на психологию с результатом 97"
+  },
+  {
+    "intent": "grant_prediction",
+    "language": "kk",
+    "question": "ҰБТ нәтижеме сүйеніп грант ұту ықтималдығымды айтып беріңізші"
+  },
+  {
+    "intent": "grant_prediction",
+    "language": "kk",
+    "question": "Өзім жинаған 101 балмен грантқа мүмкіндік болжамы қажет"
+  },
+  {
+    "intent": "grant_prediction",
+    "language": "kk",
+    "question": "Грант конкурсына қатыссам менің жеке мүмкіндігім қанша болады"
+  },
+  {
+    "intent": "grants_passing_scores",
+    "language": "ru",
+    "question": "Какой проходной балл был по B041 в общем конкурсе 2025"
+  },
+  {
+    "intent": "grants_passing_scores",
+    "language": "kk",
+    "question": "B041 тобының 2025 жылғы жалпы конкурстағы өту балы қандай болған"
+  }
+]

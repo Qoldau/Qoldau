@@ -1,0 +1,448 @@
+{
+  "accuracy": 0.9046793760831889,
+  "cv_mean": 0.9216637781629118,
+  "cv_std": 0.012323319816035492,
+  "cv_scores": [
+    0.9358752166377816,
+    0.901213171577123,
+    0.9168110918544194,
+    0.9220103986135182,
+    0.9324090121317158
+  ],
+  "samples": 2885,
+  "train_samples": 2308,
+  "test_samples": 577,
+  "intents": 36,
+  "languages": [
+    "kk",
+    "ru"
+  ],
+  "language_counts": {
+    "ru": 1443,
+    "kk": 1442
+  },
+  "intent_counts": {
+    "tuition_fees": 122,
+    "student_clubs": 118,
+    "club_french_speaking": 116,
+    "contacts": 114,
+    "dormitory_documents": 111,
+    "dormitory_info": 106,
+    "campus_address": 102,
+    "club_psychology": 92,
+    "about_university": 82,
+    "goodbye": 78,
+    "thanks": 78,
+    "admission_documents": 78,
+    "admission_deadlines": 78,
+    "grants_scholarships": 78,
+    "courses_programs": 78,
+    "schedule": 78,
+    "library": 78,
+    "canteen": 78,
+    "exams_retake": 78,
+    "out_of_scope": 78,
+    "greeting": 77,
+    "club_aiu_tunes": 76,
+    "club_media_guys": 76,
+    "club_itea": 76,
+    "club_basketball": 76,
+    "club_volleyball": 76,
+    "club_student_alliance": 76,
+    "club_journalists": 76,
+    "club_ozge_theatre": 76,
+    "club_zheti_zhargy": 74,
+    "club_adal_urpaq": 74,
+    "grant_prediction": 56,
+    "dormitory_addresses": 49,
+    "grants_passing_scores": 42,
+    "minimum_score": 42,
+    "double_degree": 42
+  },
+  "threshold": 0.55,
+  "trained_at": "2026-11-25T07:49:30.055932+00:00",
+  "dataset_origin": "Вопросы синтетические; ответы AIU импортированы из предоставленных данных с source_url/verified/year. Метрики не оценивают актуальность фактов.",
+  "classification_report": {
+    "about_university": {
+      "precision": 0.7222222222222222,
+      "recall": 0.8125,
+      "f1-score": 0.7647058823529411,
+      "support": 16.0
+    },
+    "admission_deadlines": {
+      "precision": 0.7777777777777778,
+      "recall": 0.875,
+      "f1-score": 0.8235294117647058,
+      "support": 16.0
+    },
+    "admission_documents": {
+      "precision": 0.7222222222222222,
+      "recall": 0.8125,
+      "f1-score": 0.7647058823529411,
+      "support": 16.0
+    },
+    "campus_address": {
+      "precision": 0.8636363636363636,
+      "recall": 0.95,
+      "f1-score": 0.9047619047619048,
+      "support": 20.0
+    },
+    "canteen": {
+      "precision": 0.9333333333333333,
+      "recall": 0.875,
+      "f1-score": 0.9032258064516129,
+      "support": 16.0
+    },
+    "club_adal_urpaq": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 15.0
+    },
+    "club_aiu_tunes": {
+      "precision": 0.9333333333333333,
+      "recall": 0.9333333333333333,
+      "f1-score": 0.9333333333333333,
+      "support": 15.0
+    },
+    "club_basketball": {
+      "precision": 0.9375,
+      "recall": 1.0,
+      "f1-score": 0.967741935483871,
+      "support": 15.0
+    },
+    "club_french_speaking": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 23.0
+    },
+    "club_itea": {
+      "precision": 0.9375,
+      "recall": 1.0,
+      "f1-score": 0.967741935483871,
+      "support": 15.0
+    },
+    "club_journalists": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 15.0
+    },
+    "club_media_guys": {
+      "precision": 0.9375,
+      "recall": 1.0,
+      "f1-score": 0.967741935483871,
+      "support": 15.0
+    },
+    "club_ozge_theatre": {
+      "precision": 0.9333333333333333,
+      "recall": 0.9333333333333333,
+      "f1-score": 0.9333333333333333,
+      "support": 15.0
+    },
+    "club_psychology": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 18.0
+    },
+    "club_student_alliance": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 15.0
+    },
+    "club_volleyball": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 15.0
+    },
+    "club_zheti_zhargy": {
+      "precision": 0.9333333333333333,
+      "recall": 0.9333333333333333,
+      "f1-score": 0.9333333333333333,
+      "support": 15.0
+    },
+    "contacts": {
+      "precision": 0.9090909090909091,
+      "recall": 0.8695652173913043,
+      "f1-score": 0.8888888888888888,
+      "support": 23.0
+    },
+    "courses_programs": {
+      "precision": 0.7857142857142857,
+      "recall": 0.6875,
+      "f1-score": 0.7333333333333333,
+      "support": 16.0
+    },
+    "dormitory_addresses": {
+      "precision": 1.0,
+      "recall": 0.9,
+      "f1-score": 0.9473684210526315,
+      "support": 10.0
+    },
+    "dormitory_documents": {
+      "precision": 0.782608695652174,
+      "recall": 0.8181818181818182,
+      "f1-score": 0.8,
+      "support": 22.0
+    },
+    "dormitory_info": {
+      "precision": 0.8,
+      "recall": 0.7619047619047619,
+      "f1-score": 0.7804878048780488,
+      "support": 21.0
+    },
+    "double_degree": {
+      "precision": 1.0,
+      "recall": 0.625,
+      "f1-score": 0.7692307692307693,
+      "support": 8.0
+    },
+    "exams_retake": {
+      "precision": 0.9411764705882353,
+      "recall": 1.0,
+      "f1-score": 0.9696969696969697,
+      "support": 16.0
+    },
+    "goodbye": {
+      "precision": 1.0,
+      "recall": 0.8125,
+      "f1-score": 0.896551724137931,
+      "support": 16.0
+    },
+    "grant_prediction": {
+      "precision": 0.9,
+      "recall": 0.8181818181818182,
+      "f1-score": 0.8571428571428571,
+      "support": 11.0
+    },
+    "grants_passing_scores": {
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1-score": 0.8888888888888888,
+      "support": 8.0
+    },
+    "grants_scholarships": {
+      "precision": 0.9411764705882353,
+      "recall": 1.0,
+      "f1-score": 0.9696969696969697,
+      "support": 16.0
+    },
+    "greeting": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 15.0
+    },
+    "library": {
+      "precision": 1.0,
+      "recall": 0.8125,
+      "f1-score": 0.896551724137931,
+      "support": 16.0
+    },
+    "minimum_score": {
+      "precision": 1.0,
+      "recall": 0.875,
+      "f1-score": 0.9333333333333333,
+      "support": 8.0
+    },
+    "out_of_scope": {
+      "precision": 0.8461538461538461,
+      "recall": 0.6875,
+      "f1-score": 0.7586206896551724,
+      "support": 16.0
+    },
+    "schedule": {
+      "precision": 1.0,
+      "recall": 0.875,
+      "f1-score": 0.9333333333333333,
+      "support": 16.0
+    },
+    "student_clubs": {
+      "precision": 0.9565217391304348,
+      "recall": 0.9166666666666666,
+      "f1-score": 0.9361702127659575,
+      "support": 24.0
+    },
+    "thanks": {
+      "precision": 0.9411764705882353,
+      "recall": 1.0,
+      "f1-score": 0.9696969696969697,
+      "support": 16.0
+    },
+    "tuition_fees": {
+      "precision": 0.7333333333333333,
+      "recall": 0.9166666666666666,
+      "f1-score": 0.8148148148148148,
+      "support": 24.0
+    },
+    "accuracy": 0.9046793760831889,
+    "macro avg": {
+      "precision": 0.9157956705564335,
+      "recall": 0.9028101930275844,
+      "f1-score": 0.90577673330057,
+      "support": 577.0
+    },
+    "weighted avg": {
+      "precision": 0.9099107119797413,
+      "recall": 0.9046793760831889,
+      "f1-score": 0.9044613742068094,
+      "support": 577.0
+    }
+  },
+  "macro_f1": 0.90577673330057,
+  "weighted_f1": 0.9044613742068094,
+  "cv_macro_f1_mean": 0.918027511131605,
+  "cv_weighted_f1_mean": 0.9218920733528,
+  "university": "Astana International University",
+  "data_updated_at": "2026-11-25",
+  "language_intent_counts": {
+    "about_university": {
+      "kk": 41,
+      "ru": 41
+    },
+    "admission_deadlines": {
+      "kk": 39,
+      "ru": 39
+    },
+    "admission_documents": {
+      "kk": 39,
+      "ru": 39
+    },
+    "campus_address": {
+      "kk": 51,
+      "ru": 51
+    },
+    "canteen": {
+      "kk": 39,
+      "ru": 39
+    },
+    "club_adal_urpaq": {
+      "kk": 37,
+      "ru": 37
+    },
+    "club_aiu_tunes": {
+      "kk": 38,
+      "ru": 38
+    },
+    "club_basketball": {
+      "kk": 38,
+      "ru": 38
+    },
+    "club_french_speaking": {
+      "kk": 58,
+      "ru": 58
+    },
+    "club_itea": {
+      "kk": 38,
+      "ru": 38
+    },
+    "club_journalists": {
+      "kk": 38,
+      "ru": 38
+    },
+    "club_media_guys": {
+      "kk": 38,
+      "ru": 38
+    },
+    "club_ozge_theatre": {
+      "kk": 38,
+      "ru": 38
+    },
+    "club_psychology": {
+      "kk": 46,
+      "ru": 46
+    },
+    "club_student_alliance": {
+      "kk": 38,
+      "ru": 38
+    },
+    "club_volleyball": {
+      "kk": 38,
+      "ru": 38
+    },
+    "club_zheti_zhargy": {
+      "kk": 37,
+      "ru": 37
+    },
+    "contacts": {
+      "kk": 57,
+      "ru": 57
+    },
+    "courses_programs": {
+      "kk": 39,
+      "ru": 39
+    },
+    "dormitory_addresses": {
+      "kk": 25,
+      "ru": 24
+    },
+    "dormitory_documents": {
+      "kk": 54,
+      "ru": 57
+    },
+    "dormitory_info": {
+      "kk": 54,
+      "ru": 52
+    },
+    "double_degree": {
+      "kk": 21,
+      "ru": 21
+    },
+    "exams_retake": {
+      "kk": 39,
+      "ru": 39
+    },
+    "goodbye": {
+      "kk": 39,
+      "ru": 39
+    },
+    "grant_prediction": {
+      "kk": 28,
+      "ru": 28
+    },
+    "grants_passing_scores": {
+      "kk": 21,
+      "ru": 21
+    },
+    "grants_scholarships": {
+      "kk": 39,
+      "ru": 39
+    },
+    "greeting": {
+      "kk": 38,
+      "ru": 39
+    },
+    "library": {
+      "kk": 39,
+      "ru": 39
+    },
+    "minimum_score": {
+      "kk": 21,
+      "ru": 21
+    },
+    "out_of_scope": {
+      "kk": 39,
+      "ru": 39
+    },
+    "schedule": {
+      "kk": 39,
+      "ru": 39
+    },
+    "student_clubs": {
+      "kk": 59,
+      "ru": 59
+    },
+    "thanks": {
+      "kk": 39,
+      "ru": 39
+    },
+    "tuition_fees": {
+      "kk": 61,
+      "ru": 61
+    }
+  }
+}

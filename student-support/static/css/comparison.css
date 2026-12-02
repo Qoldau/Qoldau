@@ -1,0 +1,13 @@
+.rich-comparison .compare-table{min-width:720px;table-layout:fixed;width:100%}
+.rich-comparison .compare-table th:first-child{width:190px}
+.rich-comparison .compare-table td{vertical-align:top;overflow-wrap:anywhere;min-width:240px}
+.comparison-facts{list-style:none;padding:0;margin:0}
+.comparison-facts>li+li{border-top:1px solid var(--line);margin-top:16px;padding-top:16px}
+.comparison-facts p{margin:7px 0;font-size:.9375rem;line-height:1.7}
+.comparison-facts a{overflow-wrap:anywhere}
+.comparison-more{margin-top:16px}
+.comparison-more>summary{cursor:pointer;font-size:.875rem;font-weight:700;min-height:36px;padding:5px 0}
+.comparison-more[open]>.comparison-facts{margin-top:12px}
+.comparison-codes,.comparison-note,.comparison-unknown,.comparison-status{color:var(--muted);font-size:.875rem;line-height:1.7}
+.rich-comparison .compare-table thead th{vertical-align:top}
+@media(max-width:700px){.rich-comparison .compare-table th:first-child{width:145px}.rich-comparison .compare-table{min-width:690px}}

@@ -1,0 +1,64 @@
+{
+  "checkedAt": "2026-12-02",
+  "scope": "Local final source checks; public chat reliability measured on release9; final publication recorded separately.",
+  "tests": {
+    "python": 690,
+    "node": 286,
+    "warning": "One existing Starlette/httpx deprecation warning"
+  },
+  "catalog": {
+    "cities": 7,
+    "universities": 24,
+    "programmes": 222
+  },
+  "knowledge": {
+    "details": {
+      "universities": 24,
+      "sections": 164,
+      "staff": 122,
+      "tuitionRecords": 41,
+      "housingRecords": 20,
+      "resources": 219
+    },
+    "profiles": {
+      "universities": 24,
+      "history": 70,
+      "partners": 43
+    }
+  },
+  "browser": {
+    "routeLanguageViewportChecks": 52,
+    "allProfilesChecked": 24,
+    "narrowHeaderWidths": [
+      320,
+      360,
+      390
+    ],
+    "overflowFound": false,
+    "kazakhFont": "Noto Sans",
+    "reducedMotionUnitTest": "passed"
+  },
+  "liveProfileReport": "reports/profiles_live_checks.json",
+  "priorPublicChatReport": "reports/chat_reliability_public_2026-12-02.json",
+  "manualReview": [
+    "docs/current-data-todo.md",
+    "docs/profiles-north-todo.md",
+    "docs/profiles-south-todo.md"
+  ],
+  "publicRelease10": {
+    "questions": 11,
+    "passed": 11,
+    "healthGenerationMs": 544,
+    "report": "reports/public_release10_chat_checks.json"
+  },
+  "finalGreetingUpdate": {
+    "localModelChecks": 3,
+    "socialWords": [
+      4,
+      9
+    ],
+    "mixedStudyQuestionWords": 115,
+    "pythonProviderTests": 99,
+    "nodeProviderTests": 155
+  }
+}

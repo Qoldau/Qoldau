@@ -1,0 +1,151 @@
+{
+  "checkedAt": "2026-12-02",
+  "python": {
+    "passed": 690,
+    "warning": "Starlette TestClient deprecation",
+    "durationSeconds": 37.2
+  },
+  "node": {
+    "passed": 324,
+    "failed": 0,
+    "durationMilliseconds": 12186.9178
+  },
+  "build": "PASS",
+  "validators": {
+    "catalog": "PASS:7 cities/24 universities",
+    "details": "PASS:24 universities",
+    "profiles": "PASS:24 universities",
+    "font": "PASS:18 Kazakh glyphs in4 WOFF2 files"
+  },
+  "data": {
+    "universities": 24,
+    "programmes": 222,
+    "tuitionRecords": 45,
+    "housingRecords": 28,
+    "sections": 168,
+    "publicStaff": 122
+  },
+  "browser": {
+    "comparison": {
+      "languages": [
+        "ru",
+        "kk"
+      ],
+      "widths": [
+        390,
+        1440
+      ],
+      "persistentChoice": true,
+      "rows": 19,
+      "trayCount": 0,
+      "sourceWordLinkCount": 0,
+      "pageOverflow": false,
+      "separateHousingAndTuition": true
+    },
+    "grant": {
+      "nativeSelect": true,
+      "universitySwitchResetsForeignProgramme": true,
+      "citySwitchUpdatesOptions": true,
+      "calculation": "AIU B041/120 PASS"
+    },
+    "timeoutFixture": {
+      "localOnly": true,
+      "noHeadersFirstRequest": true,
+      "visibleError": "Сервер долго отвечает, попробуйте ещё раз.",
+      "deadlineMs": 15000,
+      "retry": "real Gemini derivative answer",
+      "duplicateUserMessages": 0,
+      "sendEnabledAfterCompletion": true
+    }
+  },
+  "liveBaseline": [
+    {
+      "question": "Привет",
+      "status": "ok",
+      "httpStatus": 200,
+      "firstTextMs": 1258,
+      "totalMs": 1260,
+      "requestId": "5c0f707d-e904-4b86-bb92-eb973eb230ee"
+    },
+    {
+      "question": "Объясни производную простыми словами",
+      "status": "ok",
+      "httpStatus": 200,
+      "firstTextMs": 1303,
+      "totalMs": 2105,
+      "requestId": "5b6569c9-9629-4c4e-b07f-1f812051229e"
+    },
+    {
+      "question": "Как подготовиться к ҰБТ за 2 месяца?",
+      "status": "ok",
+      "httpStatus": 200,
+      "firstTextMs": 1163,
+      "totalMs": 3099,
+      "requestId": "28f323c8-46fe-42d5-80bc-51a836bdcd3e"
+    },
+    {
+      "question": "Какой проходной балл на грант NU?",
+      "status": "ok",
+      "httpStatus": 200,
+      "firstTextMs": 1688,
+      "totalMs": 1688,
+      "requestId": "cbed0621-ab59-4fc7-911b-d2dd0cc3e378"
+    },
+    {
+      "question": "ҰБТ-ға екі айда қалай дайындалуға болады?",
+      "status": "ok",
+      "httpStatus": 200,
+      "firstTextMs": 1105,
+      "totalMs": 2866,
+      "requestId": "d01980f8-cde3-4e91-805e-da2543954489"
+    }
+  ],
+  "diagnosis": "Public network timeout not reproduced. Found and fixed a separate client deadline defect: abort-insensitive fetch/read/json or awaited stream cancellation could keep the UI pending. Existing provider deadlines/retries/SSE/health preserved.",
+  "livePublic": [
+    {
+      "question": "Привет",
+      "status": "ok",
+      "httpStatus": 200,
+      "firstTextMs": 797,
+      "totalMs": 797,
+      "requestId": "e6c6a3a6-b82e-4169-92be-69838a4393c9"
+    },
+    {
+      "question": "Объясни производную простыми словами",
+      "status": "ok",
+      "httpStatus": 200,
+      "firstTextMs": 883,
+      "totalMs": 1913,
+      "requestId": "9e18ebdb-1b52-4655-a2b0-79ab53580e40"
+    },
+    {
+      "question": "Как подготовиться к ҰБТ за 2 месяца?",
+      "status": "ok",
+      "httpStatus": 200,
+      "firstTextMs": 699,
+      "totalMs": 2563,
+      "requestId": "94098710-03ec-4ace-bd49-062adfc46750"
+    },
+    {
+      "question": "Какой проходной балл на грант NU?",
+      "status": "ok",
+      "httpStatus": 200,
+      "firstTextMs": 954,
+      "totalMs": 954,
+      "requestId": "05a40859-9ec9-4099-9f8a-93b4651dd5c5"
+    },
+    {
+      "question": "ҰБТ-ға екі айда қалай дайындалуға болады?",
+      "status": "ok",
+      "httpStatus": 200,
+      "firstTextMs": 797,
+      "totalMs": 3426,
+      "requestId": "decc6928-e50b-4667-bbbf-4176f1c73723"
+    }
+  ],
+  "health": {
+    "httpStatus": 200,
+    "apiConnected": true,
+    "providerProbeMs": 485
+  }
+}

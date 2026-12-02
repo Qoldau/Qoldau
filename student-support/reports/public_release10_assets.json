@@ -1,0 +1,45 @@
+{
+  "base": "https://qoldau-student-ai-kz.kobeevalmas2.chatgpt.site",
+  "checkedAt": "2026-12-01T21:03:35.479Z",
+  "checks": [
+    {
+      "path": "/static/js/app.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": null,
+      "academicShell": true
+    },
+    {
+      "path": "/static/css/qoldau.css",
+      "status": 200,
+      "type": "text/css",
+      "bytes": null,
+      "academicPalette": true
+    },
+    {
+      "path": "/static/data/university_profiles.json",
+      "status": 200,
+      "type": "application/json",
+      "bytes": null,
+      "universities": 24,
+      "updatedAt": "2026-12-02",
+      "events": 70,
+      "partners": 43
+    },
+    {
+      "path": "/static/data/university_details.json",
+      "status": 200,
+      "type": "application/json",
+      "bytes": null,
+      "universities": 24,
+      "updatedAt": "2026-12-02",
+      "staff": 122
+    },
+    {
+      "path": "/student-support.zip",
+      "status": 200,
+      "type": "application/zip",
+      "bytes": null
+    }
+  ]
+}

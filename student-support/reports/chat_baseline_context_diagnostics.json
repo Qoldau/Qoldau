@@ -1,0 +1,23 @@
+{
+  "source_commit": "d1cda0941f9deb576c9e3c9e3deab09a1d0788c9",
+  "local_module_import_ms": 10.1,
+  "cases": [
+    {
+      "message": "объясни производную простыми словами",
+      "local_processing_ms": 29.72,
+      "http_status": 200,
+      "upstream_body_bytes": 32424,
+      "system_chars": 10152,
+      "history_chars": 20000
+    },
+    {
+      "message": "какие преподаватели есть в ЕНУ?",
+      "local_processing_ms": 10.64,
+      "http_status": 200,
+      "upstream_body_bytes": 30206,
+      "system_chars": 7776,
+      "history_chars": 20000
+    }
+  ],
+  "limits": "Local measurements are not Cloudflare cold-start or plan-limit measurements. No live Gemini requests, no real key."
+}

@@ -1,0 +1,8 @@
+{
+  "passed": 218,
+  "total": 218,
+  "accuracy": 1.0,
+  "evaluation_type": "development acceptance cases inspected during iterative lexical coverage improvement, not blind production estimate; two personal score questions migrated to grant_prediction and two historical replacements added under the updated specification",
+  "ontology_changes": "reports/intent_test_changes.json",
+  "failures": []
+}

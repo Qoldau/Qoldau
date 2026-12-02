@@ -1,0 +1,44 @@
+                       precision    recall  f1-score   support
+
+     about_university     0.7222    0.8125    0.7647        16
+  admission_deadlines     0.7778    0.8750    0.8235        16
+  admission_documents     0.7222    0.8125    0.7647        16
+       campus_address     0.8636    0.9500    0.9048        20
+              canteen     0.9333    0.8750    0.9032        16
+      club_adal_urpaq     1.0000    1.0000    1.0000        15
+       club_aiu_tunes     0.9333    0.9333    0.9333        15
+      club_basketball     0.9375    1.0000    0.9677        15
+ club_french_speaking     1.0000    1.0000    1.0000        23
+            club_itea     0.9375    1.0000    0.9677        15
+     club_journalists     1.0000    1.0000    1.0000        15
+      club_media_guys     0.9375    1.0000    0.9677        15
+    club_ozge_theatre     0.9333    0.9333    0.9333        15
+      club_psychology     1.0000    1.0000    1.0000        18
+club_student_alliance     1.0000    1.0000    1.0000        15
+      club_volleyball     1.0000    1.0000    1.0000        15
+    club_zheti_zhargy     0.9333    0.9333    0.9333        15
+             contacts     0.9091    0.8696    0.8889        23
+     courses_programs     0.7857    0.6875    0.7333        16
+  dormitory_addresses     1.0000    0.9000    0.9474        10
+  dormitory_documents     0.7826    0.8182    0.8000        22
+       dormitory_info     0.8000    0.7619    0.7805        21
+        double_degree     1.0000    0.6250    0.7692         8
+         exams_retake     0.9412    1.0000    0.9697        16
+              goodbye     1.0000    0.8125    0.8966        16
+     grant_prediction     0.9000    0.8182    0.8571        11
+grants_passing_scores     0.8000    1.0000    0.8889         8
+  grants_scholarships     0.9412    1.0000    0.9697        16
+             greeting     1.0000    1.0000    1.0000        15
+              library     1.0000    0.8125    0.8966        16
+        minimum_score     1.0000    0.8750    0.9333         8
+         out_of_scope     0.8462    0.6875    0.7586        16
+             schedule     1.0000    0.8750    0.9333        16
+        student_clubs     0.9565    0.9167    0.9362        24
+               thanks     0.9412    1.0000    0.9697        16
+         tuition_fees     0.7333    0.9167    0.8148        24
+
+             accuracy                         0.9047       577
+            macro avg     0.9158    0.9028    0.9058       577
+         weighted avg     0.9099    0.9047    0.9045       577
+
+5-fold accuracy: [0.9358752166377816, 0.901213171577123, 0.9168110918544194, 0.9220103986135182, 0.9324090121317158]

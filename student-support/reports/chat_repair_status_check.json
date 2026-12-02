@@ -1,0 +1,10 @@
+{
+  "mode": "Simulated local SSE UI fixture only; no Gemini call",
+  "observedWhileWaiting": "Уточняю ответ по источникам…",
+  "userBubblesWhileBusy": 1,
+  "sendDisabledWhileBusy": true,
+  "answer": "Статус повторной генерации проверен.",
+  "sendEnabled": true,
+  "streaming": 0,
+  "users": 1
+}

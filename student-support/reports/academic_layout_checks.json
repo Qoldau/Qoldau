@@ -1,0 +1,742 @@
+{
+  "date": "2026-12-02",
+  "checks": [
+    {
+      "lang": "ru",
+      "mainFont": "\"Noto Sans\", Arial, sans-serif",
+      "partners": 0,
+      "path": "/",
+      "profileEvents": 0,
+      "scroll": 1425,
+      "width": 1440
+    },
+    {
+      "lang": "ru",
+      "mainFont": "\"Noto Sans\", Arial, sans-serif",
+      "partners": 2,
+      "path": "/university?id=aiu",
+      "profileEvents": 3,
+      "scroll": 1425,
+      "width": 1440
+    },
+    {
+      "lang": "ru",
+      "mainFont": "\"Noto Sans\", Arial, sans-serif",
+      "partners": 3,
+      "path": "/university?id=nu",
+      "profileEvents": 4,
+      "scroll": 1425,
+      "width": 1440
+    },
+    {
+      "lang": "ru",
+      "mainFont": "\"Noto Sans\", Arial, sans-serif",
+      "partners": 1,
+      "path": "/university?id=karu",
+      "profileEvents": 3,
+      "scroll": 1425,
+      "width": 1440
+    },
+    {
+      "lang": "ru",
+      "mainFont": "\"Noto Sans\", Arial, sans-serif",
+      "partners": 0,
+      "path": "/universities",
+      "profileEvents": 0,
+      "scroll": 1425,
+      "width": 1440
+    },
+    {
+      "lang": "ru",
+      "mainFont": "\"Noto Sans\", Arial, sans-serif",
+      "partners": 0,
+      "path": "/city?id=astana",
+      "profileEvents": 0,
+      "scroll": 1425,
+      "width": 1440
+    },
+    {
+      "lang": "ru",
+      "mainFont": "\"Noto Sans\", Arial, sans-serif",
+      "partners": 0,
+      "path": "/compare?ids=aiu,nu",
+      "profileEvents": 0,
+      "scroll": 1425,
+      "width": 1440
+    },
+    {
+      "lang": "ru",
+      "mainFont": "\"Noto Sans\", Arial, sans-serif",
+      "partners": 0,
+      "path": "/grant-predictor",
+      "profileEvents": 0,
+      "scroll": 1425,
+      "width": 1440
+    },
+    {
+      "lang": "ru",
+      "mainFont": "\"Noto Sans\", Arial, sans-serif",
+      "partners": 0,
+      "path": "/ml-demo",
+      "profileEvents": 0,
+      "scroll": 1425,
+      "width": 1440
+    },
+    {
+      "lang": "ru",
+      "mainFont": "\"Noto Sans\", Arial, sans-serif",
+      "partners": 0,
+      "path": "/chat",
+      "profileEvents": 0,
+      "scroll": 1425,
+      "width": 1440
+    },
+    {
+      "lang": "ru",
+      "mainFont": "\"Noto Sans\", Arial, sans-serif",
+      "partners": 0,
+      "path": "/collect",
+      "profileEvents": 0,
+      "scroll": 1425,
+      "width": 1440
+    },
+    {
+      "lang": "ru",
+      "mainFont": "\"Noto Sans\", Arial, sans-serif",
+      "partners": 0,
+      "path": "/admin",
+      "profileEvents": 0,
+      "scroll": 1425,
+      "width": 1440
+    },
+    {
+      "lang": "ru",
+      "mainFont": "\"Noto Sans\", Arial, sans-serif",
+      "partners": 0,
+      "path": "/aiu",
+      "profileEvents": 0,
+      "scroll": 1425,
+      "width": 1440
+    },
+    {
+      "kazakh": true,
+      "lang": "kk",
+      "partners": 0,
+      "path": "/",
+      "profileEvents": 0,
+      "scroll": 1425,
+      "width": 1440
+    },
+    {
+      "kazakh": true,
+      "lang": "kk",
+      "partners": 2,
+      "path": "/university?id=aiu",
+      "profileEvents": 3,
+      "scroll": 1425,
+      "width": 1440
+    },
+    {
+      "kazakh": true,
+      "lang": "kk",
+      "partners": 3,
+      "path": "/university?id=nu",
+      "profileEvents": 4,
+      "scroll": 1425,
+      "width": 1440
+    },
+    {
+      "kazakh": true,
+      "lang": "kk",
+      "partners": 1,
+      "path": "/university?id=karu",
+      "profileEvents": 3,
+      "scroll": 1425,
+      "width": 1440
+    },
+    {
+      "kazakh": true,
+      "lang": "kk",
+      "partners": 0,
+      "path": "/universities",
+      "profileEvents": 0,
+      "scroll": 1425,
+      "width": 1440
+    },
+    {
+      "kazakh": true,
+      "lang": "kk",
+      "partners": 0,
+      "path": "/city?id=astana",
+      "profileEvents": 0,
+      "scroll": 1425,
+      "width": 1440
+    },
+    {
+      "kazakh": true,
+      "lang": "kk",
+      "partners": 0,
+      "path": "/compare?ids=aiu,nu",
+      "profileEvents": 0,
+      "scroll": 1425,
+      "width": 1440
+    },
+    {
+      "kazakh": true,
+      "lang": "kk",
+      "partners": 0,
+      "path": "/grant-predictor",
+      "profileEvents": 0,
+      "scroll": 1425,
+      "width": 1440
+    },
+    {
+      "kazakh": true,
+      "lang": "kk",
+      "partners": 0,
+      "path": "/ml-demo",
+      "profileEvents": 0,
+      "scroll": 1425,
+      "width": 1440
+    },
+    {
+      "kazakh": true,
+      "lang": "kk",
+      "partners": 0,
+      "path": "/chat",
+      "profileEvents": 0,
+      "scroll": 1425,
+      "width": 1440
+    },
+    {
+      "kazakh": true,
+      "lang": "kk",
+      "partners": 0,
+      "path": "/collect",
+      "profileEvents": 0,
+      "scroll": 1425,
+      "width": 1440
+    },
+    {
+      "kazakh": true,
+      "lang": "kk",
+      "partners": 0,
+      "path": "/admin",
+      "profileEvents": 0,
+      "scroll": 1425,
+      "width": 1440
+    },
+    {
+      "kazakh": true,
+      "lang": "kk",
+      "partners": 0,
+      "path": "/aiu",
+      "profileEvents": 0,
+      "scroll": 1425,
+      "width": 1440
+    },
+    {
+      "lang": "kk",
+      "partners": 0,
+      "path": "/",
+      "profileEvents": 0,
+      "scroll": 375,
+      "width": 390
+    },
+    {
+      "lang": "kk",
+      "partners": 2,
+      "path": "/university?id=aiu",
+      "profileEvents": 3,
+      "scroll": 375,
+      "width": 390
+    },
+    {
+      "lang": "kk",
+      "partners": 3,
+      "path": "/university?id=nu",
+      "profileEvents": 4,
+      "scroll": 375,
+      "width": 390
+    },
+    {
+      "lang": "kk",
+      "partners": 1,
+      "path": "/university?id=karu",
+      "profileEvents": 3,
+      "scroll": 375,
+      "width": 390
+    },
+    {
+      "lang": "kk",
+      "partners": 0,
+      "path": "/universities",
+      "profileEvents": 0,
+      "scroll": 375,
+      "width": 390
+    },
+    {
+      "lang": "kk",
+      "partners": 0,
+      "path": "/city?id=astana",
+      "profileEvents": 0,
+      "scroll": 375,
+      "width": 390
+    },
+    {
+      "lang": "kk",
+      "partners": 0,
+      "path": "/compare?ids=aiu,nu",
+      "profileEvents": 0,
+      "scroll": 375,
+      "width": 390
+    },
+    {
+      "lang": "kk",
+      "partners": 0,
+      "path": "/grant-predictor",
+      "profileEvents": 0,
+      "scroll": 375,
+      "width": 390
+    },
+    {
+      "lang": "kk",
+      "partners": 0,
+      "path": "/ml-demo",
+      "profileEvents": 0,
+      "scroll": 375,
+      "width": 390
+    },
+    {
+      "lang": "kk",
+      "partners": 0,
+      "path": "/chat",
+      "profileEvents": 0,
+      "scroll": 375,
+      "width": 390
+    },
+    {
+      "lang": "kk",
+      "partners": 0,
+      "path": "/collect",
+      "profileEvents": 0,
+      "scroll": 375,
+      "width": 390
+    },
+    {
+      "lang": "kk",
+      "partners": 0,
+      "path": "/admin",
+      "profileEvents": 0,
+      "scroll": 375,
+      "width": 390
+    },
+    {
+      "lang": "kk",
+      "partners": 0,
+      "path": "/aiu",
+      "profileEvents": 0,
+      "scroll": 375,
+      "width": 390
+    },
+    {
+      "lang": "ru",
+      "partners": 0,
+      "path": "/",
+      "profileEvents": 0,
+      "scroll": 375,
+      "width": 390
+    },
+    {
+      "lang": "ru",
+      "partners": 2,
+      "path": "/university?id=aiu",
+      "profileEvents": 3,
+      "scroll": 375,
+      "width": 390
+    },
+    {
+      "lang": "ru",
+      "partners": 3,
+      "path": "/university?id=nu",
+      "profileEvents": 4,
+      "scroll": 375,
+      "width": 390
+    },
+    {
+      "lang": "ru",
+      "partners": 1,
+      "path": "/university?id=karu",
+      "profileEvents": 3,
+      "scroll": 375,
+      "width": 390
+    },
+    {
+      "lang": "ru",
+      "partners": 0,
+      "path": "/universities",
+      "profileEvents": 0,
+      "scroll": 375,
+      "width": 390
+    },
+    {
+      "lang": "ru",
+      "partners": 0,
+      "path": "/city?id=astana",
+      "profileEvents": 0,
+      "scroll": 375,
+      "width": 390
+    },
+    {
+      "lang": "ru",
+      "partners": 0,
+      "path": "/compare?ids=aiu,nu",
+      "profileEvents": 0,
+      "scroll": 375,
+      "width": 390
+    },
+    {
+      "lang": "ru",
+      "partners": 0,
+      "path": "/grant-predictor",
+      "profileEvents": 0,
+      "scroll": 375,
+      "width": 390
+    },
+    {
+      "lang": "ru",
+      "partners": 0,
+      "path": "/ml-demo",
+      "profileEvents": 0,
+      "scroll": 375,
+      "width": 390
+    },
+    {
+      "lang": "ru",
+      "partners": 0,
+      "path": "/chat",
+      "profileEvents": 0,
+      "scroll": 375,
+      "width": 390
+    },
+    {
+      "lang": "ru",
+      "partners": 0,
+      "path": "/collect",
+      "profileEvents": 0,
+      "scroll": 375,
+      "width": 390
+    },
+    {
+      "lang": "ru",
+      "partners": 0,
+      "path": "/admin",
+      "profileEvents": 0,
+      "scroll": 375,
+      "width": 390
+    },
+    {
+      "lang": "ru",
+      "partners": 0,
+      "path": "/aiu",
+      "profileEvents": 0,
+      "scroll": 375,
+      "width": 390
+    }
+  ],
+  "allProfiles": [
+    {
+      "hasAbout": true,
+      "history": 3,
+      "id": "aiu",
+      "partners": 2,
+      "scroll": 375,
+      "tariffGroups": [
+        "6B03103",
+        "6B01503",
+        "6B04102",
+        "6B04211",
+        "6B06107"
+      ],
+      "width": 390
+    },
+    {
+      "hasAbout": true,
+      "history": 4,
+      "id": "nu",
+      "partners": 3,
+      "scroll": 375,
+      "tariffGroups": [],
+      "width": 390
+    },
+    {
+      "hasAbout": true,
+      "history": 3,
+      "id": "enu",
+      "partners": 1,
+      "scroll": 375,
+      "tariffGroups": [],
+      "width": 390
+    },
+    {
+      "hasAbout": true,
+      "history": 3,
+      "id": "aitu",
+      "partners": 2,
+      "scroll": 375,
+      "tariffGroups": [],
+      "width": 390
+    },
+    {
+      "hasAbout": true,
+      "history": 3,
+      "id": "kazatu",
+      "partners": 2,
+      "scroll": 375,
+      "tariffGroups": [
+        "B044 · B045 · B046 · B047 · B050 · B051 · B095",
+        "B057 · B059 · B162 · B062 · B063 · B064 · B065 · B068 · B074 · B075 · B076",
+        "B073",
+        "B077 · B078 · B079 · B080 · B183",
+        "B083",
+        "B044 · B045 · B046 · B047 · B050 · B051 · B095 · B057 · B059 · B162 · B062 · B063 · B064 · B065 · B068 · B074 · B075 · B076 · B073 · B077 · B078 · B079 · B080 · B183 · B083"
+      ],
+      "width": 390
+    },
+    {
+      "hasAbout": true,
+      "history": 4,
+      "id": "kaznu",
+      "partners": 1,
+      "scroll": 375,
+      "tariffGroups": [],
+      "width": 390
+    },
+    {
+      "hasAbout": true,
+      "history": 3,
+      "id": "kbtu",
+      "partners": 1,
+      "scroll": 375,
+      "tariffGroups": [
+        "6B06105",
+        "6B06101",
+        "6B04105"
+      ],
+      "width": 390
+    },
+    {
+      "hasAbout": true,
+      "history": 4,
+      "id": "abau",
+      "partners": 2,
+      "scroll": 375,
+      "tariffGroups": [
+        "B001",
+        "B018",
+        "B028"
+      ],
+      "width": 390
+    },
+    {
+      "hasAbout": true,
+      "history": 3,
+      "id": "sdu",
+      "partners": 3,
+      "scroll": 375,
+      "tariffGroups": [],
+      "width": 390
+    },
+    {
+      "hasAbout": true,
+      "history": 3,
+      "id": "auezov",
+      "partners": 2,
+      "scroll": 375,
+      "tariffGroups": [],
+      "width": 390
+    },
+    {
+      "hasAbout": true,
+      "history": 2,
+      "id": "shymkent-university",
+      "partners": 2,
+      "scroll": 375,
+      "tariffGroups": [],
+      "width": 390
+    },
+    {
+      "hasAbout": true,
+      "history": 2,
+      "id": "miras",
+      "partners": 2,
+      "scroll": 375,
+      "tariffGroups": [],
+      "width": 390
+    },
+    {
+      "hasAbout": true,
+      "history": 3,
+      "id": "karu",
+      "partners": 1,
+      "scroll": 375,
+      "tariffGroups": [],
+      "width": 390
+    },
+    {
+      "hasAbout": true,
+      "history": 3,
+      "id": "ktu",
+      "partners": 1,
+      "scroll": 375,
+      "tariffGroups": [],
+      "width": 390
+    },
+    {
+      "hasAbout": true,
+      "history": 3,
+      "id": "qmu",
+      "partners": 1,
+      "scroll": 375,
+      "tariffGroups": [],
+      "width": 390
+    },
+    {
+      "hasAbout": true,
+      "history": 3,
+      "id": "zhubanov",
+      "partners": 1,
+      "scroll": 375,
+      "tariffGroups": [],
+      "width": 390
+    },
+    {
+      "hasAbout": true,
+      "history": 2,
+      "id": "zkmu",
+      "partners": 1,
+      "scroll": 375,
+      "tariffGroups": [],
+      "width": 390
+    },
+    {
+      "hasAbout": true,
+      "history": 3,
+      "id": "baishev",
+      "partners": 2,
+      "scroll": 375,
+      "tariffGroups": [],
+      "width": 390
+    },
+    {
+      "hasAbout": true,
+      "history": 3,
+      "id": "tou",
+      "partners": 2,
+      "scroll": 375,
+      "tariffGroups": [
+        "6B03103",
+        "6B06104",
+        "6B02102"
+      ],
+      "width": 390
+    },
+    {
+      "hasAbout": true,
+      "history": 3,
+      "id": "ppu",
+      "partners": 2,
+      "scroll": 375,
+      "tariffGroups": [],
+      "width": 390
+    },
+    {
+      "hasAbout": true,
+      "history": 3,
+      "id": "ineu",
+      "partners": 2,
+      "scroll": 375,
+      "tariffGroups": [],
+      "width": 390
+    },
+    {
+      "hasAbout": true,
+      "history": 3,
+      "id": "ksu",
+      "partners": 3,
+      "scroll": 375,
+      "tariffGroups": [],
+      "width": 390
+    },
+    {
+      "hasAbout": true,
+      "history": 2,
+      "id": "kineu",
+      "partners": 2,
+      "scroll": 375,
+      "tariffGroups": [],
+      "width": 390
+    },
+    {
+      "hasAbout": true,
+      "history": 2,
+      "id": "kosstu",
+      "partners": 2,
+      "scroll": 375,
+      "tariffGroups": [],
+      "width": 390
+    }
+  ],
+  "narrowScreens": [
+    {
+      "headerRight": 296.7250061035156,
+      "logo": 105.125,
+      "scroll": 305,
+      "width": 320
+    },
+    {
+      "headerRight": 326.8000030517578,
+      "logo": 115.5,
+      "scroll": 345,
+      "width": 360
+    },
+    {
+      "headerRight": 357.20001220703125,
+      "logo": 115.5,
+      "scroll": 375,
+      "width": 390
+    }
+  ],
+  "overflow": [],
+  "functional": {
+    "quickMenu": true,
+    "escape": true,
+    "historyOpens": true,
+    "persistedUniversity": "nu",
+    "footerMatchesUniversity": true,
+    "darkTheme": true,
+    "drawerAlignedAfterFix": true
+  },
+  "notes": [
+    "Legacy mobile logo hiding corrected and logo width checked at320/360/390",
+    "Sidebar opening top now matches header bottom",
+    "Whole-section reveal threshold changed to0 for tall sections"
+  ],
+  "followupChecks": {
+    "mobileLogoVisibleAt": [
+      320,
+      360,
+      390
+    ],
+    "mobileDrawerTopEqualsHeaderBottom": true,
+    "darkSelectedLanguage": {
+      "foreground": "rgb(20,35,51)",
+      "background": "rgb(169,199,228)"
+    },
+    "kazakhHeading": "Өз орныңызды табыңыз. Өз жолыңызды таңдаңыз.",
+    "textFontFamilies": [
+      "Noto Sans"
+    ],
+    "comparisonTrayCanBeCleared": true
+  }
+}

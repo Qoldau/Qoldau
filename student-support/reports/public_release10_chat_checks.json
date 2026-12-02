@@ -1,0 +1,1269 @@
+{
+  "checkedAt": "2026-12-02",
+  "base": "https://qoldau-student-ai-kz.kobeevalmas2.chatgpt.site",
+  "cases": [
+    {
+      "message": "привет",
+      "status": "ok",
+      "provider_status": "ok",
+      "provider": "gemini",
+      "lang": "ru",
+      "university_id": "aiu",
+      "elapsed_ms": 891,
+      "first_event_ms": 175,
+      "first_text_ms": 889,
+      "delta_events": 3,
+      "timings": {
+        "total_ms": 638,
+        "first_token_ms": 475,
+        "attempts": 1,
+        "client_total_ms": 891,
+        "client_first_event_ms": 174
+      },
+      "sources": [],
+      "answer": "Привет! Как настроение? Чем займемся сегодня — нужно разобрать какую-то задачу, подготовиться к учебе или просто поболтать?",
+      "events": [
+        {
+          "event": "meta",
+          "at_ms": 175
+        },
+        {
+          "event": "status",
+          "at_ms": 175,
+          "phase": "connecting",
+          "attempt": 1
+        },
+        {
+          "event": "status",
+          "at_ms": 889,
+          "phase": "generating",
+          "attempt": 1
+        },
+        {
+          "event": "delta",
+          "at_ms": 889
+        },
+        {
+          "event": "delta",
+          "at_ms": 890
+        },
+        {
+          "event": "status",
+          "at_ms": 890,
+          "phase": "verifying",
+          "attempt": 1
+        },
+        {
+          "event": "delta",
+          "at_ms": 890
+        },
+        {
+          "event": "result",
+          "at_ms": 890
+        }
+      ]
+    },
+    {
+      "message": "привет, как дела",
+      "status": "ok",
+      "provider_status": "ok",
+      "provider": "gemini",
+      "lang": "ru",
+      "university_id": "aiu",
+      "elapsed_ms": 993,
+      "first_event_ms": 173,
+      "first_text_ms": 883,
+      "delta_events": 3,
+      "timings": {
+        "total_ms": 795,
+        "first_token_ms": 642,
+        "attempts": 1,
+        "client_total_ms": 993,
+        "client_first_event_ms": 173
+      },
+      "sources": [],
+      "answer": "Привет! Всё отлично, спасибо. Готов поболтать или помочь с учёбой. Как твои дела?",
+      "events": [
+        {
+          "event": "meta",
+          "at_ms": 173
+        },
+        {
+          "event": "status",
+          "at_ms": 173,
+          "phase": "connecting",
+          "attempt": 1
+        },
+        {
+          "event": "status",
+          "at_ms": 775,
+          "phase": "generating",
+          "attempt": 1
+        },
+        {
+          "event": "delta",
+          "at_ms": 883
+        },
+        {
+          "event": "delta",
+          "at_ms": 993
+        },
+        {
+          "event": "status",
+          "at_ms": 993,
+          "phase": "verifying",
+          "attempt": 1
+        },
+        {
+          "event": "delta",
+          "at_ms": 993
+        },
+        {
+          "event": "result",
+          "at_ms": 993
+        }
+      ]
+    },
+    {
+      "message": "объясни производную простыми словами",
+      "status": "ok",
+      "provider_status": "ok",
+      "provider": "gemini",
+      "lang": "ru",
+      "university_id": "aiu",
+      "elapsed_ms": 1923,
+      "first_event_ms": 715,
+      "first_text_ms": 715,
+      "delta_events": 16,
+      "timings": {
+        "total_ms": 1767,
+        "first_token_ms": 467,
+        "attempts": 1,
+        "client_total_ms": 1923,
+        "client_first_event_ms": 715
+      },
+      "sources": [],
+      "answer": "Представь, что ты едешь на машине. Если ты посмотришь на спидометр в какой-то конкретный момент времени, он покажет твою скорость *прямо сейчас* — например, 60 км/ч. Это и есть **производная**.\n\nВ математике производная показывает **скорость изменения** чего-либо в данный конкретный момент. \n\nДавай разберем на простом примере.\n\n1. **Обычный путь:** Допустим, ты за 2 часа проехал 120 километров. Твоя средняя скорость была 60 км/ч ($120 \\div 2$). Но это средняя за всю поездку.\n2. **Производная:** Она отвечает на вопрос: «А с какой именно скоростью я ехал ровно через 30 минут после начала?» Вдруг в тот момент ты стоял на светофоре (скорость 0), а через минуту разогнался до 90 км/ч? Производная — это мгновенная скорость процесса.\n\n**Зачем она нужна?**\n* **В физике:** чтобы узнать ускорение или мгновенную скорость.\n* **В экономике:** чтобы понять, какова будет прибыль от продажи еще одной, дополнительной партии товара (предельная полезность).\n* **В жизни:** везде, где что-то растет, падает, ускоряется или замедляется, и нам нужно узнать темп этого изменения в конкретной точке.\n\nЕсли график функции — это холм, то производная в любой точке этого холма — это крутизна подъема или спуска (угол наклона касательной) прямо под твоими ногами.",
+      "events": [
+        {
+          "event": "meta",
+          "at_ms": 715
+        },
+        {
+          "event": "status",
+          "at_ms": 715,
+          "phase": "connecting",
+          "attempt": 1
+        },
+        {
+          "event": "status",
+          "at_ms": 715,
+          "phase": "generating",
+          "attempt": 1
+        },
+        {
+          "event": "delta",
+          "at_ms": 715
+        },
+        {
+          "event": "delta",
+          "at_ms": 849
+        },
+        {
+          "event": "delta",
+          "at_ms": 849
+        },
+        {
+          "event": "delta",
+          "at_ms": 968
+        },
+        {
+          "event": "delta",
+          "at_ms": 1090
+        },
+        {
+          "event": "delta",
+          "at_ms": 1208
+        },
+        {
+          "event": "delta",
+          "at_ms": 1208
+        },
+        {
+          "event": "delta",
+          "at_ms": 1327
+        },
+        {
+          "event": "delta",
+          "at_ms": 1436
+        },
+        {
+          "event": "delta",
+          "at_ms": 1437
+        },
+        {
+          "event": "delta",
+          "at_ms": 1806
+        },
+        {
+          "event": "delta",
+          "at_ms": 1806
+        },
+        {
+          "event": "delta",
+          "at_ms": 1806
+        },
+        {
+          "event": "delta",
+          "at_ms": 1921
+        },
+        {
+          "event": "delta",
+          "at_ms": 1922
+        },
+        {
+          "event": "status",
+          "at_ms": 1922,
+          "phase": "verifying",
+          "attempt": 1
+        },
+        {
+          "event": "delta",
+          "at_ms": 1922
+        },
+        {
+          "event": "result",
+          "at_ms": 1923
+        }
+      ]
+    },
+    {
+      "message": "объясни, что такое производная",
+      "status": "ok",
+      "provider_status": "ok",
+      "provider": "gemini",
+      "lang": "ru",
+      "university_id": "aiu",
+      "elapsed_ms": 2553,
+      "first_event_ms": 359,
+      "first_text_ms": 960,
+      "delta_events": 21,
+      "timings": {
+        "total_ms": 2280,
+        "first_token_ms": 606,
+        "attempts": 1,
+        "client_total_ms": 2553,
+        "client_first_event_ms": 359
+      },
+      "sources": [],
+      "answer": "Представьте, что вы едете на машине и смотрите на спидометр. В этот конкретный момент он показывает, например, 60 км/ч. Это ваша **мгновенная скорость**. Но как ее узнать математически, если за последний час вы то разгонялись, то тормозили? \n\nВот тут на помощь и приходит **производная**.\n\nПростыми словами, **производная — это скорость изменения чего-либо**. Она показывает, насколько быстро меняется одна величина при изменении другой.\n\n### Наглядный пример\nДопустим, вы бросаете камень с высокой скалы. Его высота $h$ над землей зависит от времени $t$ по формуле (упрощенно): \n$h(t) = 100 - 5t^2$.\n\n* Средняя скорость падения за первые 2 секунды — это просто путь, деленный на время.\n* А **производная** пути по времени ($h'(t)$) — это скорость камня в *каждую конкретную миллисекунду*. \nЕсли взять производную от нашей формулы высоты, получится скорость: $v(t) = -10t$. То есть через 2 секунды камень летит со скоростью $20$ м/с вниз.\n\n### Геометрический смысл\nНа графике любой функции производная в какой-то точке — это **наклон касательной** (угол наклона прямой, которая касается графика ровно в одной точке). \n* Если график идет круто вверх — производная большая и положительная (функция быстро растет).\n* Если график пологий — производная близка к нулю (функция почти не меняется).\n* Если график идет вниз — производная отрицательная (функция убывает).\n\n### Зачем она нужна?\n* **В физике:** чтобы находить скорость по координате или ускорение по скорости.\n* **В экономике:** чтобы рассчитать предельную прибыль (как изменится доход при продаже еще одной единицы товара).\n* **В нейросетях и оптимизации:** чтобы находить минимум или максимум функции (например, как алгоритм искусственного интеллекта настраивает веса, чтобы минимизировать ошибки).",
+      "events": [
+        {
+          "event": "meta",
+          "at_ms": 359
+        },
+        {
+          "event": "status",
+          "at_ms": 359,
+          "phase": "connecting",
+          "attempt": 1
+        },
+        {
+          "event": "status",
+          "at_ms": 960,
+          "phase": "generating",
+          "attempt": 1
+        },
+        {
+          "event": "delta",
+          "at_ms": 960
+        },
+        {
+          "event": "delta",
+          "at_ms": 1443
+        },
+        {
+          "event": "delta",
+          "at_ms": 1443
+        },
+        {
+          "event": "delta",
+          "at_ms": 1443
+        },
+        {
+          "event": "delta",
+          "at_ms": 1443
+        },
+        {
+          "event": "delta",
+          "at_ms": 1443
+        },
+        {
+          "event": "delta",
+          "at_ms": 1559
+        },
+        {
+          "event": "delta",
+          "at_ms": 1641
+        },
+        {
+          "event": "delta",
+          "at_ms": 1705
+        },
+        {
+          "event": "delta",
+          "at_ms": 1772
+        },
+        {
+          "event": "delta",
+          "at_ms": 1830
+        },
+        {
+          "event": "delta",
+          "at_ms": 1895
+        },
+        {
+          "event": "delta",
+          "at_ms": 2118
+        },
+        {
+          "event": "delta",
+          "at_ms": 2118
+        },
+        {
+          "event": "delta",
+          "at_ms": 2214
+        },
+        {
+          "event": "delta",
+          "at_ms": 2276
+        },
+        {
+          "event": "delta",
+          "at_ms": 2363
+        },
+        {
+          "event": "delta",
+          "at_ms": 2426
+        },
+        {
+          "event": "delta",
+          "at_ms": 2488
+        },
+        {
+          "event": "delta",
+          "at_ms": 2552
+        },
+        {
+          "event": "status",
+          "at_ms": 2552,
+          "phase": "verifying",
+          "attempt": 1
+        },
+        {
+          "event": "delta",
+          "at_ms": 2553
+        },
+        {
+          "event": "result",
+          "at_ms": 2553
+        }
+      ]
+    },
+    {
+      "message": "как подготовиться к ҰБТ за 2 месяца",
+      "status": "ok",
+      "provider_status": "ok",
+      "provider": "gemini",
+      "lang": "ru",
+      "university_id": "aiu",
+      "elapsed_ms": 3688,
+      "first_event_ms": 192,
+      "first_text_ms": 1015,
+      "delta_events": 30,
+      "timings": {
+        "total_ms": 3502,
+        "first_token_ms": 782,
+        "attempts": 1,
+        "client_total_ms": 3688,
+        "client_first_event_ms": 192
+      },
+      "sources": [],
+      "answer": "Подготовиться к ЕНТ (ҰБТ) за два месяца — задача напряженная, но вполне реальная, если убрать всё лишнее и сосредоточиться на самом важном. Главное здесь — не пытаться выучить абсолютно всё с нуля, а работать на результат и набрать проходной балл.\n\nВот пошаговый план, как выжать максимум из оставшихся 60 дней:\n\n**1. Проведите жесткую диагностику (1–2 дня)**\n*   Пройдите 2–3 пробных теста по каждому предмету (особенно по профильным).\n*   Посмотрите на результаты и разделите темы на три категории: то, что вы уже знаете хорошо; то, где делаете ошибки по невнимательности; и то, чего вы вообще не понимаете.\n*   *Фокус:* Первые недели занимайтесь только второй и третьей категориями. Темы, которые выучить слишком сложно, а времени мало, лучше временно отложить, чтобы не тратить ресурс.\n\n**2. Составьте жесткое расписание и забудьте про зубрежку**\n*   У вас есть примерно 8–9 недель. Разделите их по неделям на конкретные темы из спецификации ЕНТ.\n*   Занимайтесь ежедневно по 5–6 часов, но с перерывами (например, техника Помодоро: 45 минут учебы, 10 минут отдыха).\n*   Чередуйте предметы: один день — профильные, другой — история Казахстана и грамотность чтения.\n\n**3. Упор на историю Казахстана и грамотность чтения**\n*   Эти предметы обязательны для всех, и на них часто «горят» баллы.\n*   По истории Казахстана зучите даты, съезды, восстания и ключевые фигуры. Очень помогают хронологические таблицы и таймлайны.\n*   По грамотности чтения решайте тексты каждый день. Там важна не столько теория, сколько навык быстро улавливать суть автора и логику заданий.\n\n**4. Решайте тесты прошлого года и базы вопросов**\n*   ЕНТ часто использует похожие формулировки из года в год. Решайте тесты не на оценку, а для анализа ошибок.\n*   Каждый неправильный ответ разбирайте: почему правильный вариант именно такой? Записывайте сложные формулы или даты в отдельный блокнот и повторяйте их перед сном.\n\n**5. Последние 2 недели — только симуляция экзамена**\n*   За 14 дней до ЕНТ перестаньте учить новые темы. Переходите в режим «решения вариантов на время».\n*   Пишите пробные тесты в тех же условиях, в каких будете сдавать настоящий: без телефона, с таймером на 4 часа, заполняя бланки или кликая мышей на компьютере. Это приучит мозг концентрироваться и распределять время.\n\nГлавное в эти два месяца — дисциплина и сон. Недосып снижает способность запоминать информацию быстрее, чем отсутствие подготовки. Спланируйте дни, отключите уведомления и двигайтесь по списку тем. У вас всё получится!",
+      "events": [
+        {
+          "event": "meta",
+          "at_ms": 192
+        },
+        {
+          "event": "status",
+          "at_ms": 192,
+          "phase": "connecting",
+          "attempt": 1
+        },
+        {
+          "event": "status",
+          "at_ms": 1015,
+          "phase": "generating",
+          "attempt": 1
+        },
+        {
+          "event": "delta",
+          "at_ms": 1015
+        },
+        {
+          "event": "delta",
+          "at_ms": 1032
+        },
+        {
+          "event": "delta",
+          "at_ms": 1112
+        },
+        {
+          "event": "delta",
+          "at_ms": 1323
+        },
+        {
+          "event": "delta",
+          "at_ms": 1430
+        },
+        {
+          "event": "delta",
+          "at_ms": 1510
+        },
+        {
+          "event": "delta",
+          "at_ms": 1581
+        },
+        {
+          "event": "delta",
+          "at_ms": 1735
+        },
+        {
+          "event": "delta",
+          "at_ms": 1741
+        },
+        {
+          "event": "delta",
+          "at_ms": 1949
+        },
+        {
+          "event": "delta",
+          "at_ms": 1950
+        },
+        {
+          "event": "delta",
+          "at_ms": 2050
+        },
+        {
+          "event": "delta",
+          "at_ms": 2243
+        },
+        {
+          "event": "delta",
+          "at_ms": 2243
+        },
+        {
+          "event": "delta",
+          "at_ms": 2445
+        },
+        {
+          "event": "delta",
+          "at_ms": 2445
+        },
+        {
+          "event": "delta",
+          "at_ms": 2461
+        },
+        {
+          "event": "delta",
+          "at_ms": 2651
+        },
+        {
+          "event": "delta",
+          "at_ms": 2651
+        },
+        {
+          "event": "delta",
+          "at_ms": 2856
+        },
+        {
+          "event": "delta",
+          "at_ms": 2856
+        },
+        {
+          "event": "delta",
+          "at_ms": 3077
+        },
+        {
+          "event": "delta",
+          "at_ms": 3082
+        },
+        {
+          "event": "delta",
+          "at_ms": 3204
+        },
+        {
+          "event": "delta",
+          "at_ms": 3321
+        },
+        {
+          "event": "delta",
+          "at_ms": 3340
+        },
+        {
+          "event": "delta",
+          "at_ms": 3429
+        },
+        {
+          "event": "delta",
+          "at_ms": 3494
+        },
+        {
+          "event": "delta",
+          "at_ms": 3579
+        },
+        {
+          "event": "status",
+          "at_ms": 3688,
+          "phase": "verifying",
+          "attempt": 1
+        },
+        {
+          "event": "delta",
+          "at_ms": 3688
+        },
+        {
+          "event": "result",
+          "at_ms": 3688
+        }
+      ]
+    },
+    {
+      "message": "посоветуй, как готовиться к ҰБТ",
+      "status": "ok",
+      "provider_status": "ok",
+      "provider": "gemini",
+      "lang": "ru",
+      "university_id": "aiu",
+      "elapsed_ms": 2933,
+      "first_event_ms": 106,
+      "first_text_ms": 832,
+      "delta_events": 26,
+      "timings": {
+        "total_ms": 2870,
+        "first_token_ms": 560,
+        "attempts": 1,
+        "client_total_ms": 2933,
+        "client_first_event_ms": 106
+      },
+      "sources": [],
+      "answer": "Подготовка к ҰБТ (ЕНТ) — это марафон, где важна не столько зубрежка, сколько стратегия и регулярность. Вот пошаговый план, который поможет подготовиться эффективно и без выгорания:\n\n1. **Определитесь с профильными предметами и целью**\n   Сначала выберите специальность, на которую хотите поступить, и посмотрите пороговые баллы (особенно если целитесь на грант). Ваши два профильных предмета требуют максимум внимания, но не забывайте про историю Казахстана и грамотность чтения — они обязательны для всех и дают весомый вклад в общий балл.\n\n2. **Диагностика знаний**\n   Напишите 2–3 пробных теста без подготовки. Это покажет ваши слабые темы. Лучше обнаружить их за несколько месяцев до экзамена, чем на самом тестировании.\n\n3. **Составьте реалистичный график**\n   Не пытайтесь учить всё подряд по 8 часов в день в первые недели — так легко перегореть. Разделите материалы на темы. Например, выделите понедельник и четверг на первый профильный, вторник и пятницу — на второй, а среду и субботу — на обязательные предметы. Воскресенье оставьте для отдыха или повторения.\n\n4. **Учите формулы и даты через практику**\n   * По точным наукам (математика, физика, химия) выписывайте формулы на стикеры и ведите отдельный конспект-справочник. Сразу решайте задачи на новую формулу.\n   * По истории Казахстана и всемирной истории используйте хронологические таблицы и ментальные карты (связывайте события в логические цепочки, а не учите даты изолированно).\n\n5. **Решайте тесты прошлого года и базы**\n   Формат ҰБТ требует умения быстро ориентироваться в вопросах. Решайте тесты на специализированных платформах, чтобы привыкнуть к таймеру и интерфейсу. Аналишите каждую ошибку: почему правильный ответ именно такой?\n\n6. **Уделяйте внимание чтению**\n   Контекстные задания по истории, биологии или географии требуют умения быстро находить суть в тексте. Читайте научпоп, статьи или сложные тексты, чтобы прокачать навык смыслового чтения.\n\n7. **Режим и сон**\n   Мозг лучше всего усваивает информацию во время сна. Бессонные ночи перед пробными тестами только ухудшают память. Обязавйтесь спать по 7–8 часов.\n\nГлавное — двигайтесь маленькими шагами каждый день. Если какая-то тема кажется неподъемной, разберите её с учителем, одноклассником или по видеоурокам. Удачи в подготовке! Если нужно разобрать конкретную тему по какому-то предмету, смело спрашивай.",
+      "events": [
+        {
+          "event": "meta",
+          "at_ms": 106
+        },
+        {
+          "event": "status",
+          "at_ms": 106,
+          "phase": "connecting",
+          "attempt": 1
+        },
+        {
+          "event": "status",
+          "at_ms": 731,
+          "phase": "generating",
+          "attempt": 1
+        },
+        {
+          "event": "delta",
+          "at_ms": 832
+        },
+        {
+          "event": "delta",
+          "at_ms": 927
+        },
+        {
+          "event": "delta",
+          "at_ms": 993
+        },
+        {
+          "event": "delta",
+          "at_ms": 1070
+        },
+        {
+          "event": "delta",
+          "at_ms": 1334
+        },
+        {
+          "event": "delta",
+          "at_ms": 1334
+        },
+        {
+          "event": "delta",
+          "at_ms": 1334
+        },
+        {
+          "event": "delta",
+          "at_ms": 1544
+        },
+        {
+          "event": "delta",
+          "at_ms": 1544
+        },
+        {
+          "event": "delta",
+          "at_ms": 1553
+        },
+        {
+          "event": "delta",
+          "at_ms": 1679
+        },
+        {
+          "event": "delta",
+          "at_ms": 1797
+        },
+        {
+          "event": "delta",
+          "at_ms": 2050
+        },
+        {
+          "event": "delta",
+          "at_ms": 2050
+        },
+        {
+          "event": "delta",
+          "at_ms": 2050
+        },
+        {
+          "event": "delta",
+          "at_ms": 2137
+        },
+        {
+          "event": "delta",
+          "at_ms": 2260
+        },
+        {
+          "event": "delta",
+          "at_ms": 2377
+        },
+        {
+          "event": "delta",
+          "at_ms": 2495
+        },
+        {
+          "event": "delta",
+          "at_ms": 2590
+        },
+        {
+          "event": "delta",
+          "at_ms": 2590
+        },
+        {
+          "event": "delta",
+          "at_ms": 2689
+        },
+        {
+          "event": "delta",
+          "at_ms": 2773
+        },
+        {
+          "event": "delta",
+          "at_ms": 2873
+        },
+        {
+          "event": "delta",
+          "at_ms": 2930
+        },
+        {
+          "event": "status",
+          "at_ms": 2933,
+          "phase": "verifying",
+          "attempt": 1
+        },
+        {
+          "event": "delta",
+          "at_ms": 2933
+        },
+        {
+          "event": "result",
+          "at_ms": 2933
+        }
+      ]
+    },
+    {
+      "message": "какой балл на грант в NU",
+      "status": "ok",
+      "provider_status": "ok",
+      "provider": "gemini",
+      "lang": "ru",
+      "university_id": "nu",
+      "elapsed_ms": 1359,
+      "first_event_ms": 174,
+      "first_text_ms": 1359,
+      "delta_events": 1,
+      "timings": {
+        "total_ms": 1095,
+        "first_token_ms": 512,
+        "attempts": 1,
+        "client_total_ms": 1359,
+        "client_first_event_ms": 174
+      },
+      "sources": [
+        {
+          "id": "S1",
+          "url": "https://nu.edu.kz/",
+          "title": "NU",
+          "university_id": "nu"
+        },
+        {
+          "id": "S39",
+          "url": "https://nu.edu.kz/admissions/how-to-apply/foundation-undergraduate/regular-admissions/",
+          "title": "NU: опубликованные условия и стоимость 2026–2027",
+          "university_id": "nu"
+        },
+        {
+          "id": "S64",
+          "url": "https://nu.edu.kz/",
+          "title": "NU",
+          "university_id": "nu"
+        },
+        {
+          "id": "S2",
+          "url": "https://nu.edu.kz/about/contacts/",
+          "title": "NU",
+          "university_id": "nu"
+        },
+        {
+          "id": "S3",
+          "url": "https://nu.edu.kz/about/contacts/",
+          "title": "NU",
+          "university_id": "nu"
+        },
+        {
+          "id": "S4",
+          "url": "https://nu.edu.kz/about/contacts/",
+          "title": "NU",
+          "university_id": "nu"
+        },
+        {
+          "id": "S5",
+          "url": "https://nu.edu.kz/about/contacts/",
+          "title": "NU",
+          "university_id": "nu"
+        },
+        {
+          "id": "S6",
+          "url": "https://nu.edu.kz/about/contacts/",
+          "title": "NU",
+          "university_id": "nu"
+        }
+      ],
+      "answer": "В Назарбаев Университете (NU) нет единого фиксированного проходного балла на грант, так как отбор зависит от результатов собственных экзаменов абитуриента (таких как NUET, IELTS/TOEFL, SAT), общего конкурса и количества выделяемых мест [S1, S39]. Исторические конкурсные баллы меняются из года в год и зависят от академической подготовки поступающих [S1]. \n\nЕсли вас интересуют требования по конкретной программе или поступление на бакалавриат и Foundation, уточните, пожалуйста, на какое направление вы планируете подавать документы.",
+      "events": [
+        {
+          "event": "meta",
+          "at_ms": 174
+        },
+        {
+          "event": "status",
+          "at_ms": 174,
+          "phase": "connecting",
+          "attempt": 1
+        },
+        {
+          "event": "status",
+          "at_ms": 672,
+          "phase": "generating",
+          "attempt": 1
+        },
+        {
+          "event": "status",
+          "at_ms": 1359,
+          "phase": "verifying",
+          "attempt": 1
+        },
+        {
+          "event": "delta",
+          "at_ms": 1359
+        },
+        {
+          "event": "result",
+          "at_ms": 1359
+        }
+      ]
+    },
+    {
+      "message": "какой балл на грант в AIU",
+      "status": "ok",
+      "provider_status": "ok",
+      "provider": "gemini",
+      "lang": "ru",
+      "university_id": "aiu",
+      "elapsed_ms": 1086,
+      "first_event_ms": 163,
+      "first_text_ms": 1086,
+      "delta_events": 1,
+      "timings": {
+        "total_ms": 935,
+        "first_token_ms": 463,
+        "attempts": 1,
+        "client_total_ms": 1086,
+        "client_first_event_ms": 163
+      },
+      "sources": [
+        {
+          "id": "S1",
+          "url": "https://aiu.kz/",
+          "title": "AIU",
+          "university_id": "aiu"
+        },
+        {
+          "id": "S74",
+          "url": "https://aiu.kz/programs/bachelor?lang=ru",
+          "title": "AIU: официальный каталог бакалавриата",
+          "university_id": "aiu"
+        },
+        {
+          "id": "S102",
+          "url": "https://aiu.kz/",
+          "title": "AIU",
+          "university_id": "aiu"
+        },
+        {
+          "id": "S58",
+          "url": "https://aiu.kz/about/structure",
+          "title": "AIU",
+          "university_id": "aiu"
+        },
+        {
+          "id": "S60",
+          "url": "https://aiu.kz/undergraduate/qanda",
+          "title": "AIU",
+          "university_id": "aiu"
+        },
+        {
+          "id": "S100",
+          "url": "https://aiu.kz/",
+          "title": "AIU",
+          "university_id": "aiu"
+        },
+        {
+          "id": "S115",
+          "url": "https://aiu.kz/",
+          "title": "AIU",
+          "university_id": "aiu"
+        },
+        {
+          "id": "S116",
+          "url": "https://aiu.kz/",
+          "title": "AIU",
+          "university_id": "aiu"
+        }
+      ],
+      "answer": "Чтобы сориентироваться по баллам на грант в Международном университете Астана (AIU), мне нужна конкретная информация: назовите вашу специальность или группу образовательных программ (ББ), а также категорию конкурса (например, общий конкурс или сельская квота) [S116]. \n\nАктуальные данные по проходным баллам и количеству грантов за прошлый год различаются по направлениям [S102, S116]. Напишите интересующее вас направление, и я посмотрю доступные данные [S102].",
+      "events": [
+        {
+          "event": "meta",
+          "at_ms": 163
+        },
+        {
+          "event": "status",
+          "at_ms": 163,
+          "phase": "connecting",
+          "attempt": 1
+        },
+        {
+          "event": "status",
+          "at_ms": 589,
+          "phase": "generating",
+          "attempt": 1
+        },
+        {
+          "event": "status",
+          "at_ms": 1086,
+          "phase": "verifying",
+          "attempt": 1
+        },
+        {
+          "event": "delta",
+          "at_ms": 1086
+        },
+        {
+          "event": "result",
+          "at_ms": 1086
+        }
+      ]
+    },
+    {
+      "message": "ҰБТ-ға қалай дайындалуға болады?",
+      "status": "ok",
+      "provider_status": "ok",
+      "provider": "gemini",
+      "lang": "kk",
+      "university_id": "aiu",
+      "elapsed_ms": 2346,
+      "first_event_ms": 130,
+      "first_text_ms": 852,
+      "delta_events": 18,
+      "timings": {
+        "total_ms": 2042,
+        "first_token_ms": 584,
+        "attempts": 1,
+        "client_total_ms": 2346,
+        "client_first_event_ms": 130
+      },
+      "sources": [],
+      "answer": "ҰБТ-ға дайындықты жүйелі түрде бастау үшін мынандай нақты қадамдарды қолдануға болады:\n\n1. **Формат пен талаптарды анықтау:** Таңдаған мамандығыңызға қажетті бейнельнік пәндерді нақтылап алыңыз. Қай пәннен қандай тақырыптар келетінін білу үшін ҰБТ спецификациясын қарап шығыңыз.\n2. **Кесте құру:** Күн сайын 2-3 сағатты уақытыңызды бөліп, әр күнге нақты тақырыптарды жоспарлаңыз. Мысалы, дүйсенбі – математикалық сауаттылық, сейсенбі – Қазақстан тарихы деп бөлген тиімді.\n3. **Олқылықтарды жою:** Алдымен өзіңізге қиын соғатын тақырыптарды тауып, соларды көбірек ақтарыңыз. Мектеп оқулықтары мен сенімді қосымша көмекші құралдарды пайдаланыңыз.\n4. **Тест тапсырып жаттығу:** Аптасына кемінде 1-2 рет уақытқа сай пробный тест (онлайн немесе офлайн форматта) тапсырыңыз. Бұл уақытты дұрыс бөлуге және стресспен күресуге үйретеді.\n5. **Қателермен жұмыс:** Тесттен кейін қате кеткен сұрақтарды мұқият қарап, оның дұрыс жауабын және неге солай екенін түсініп алыңыз.\n\nҚай пәннен немесе тақырыптан бастауыңыз керек екенін білмей жүрсіз бе?",
+      "events": [
+        {
+          "event": "meta",
+          "at_ms": 130
+        },
+        {
+          "event": "status",
+          "at_ms": 130,
+          "phase": "connecting",
+          "attempt": 1
+        },
+        {
+          "event": "status",
+          "at_ms": 852,
+          "phase": "generating",
+          "attempt": 1
+        },
+        {
+          "event": "delta",
+          "at_ms": 852
+        },
+        {
+          "event": "delta",
+          "at_ms": 853
+        },
+        {
+          "event": "delta",
+          "at_ms": 1052
+        },
+        {
+          "event": "delta",
+          "at_ms": 1052
+        },
+        {
+          "event": "delta",
+          "at_ms": 1261
+        },
+        {
+          "event": "delta",
+          "at_ms": 1261
+        },
+        {
+          "event": "delta",
+          "at_ms": 1351
+        },
+        {
+          "event": "delta",
+          "at_ms": 1365
+        },
+        {
+          "event": "delta",
+          "at_ms": 1562
+        },
+        {
+          "event": "delta",
+          "at_ms": 1562
+        },
+        {
+          "event": "delta",
+          "at_ms": 1659
+        },
+        {
+          "event": "delta",
+          "at_ms": 1676
+        },
+        {
+          "event": "delta",
+          "at_ms": 1755
+        },
+        {
+          "event": "delta",
+          "at_ms": 2346
+        },
+        {
+          "event": "delta",
+          "at_ms": 2346
+        },
+        {
+          "event": "delta",
+          "at_ms": 2346
+        },
+        {
+          "event": "delta",
+          "at_ms": 2346
+        },
+        {
+          "event": "status",
+          "at_ms": 2346,
+          "phase": "verifying",
+          "attempt": 1
+        },
+        {
+          "event": "delta",
+          "at_ms": 2346
+        },
+        {
+          "event": "result",
+          "at_ms": 2346
+        }
+      ]
+    },
+    {
+      "message": "Партнеры NU",
+      "status": "ok",
+      "provider_status": "ok",
+      "provider": "gemini",
+      "lang": "ru",
+      "university_id": "nu",
+      "elapsed_ms": 2895,
+      "first_event_ms": 143,
+      "first_text_ms": 2894,
+      "delta_events": 1,
+      "timings": {
+        "total_ms": 2382,
+        "first_token_ms": 491,
+        "attempts": 2,
+        "client_total_ms": 2895,
+        "client_first_event_ms": 142
+      },
+      "sources": [
+        {
+          "id": "S38",
+          "url": "https://nu.edu.kz/about/partners/strategic-partners/",
+          "title": "Strategic Partners - Nazarbayev University",
+          "university_id": "nu"
+        },
+        {
+          "id": "S39",
+          "url": "https://nu.edu.kz/about/partners/strategic-partners/",
+          "title": "Strategic Partners - Nazarbayev University",
+          "university_id": "nu"
+        },
+        {
+          "id": "S40",
+          "url": "https://nu.edu.kz/about/partners/strategic-partners/",
+          "title": "Strategic Partners - Nazarbayev University",
+          "university_id": "nu"
+        },
+        {
+          "id": "S35",
+          "url": "https://nu.edu.kz/about/history-of-the-university/",
+          "title": "NU — History of the University",
+          "university_id": "nu"
+        },
+        {
+          "id": "S36",
+          "url": "https://old.adilet.zan.kz/rus/docs/Z1100000394",
+          "title": "О статусе \"Назарбаев Университет\", \"Назарбаев Интеллектуальные школы\" и \"Назарбаев Фонд\" - ИПС \"Әділет\"",
+          "university_id": "nu"
+        },
+        {
+          "id": "S37",
+          "url": "https://nu.edu.kz/about/history-of-the-university/",
+          "title": "NU — History of the University",
+          "university_id": "nu"
+        },
+        {
+          "id": "S41",
+          "url": "https://nu.edu.kz/",
+          "title": "NU",
+          "university_id": "nu"
+        },
+        {
+          "id": "S1",
+          "url": "https://nu.edu.kz/",
+          "title": "NU",
+          "university_id": "nu"
+        }
+      ],
+      "answer": "Согласно официальным данным Назарбаев Университета, в разделе стратегических партнёров указаны:\n\n* **National University of Singapore — Lee Kuan Yew School of Public Policy** — стратегический партнёр Высшей государственной политики NU [S38].\n* **Duke University — Fuqua School of Business** — стратегический партнёр Высшей школы бизнеса NU [S39].\n* **Lawrence Berkeley National Laboratory** — партнёр National Laboratory Astana по направлению исследовательского сотрудничества [S40].\n\nПодробнее ознакомиться со списком партнёров можно на официальном сайте: https://nu.edu.kz/about/partners/strategic-partners/ [S38]",
+      "events": [
+        {
+          "event": "meta",
+          "at_ms": 143
+        },
+        {
+          "event": "status",
+          "at_ms": 143,
+          "phase": "connecting",
+          "attempt": 1
+        },
+        {
+          "event": "status",
+          "at_ms": 603,
+          "phase": "generating",
+          "attempt": 1
+        },
+        {
+          "event": "status",
+          "at_ms": 1333,
+          "phase": "verifying",
+          "attempt": 1
+        },
+        {
+          "event": "status",
+          "at_ms": 1333,
+          "phase": "retrying",
+          "attempt": 2
+        },
+        {
+          "event": "reset",
+          "at_ms": 1333
+        },
+        {
+          "event": "status",
+          "at_ms": 1333,
+          "phase": "connecting",
+          "attempt": 2
+        },
+        {
+          "event": "status",
+          "at_ms": 2046,
+          "phase": "generating",
+          "attempt": 2
+        },
+        {
+          "event": "status",
+          "at_ms": 2894,
+          "phase": "verifying",
+          "attempt": 2
+        },
+        {
+          "event": "delta",
+          "at_ms": 2894
+        },
+        {
+          "event": "result",
+          "at_ms": 2894
+        }
+      ]
+    },
+    {
+      "message": "ЕҰУ тарихы туралы қысқаша айтып беріңіз: қашан құрылды және кімнің атымен аталады?",
+      "status": "ok",
+      "provider_status": "ok",
+      "provider": "gemini",
+      "lang": "kk",
+      "university_id": "enu",
+      "elapsed_ms": 1153,
+      "first_event_ms": 210,
+      "first_text_ms": 1153,
+      "delta_events": 1,
+      "timings": {
+        "total_ms": 979,
+        "first_token_ms": 476,
+        "attempts": 1,
+        "client_total_ms": 1153,
+        "client_first_event_ms": 210
+      },
+      "sources": [
+        {
+          "id": "S32",
+          "url": "https://lib.enu.kz/ru/page/about-us/history",
+          "title": "История | Научная библиотека",
+          "university_id": "enu"
+        },
+        {
+          "id": "S34",
+          "url": "https://web.enu.kz/ru/page/university%2Fabout-us",
+          "title": "О нас | Евразийский национальный университет имени Л.Н. Гумилева",
+          "university_id": "enu"
+        },
+        {
+          "id": "S36",
+          "url": "https://bulpedps.enu.kz/index.php/main/article/download/1459/480/10520#page=1",
+          "title": "ЕНУ — К.Р. Калкеева, «Огниво кузницы кадров» (2021)",
+          "university_id": "enu"
+        },
+        {
+          "id": "S33",
+          "url": "https://enu.kz/",
+          "title": "Unknown profile field",
+          "university_id": "enu"
+        },
+        {
+          "id": "S35",
+          "url": "https://lib.enu.kz/ru/page/about-us/history",
+          "title": "История | Научная библиотека",
+          "university_id": "enu"
+        },
+        {
+          "id": "S37",
+          "url": "https://lib.enu.kz/ru/page/about-us/history",
+          "title": "История | Научная библиотека",
+          "university_id": "enu"
+        },
+        {
+          "id": "S38",
+          "url": "https://enu.kz/",
+          "title": "ENU",
+          "university_id": "enu"
+        },
+        {
+          "id": "S1",
+          "url": "https://enu.kz/",
+          "title": "ENU",
+          "university_id": "enu"
+        }
+      ],
+      "answer": "Л.Н. Гумилев атындағы Еуразия ұлттық университеті (ЕҰУ) 1996 жылы 23 мамырда Целиноград инженерлік-құрылыс және мемлекеттік педагогикалық институттарының бірігуі нәтижесінде құрылған [S36]. \n\nБұл оқу орны көрнекті ғалым, түркітанушы, тарихшы әрі географ Лев Николаевич Гумилевтің атымен аталады [S34]. Университеттің ресми сайты туралы қосымша ақпаратты мына сілтемеден таба аласыз: https://enu.kz/ [S1].",
+      "events": [
+        {
+          "event": "meta",
+          "at_ms": 210
+        },
+        {
+          "event": "status",
+          "at_ms": 210,
+          "phase": "connecting",
+          "attempt": 1
+        },
+        {
+          "event": "status",
+          "at_ms": 716,
+          "phase": "generating",
+          "attempt": 1
+        },
+        {
+          "event": "status",
+          "at_ms": 1152,
+          "phase": "verifying",
+          "attempt": 1
+        },
+        {
+          "event": "delta",
+          "at_ms": 1153
+        },
+        {
+          "event": "result",
+          "at_ms": 1153
+        }
+      ]
+    }
+  ],
+  "health": {
+    "http_status": 200,
+    "elapsed_ms": 1027,
+    "status": "ok",
+    "mode": "hybrid",
+    "llm_backend": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "configured": true,
+    "enabled": true,
+    "provider_status": "ok",
+    "provider_available": true,
+    "probe_latency_ms": 544,
+    "probe_cached": false,
+    "probe_checked_at": "2026-12-01T21:03:36.810Z",
+    "api_connected": true
+  }
+}

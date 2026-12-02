@@ -1,0 +1,30 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {createRequire} from 'node:module';
+const root=process.cwd(),project=fs.existsSync(path.join(root,'python-project'))?path.join(root,'python-project'):root;
+const require=createRequire(path.join(root,'package.json'));const {build}=require('esbuild');
+const dist=path.resolve(root,'dist');if(dist!==path.join(path.resolve(root),'dist'))throw Error('Invalid build directory');
+if(fs.existsSync(dist))fs.rmSync(dist,{recursive:true,force:true});
+const client=path.join(dist,'client');fs.mkdirSync(client,{recursive:true});
+for(const route of['','chat','ml-demo','collect','admin','aiu','grant-predictor','typography-test','universities','university','city','compare']){const dir=path.join(client,route);fs.mkdirSync(dir,{recursive:true});fs.copyFileSync(path.join(project,'templates/index.html'),path.join(dir,'index.html'));}
+for(const dir of['static','reports'])fs.cpSync(path.join(project,dir),path.join(client,dir),{recursive:true});
+const archive=fs.existsSync(path.join(root,'source-download.zip'))?path.join(root,'source-download.zip'):path.join(project,'..','student-support.zip');
+if(fs.existsSync(archive))fs.copyFileSync(archive,path.join(client,'student-support.zip'));
+const catalog=JSON.parse(fs.readFileSync(path.join(project,'data/catalog.json'),'utf8').replace(/^\uFEFF/,''));
+const details=[];for(const name of fs.readdirSync(path.join(project,'data')).filter(n=>/^university_details_(?:north|south)\.json$/.test(n)))details.push(...JSON.parse(fs.readFileSync(path.join(project,'data',name),'utf8').replace(/^\uFEFF/,'')).universities);
+const updatedAt=details.flatMap(u=>[...(u.sections||[]),...(u.staff||[]),...(u.statistics||[])]).map(v=>v.checkedAt).filter(Boolean).sort().at(-1)||catalog.updatedAt;
+const merged={updatedAt,universities:details};fs.mkdirSync(path.join(client,'static/data'),{recursive:true});fs.writeFileSync(path.join(client,'static/data/university_details.json'),JSON.stringify(merged));
+const profiles=[];for(const name of fs.readdirSync(path.join(project,'data')).filter(n=>/^university_profiles_(?:north|south)\.json$/.test(n)))profiles.push(...JSON.parse(fs.readFileSync(path.join(project,'data',name),'utf8')).universities);
+fs.writeFileSync(path.join(client,'static/data/university_profiles.json'),JSON.stringify({updatedAt,universities:profiles}));
+const model=JSON.parse(fs.readFileSync(path.join(project,'static/js/model.json'),'utf8'));
+const faqFacts=Object.entries(model.knowledge?.facts||{}).map(([intent,langs])=>({intent,ru:langs.ru?.answer||'',kk:langs.kk?.answer||'',year:langs.ru?.year??null,verified:langs.ru?.verified??false,url:langs.ru?.sources?.[0]?.url||'https://aiu.kz/'}));
+const grantModel=JSON.parse(fs.readFileSync(path.join(project,'static/js/grant-model.json'),'utf8'));
+const promptPath=path.join(project,'config/assistant_system.txt');if(!fs.existsSync(promptPath))throw Error('Shared assistant system prompt missing');
+const system=fs.readFileSync(promptPath,'utf8');
+await build({entryPoints:[path.join(project,'hosting/worker.mjs')],outfile:path.join(dist,'server/index.js'),bundle:true,format:'esm',platform:'browser',target:'es2022',minify:false,plugins:[{name:'qoldau-data',setup(b){b.onResolve({filter:/data\.generated\.mjs$/},()=>({path:'qoldau-data',namespace:'qoldau'}));b.onLoad({filter:/.*/,namespace:'qoldau'},()=>({contents:'export const DATA='+JSON.stringify({catalog,details,profiles,faqFacts,grantModel})+';export const SYSTEM='+JSON.stringify(system)+';',loader:'js'}));}}]});
+const manifest=JSON.parse(fs.readFileSync(path.join(root,'.openai/hosting.json'),'utf8'));delete manifest.static;
+fs.mkdirSync(path.join(dist,'.openai'),{recursive:true});fs.writeFileSync(path.join(dist,'.openai/hosting.json'),JSON.stringify(manifest,null,2));
+fs.writeFileSync(path.join(dist,'server/wrangler.json'),JSON.stringify({name:'qoldau-hosted-adapter',main:'index.js',compatibility_date:'2026-12-01',assets:{directory:'../client',binding:'ASSETS',run_worker_first:['/api/*']}},null,2));
+const server=fs.readFileSync(path.join(dist,'server/index.js'),'utf8');const secretFile=path.join(root,'.env');if(fs.existsSync(secretFile)){const key=fs.readFileSync(secretFile,'utf8').split(/\r?\n/).find(l=>l.startsWith('GEMINI_API_KEY='))?.slice(15);if(key&&server.includes(key))throw Error('Secret found in build');}
+console.log(JSON.stringify({worker:true,cities:catalog.cities.length,universities:catalog.universities.length,detailProfiles:details.length,serverBytes:Buffer.byteLength(server),assetsDirectory:'dist/client',secretsInBundle:false}));
