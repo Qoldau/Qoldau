@@ -1,0 +1,826 @@
+{
+  "checked_at": "2026-12-01T20:58:12.674Z",
+  "revision": "final-bounded-repair",
+  "endpoint": "http://127.0.0.1:8765/api/chat",
+  "mode": "live Gemini SSE, unchanged guard enabled, no direct credential access",
+  "checks": [
+    {
+      "id": "aiu_history",
+      "payload": {
+        "session_id": "profiles-live-3fa8f4b5-99e2-4853-be55-db6262f5e64b",
+        "university_id": "aiu",
+        "city_id": "astana",
+        "message": "Расскажи кратко историю AIU: когда создан университет и кто его учредитель?",
+        "lang": "auto",
+        "language_explicit": false,
+        "history": []
+      },
+      "http_status": 200,
+      "status": "ok",
+      "elapsed_ms": 1478,
+      "provider_status": "ok",
+      "llm_backend": "gemini",
+      "university_id": "aiu",
+      "city_id": "astana",
+      "lang": "ru",
+      "expected_lang": "ru",
+      "request_id": "34dc9bde-9a31-47b9-a7ed-5419ce107cca",
+      "answer": "Международный университет Астана (AIU) был создан 24 апреля 2018 года [S71]. Учредителем университета является Международный научный комплекс «Астана» [S69].",
+      "sources": [
+        {
+          "id": "S68",
+          "url": "https://old.aiu.kz/pdfjs/web/viewer.html?file=%2Ffiles%2Fstudent-guide.pdf",
+          "title": "AIU — Путеводитель студента: краткая историческая справка",
+          "university_id": "aiu"
+        },
+        {
+          "id": "S69",
+          "url": "https://old.aiu.kz/pdfjs/web/viewer.html?file=%2Ffiles%2Fstudent-guide.pdf",
+          "title": "AIU — Путеводитель студента: краткая историческая справка",
+          "university_id": "aiu"
+        },
+        {
+          "id": "S71",
+          "url": "https://old.aiu.kz/pdfjs/web/viewer.html?file=%2Ffiles%2Fstudent-guide.pdf",
+          "title": "AIU — Путеводитель студента: краткая историческая справка",
+          "university_id": "aiu"
+        },
+        {
+          "id": "S70",
+          "url": "https://aiu.kz/",
+          "title": "Unknown profile field",
+          "university_id": "aiu"
+        },
+        {
+          "id": "S73",
+          "url": "https://www.aiu.kz/programs/partner/program/10?lang=ru",
+          "title": "BLCU Kazakhstan | AIU",
+          "university_id": "aiu"
+        },
+        {
+          "id": "S72",
+          "url": "https://old.aiu.kz/pdfjs/web/viewer.html?file=%2Ffiles%2Fstudent-guide.pdf",
+          "title": "AIU — Путеводитель студента: краткая историческая справка",
+          "university_id": "aiu"
+        },
+        {
+          "id": "S74",
+          "url": "https://aiu.kz/",
+          "title": "AIU",
+          "university_id": "aiu"
+        },
+        {
+          "id": "S1",
+          "url": "https://aiu.kz/",
+          "title": "AIU",
+          "university_id": "aiu"
+        }
+      ],
+      "citation_ids": [
+        "S71",
+        "S69"
+      ],
+      "citations_resolve": true,
+      "sources_isolated": true,
+      "timings": {
+        "total_ms": 1446,
+        "first_token_ms": 1302,
+        "attempts": 1,
+        "client_total_ms": 1478,
+        "client_first_event_ms": 62
+      },
+      "events": [
+        {
+          "event": "meta",
+          "elapsed_ms": 62,
+          "request_id": "34dc9bde-9a31-47b9-a7ed-5419ce107cca"
+        },
+        {
+          "event": "status",
+          "elapsed_ms": 62,
+          "phase": "connecting",
+          "attempt": 1
+        },
+        {
+          "event": "status",
+          "elapsed_ms": 1333,
+          "phase": "generating",
+          "attempt": 1
+        },
+        {
+          "event": "status",
+          "elapsed_ms": 1477,
+          "phase": "verifying",
+          "attempt": 1
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 1477,
+          "characters": 157
+        },
+        {
+          "event": "result",
+          "elapsed_ms": 1477,
+          "request_id": "34dc9bde-9a31-47b9-a7ed-5419ce107cca"
+        }
+      ],
+      "manual_review": "The date 24 April 2018 and founding organization match the retrieved AIU records."
+    },
+    {
+      "id": "nu_partners",
+      "payload": {
+        "session_id": "profiles-live-e4e0168f-95c7-4b52-bb05-24db5373b104",
+        "university_id": "nu",
+        "city_id": "astana",
+        "message": "Партнеры NU",
+        "lang": "auto",
+        "language_explicit": false,
+        "history": []
+      },
+      "http_status": 200,
+      "status": "ok",
+      "elapsed_ms": 4496,
+      "provider_status": "ok",
+      "llm_backend": "gemini",
+      "university_id": "nu",
+      "city_id": "astana",
+      "lang": "ru",
+      "expected_lang": "ru",
+      "request_id": "939014ba-55d1-4067-8ab0-9f96df9b7b6a",
+      "answer": "Согласно официальным данным, у Назарбаев Университета (NU) и его подразделений есть следующие стратегические партнёры [S38, S39, S40]:\n\n* **National University of Singapore — Lee Kuan Yew School of Public Policy** — указан в текущем разделе стратегических партнёров для Высшей школы государственной политики NU [S38].\n* **Duke University — Fuqua School of Business** — текущий стратегический партнёр Высшей школы бизнеса NU [S39].\n* **Lawrence Berkeley National Laboratory** — обозначен партнёром National Laboratory Astana в области исследовательского сотрудничества [S40].\n\nОзнакомиться с полным актуальным списком можно на официальном сайте в разделе стратегических партнёров: [https://nu.edu.kz/about/partners/strategic-partners/](https://nu.edu.kz/about/partners/strategic-partners/) [S38].",
+      "sources": [
+        {
+          "id": "S38",
+          "url": "https://nu.edu.kz/about/partners/strategic-partners/",
+          "title": "Strategic Partners - Nazarbayev University",
+          "university_id": "nu"
+        },
+        {
+          "id": "S39",
+          "url": "https://nu.edu.kz/about/partners/strategic-partners/",
+          "title": "Strategic Partners - Nazarbayev University",
+          "university_id": "nu"
+        },
+        {
+          "id": "S40",
+          "url": "https://nu.edu.kz/about/partners/strategic-partners/",
+          "title": "Strategic Partners - Nazarbayev University",
+          "university_id": "nu"
+        },
+        {
+          "id": "S35",
+          "url": "https://nu.edu.kz/about/history-of-the-university/",
+          "title": "NU — History of the University",
+          "university_id": "nu"
+        },
+        {
+          "id": "S36",
+          "url": "https://old.adilet.zan.kz/rus/docs/Z1100000394",
+          "title": "О статусе \"Назарбаев Университет\", \"Назарбаев Интеллектуальные школы\" и \"Назарбаев Фонд\" - ИПС \"Әділет\"",
+          "university_id": "nu"
+        },
+        {
+          "id": "S37",
+          "url": "https://nu.edu.kz/about/history-of-the-university/",
+          "title": "NU — History of the University",
+          "university_id": "nu"
+        },
+        {
+          "id": "S41",
+          "url": "https://nu.edu.kz/",
+          "title": "NU",
+          "university_id": "nu"
+        },
+        {
+          "id": "S1",
+          "url": "https://nu.edu.kz/",
+          "title": "NU",
+          "university_id": "nu"
+        }
+      ],
+      "citation_ids": [
+        "S38",
+        "S39",
+        "S40"
+      ],
+      "citations_resolve": true,
+      "sources_isolated": true,
+      "timings": {
+        "total_ms": 4492,
+        "first_token_ms": 1066,
+        "attempts": 2,
+        "client_total_ms": 4496,
+        "client_first_event_ms": 9
+      },
+      "events": [
+        {
+          "event": "meta",
+          "elapsed_ms": 9,
+          "request_id": "939014ba-55d1-4067-8ab0-9f96df9b7b6a"
+        },
+        {
+          "event": "status",
+          "elapsed_ms": 9,
+          "phase": "connecting",
+          "attempt": 1
+        },
+        {
+          "event": "status",
+          "elapsed_ms": 1069,
+          "phase": "generating",
+          "attempt": 1
+        },
+        {
+          "event": "status",
+          "elapsed_ms": 3052,
+          "phase": "verifying",
+          "attempt": 1
+        },
+        {
+          "event": "status",
+          "elapsed_ms": 3052,
+          "phase": "retrying",
+          "attempt": 2
+        },
+        {
+          "event": "reset",
+          "elapsed_ms": 3065,
+          "attempt": 2
+        },
+        {
+          "event": "status",
+          "elapsed_ms": 3065,
+          "phase": "connecting",
+          "attempt": 2
+        },
+        {
+          "event": "status",
+          "elapsed_ms": 3759,
+          "phase": "generating",
+          "attempt": 2
+        },
+        {
+          "event": "status",
+          "elapsed_ms": 4495,
+          "phase": "verifying",
+          "attempt": 2
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 4495,
+          "characters": 795
+        },
+        {
+          "event": "result",
+          "elapsed_ms": 4496,
+          "request_id": "939014ba-55d1-4067-8ab0-9f96df9b7b6a"
+        }
+      ],
+      "manual_review": "All three named strategic partners and their specific school or research relationships match the retrieved records. The first verification was followed by one retry, and the second generation passed.",
+      "observed_retry_reason": "grounding_rejected",
+      "retry_reason_basis": "The SSE verifying status for attempt 1 is immediately followed by retrying for attempt 2; only final guard rejection uses this path."
+    },
+    {
+      "id": "karu_history_stages",
+      "payload": {
+        "session_id": "profiles-live-d01e5c35-28af-460d-a2f2-7c68956741bb",
+        "university_id": "karu",
+        "city_id": "karaganda",
+        "message": "Расскажи историю KarU: когда начал работу учительский институт, когда открыт университет и когда ему присвоили имя Букетова?",
+        "lang": "auto",
+        "language_explicit": false,
+        "history": []
+      },
+      "http_status": 200,
+      "status": "ok",
+      "elapsed_ms": 1500,
+      "provider_status": "ok",
+      "llm_backend": "gemini",
+      "university_id": "karu",
+      "city_id": "karaganda",
+      "lang": "ru",
+      "expected_lang": "ru",
+      "request_id": "01c04801-1608-4fe0-9d95-51ea4fed92d3",
+      "answer": "История Карагандинского университета имени академика Е.А. Букетова (KarU) складывается из нескольких ключевых этапов:\n\n* **1938 год** — началась история Карагандинского учительского института, который является предшественником университета [S24, S27]. При этом основателем именно университета, открытого позднее, считается Евней Арыстанович Букетов [S22].\n* **1972 год** — в марте был официально открыт Карагандинский государственный университет, а его первым ректором стал Е.А. Букетов [S25].\n* **1992 год** — университету было официально присвоено имя академика Евнея Арыстановича Букетова [S23, S26].\n\nОфициальную хронику и подробности можно посмотреть на сайте университета: https://karnu-buketov.edu.kz/site/article-history-university?lang=ru [S21].",
+      "sources": [
+        {
+          "id": "S21",
+          "url": "https://karnu-buketov.edu.kz/site/article-history-university?lang=ru",
+          "title": "Buketov University: официальная хронология",
+          "university_id": "karu"
+        },
+        {
+          "id": "S22",
+          "url": "https://karnu-buketov.edu.kz/site/article-history-university?lang=ru",
+          "title": "Buketov University: официальная хронология",
+          "university_id": "karu"
+        },
+        {
+          "id": "S23",
+          "url": "https://karnu-buketov.edu.kz/site/article-history-university?lang=ru",
+          "title": "Buketov University: официальная хронология",
+          "university_id": "karu"
+        },
+        {
+          "id": "S24",
+          "url": "https://karnu-buketov.edu.kz/site/article-history-university?lang=ru",
+          "title": "Buketov University: официальная хронология",
+          "university_id": "karu"
+        },
+        {
+          "id": "S25",
+          "url": "https://karnu-buketov.edu.kz/site/article-history-university?lang=ru",
+          "title": "Buketov University: официальная хронология",
+          "university_id": "karu"
+        },
+        {
+          "id": "S26",
+          "url": "https://karnu-buketov.edu.kz/site/article-history-university?lang=ru",
+          "title": "Buketov University: официальная хронология",
+          "university_id": "karu"
+        },
+        {
+          "id": "S27",
+          "url": "https://karnu-buketov.edu.kz/",
+          "title": "Buketov University",
+          "university_id": "karu"
+        },
+        {
+          "id": "S37",
+          "url": "https://karnu-buketov.edu.kz/site/leadership?lang=ru",
+          "title": "Official professional profile",
+          "university_id": "karu"
+        }
+      ],
+      "citation_ids": [
+        "S24",
+        "S27",
+        "S22",
+        "S25",
+        "S23",
+        "S26",
+        "S21"
+      ],
+      "citations_resolve": true,
+      "sources_isolated": true,
+      "timings": {
+        "total_ms": 1496,
+        "first_token_ms": 794,
+        "attempts": 1,
+        "client_total_ms": 1500,
+        "client_first_event_ms": 14
+      },
+      "events": [
+        {
+          "event": "meta",
+          "elapsed_ms": 14,
+          "request_id": "01c04801-1608-4fe0-9d95-51ea4fed92d3"
+        },
+        {
+          "event": "status",
+          "elapsed_ms": 14,
+          "phase": "connecting",
+          "attempt": 1
+        },
+        {
+          "event": "status",
+          "elapsed_ms": 798,
+          "phase": "generating",
+          "attempt": 1
+        },
+        {
+          "event": "status",
+          "elapsed_ms": 1500,
+          "phase": "verifying",
+          "attempt": 1
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 1500,
+          "characters": 754
+        },
+        {
+          "event": "result",
+          "elapsed_ms": 1500,
+          "request_id": "01c04801-1608-4fe0-9d95-51ea4fed92d3"
+        }
+      ],
+      "manual_review": "Correctly distinguishes the 1938 predecessor, 1972 university opening and 1992 naming. Buketov is associated with founding and leading the university stage, not the predecessor institute."
+    },
+    {
+      "id": "aiu_founder_english",
+      "payload": {
+        "session_id": "profiles-live-550236cd-d903-4d69-a62c-710cd713d3ae",
+        "university_id": "aiu",
+        "city_id": "astana",
+        "message": "Who founded AIU university? Please distinguish its founding organization from its first rector.",
+        "lang": "auto",
+        "language_explicit": false,
+        "history": []
+      },
+      "http_status": 200,
+      "status": "ok",
+      "elapsed_ms": 1075,
+      "provider_status": "ok",
+      "llm_backend": "gemini",
+      "university_id": "aiu",
+      "city_id": "astana",
+      "lang": "en",
+      "expected_lang": "en",
+      "request_id": "2f76bccb-49af-4521-a2a1-e2f896b15ea2",
+      "answer": "AIU was established on April 24, 2018, by its founding organization, the International Science Complex “ASTANA” [S69, S71]. \n\nThe retrieved sources identify the institution's founder as the International Science Complex “ASTANA” rather than an individual person, and they do not list the name of the first rector [S69, S74].",
+      "sources": [
+        {
+          "id": "S68",
+          "url": "https://old.aiu.kz/pdfjs/web/viewer.html?file=%2Ffiles%2Fstudent-guide.pdf",
+          "title": "AIU — Путеводитель студента: краткая историческая справка",
+          "university_id": "aiu"
+        },
+        {
+          "id": "S69",
+          "url": "https://old.aiu.kz/pdfjs/web/viewer.html?file=%2Ffiles%2Fstudent-guide.pdf",
+          "title": "AIU — Путеводитель студента: краткая историческая справка",
+          "university_id": "aiu"
+        },
+        {
+          "id": "S70",
+          "url": "https://aiu.kz/",
+          "title": "Unknown profile field",
+          "university_id": "aiu"
+        },
+        {
+          "id": "S73",
+          "url": "https://www.aiu.kz/programs/partner/program/10?lang=ru",
+          "title": "BLCU Kazakhstan | AIU",
+          "university_id": "aiu"
+        },
+        {
+          "id": "S71",
+          "url": "https://old.aiu.kz/pdfjs/web/viewer.html?file=%2Ffiles%2Fstudent-guide.pdf",
+          "title": "AIU — Путеводитель студента: краткая историческая справка",
+          "university_id": "aiu"
+        },
+        {
+          "id": "S72",
+          "url": "https://old.aiu.kz/pdfjs/web/viewer.html?file=%2Ffiles%2Fstudent-guide.pdf",
+          "title": "AIU — Путеводитель студента: краткая историческая справка",
+          "university_id": "aiu"
+        },
+        {
+          "id": "S74",
+          "url": "https://aiu.kz/",
+          "title": "AIU",
+          "university_id": "aiu"
+        },
+        {
+          "id": "S88",
+          "url": "https://aiu.kz/staff/4?lang=ru",
+          "title": "Official professional profile",
+          "university_id": "aiu"
+        }
+      ],
+      "citation_ids": [
+        "S69",
+        "S71",
+        "S74"
+      ],
+      "citations_resolve": true,
+      "sources_isolated": true,
+      "timings": {
+        "total_ms": 1072,
+        "first_token_ms": 720,
+        "attempts": 1,
+        "client_total_ms": 1075,
+        "client_first_event_ms": 13
+      },
+      "events": [
+        {
+          "event": "meta",
+          "elapsed_ms": 13,
+          "request_id": "2f76bccb-49af-4521-a2a1-e2f896b15ea2"
+        },
+        {
+          "event": "status",
+          "elapsed_ms": 13,
+          "phase": "connecting",
+          "attempt": 1
+        },
+        {
+          "event": "status",
+          "elapsed_ms": 724,
+          "phase": "generating",
+          "attempt": 1
+        },
+        {
+          "event": "status",
+          "elapsed_ms": 1075,
+          "phase": "verifying",
+          "attempt": 1
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 1075,
+          "characters": 324
+        },
+        {
+          "event": "result",
+          "elapsed_ms": 1075,
+          "request_id": "2f76bccb-49af-4521-a2a1-e2f896b15ea2"
+        }
+      ],
+      "manual_review": "The founding organization is correct and the answer explicitly states that the retrieved records do not identify the first rector. It does not substitute the current rector for the historical role."
+    },
+    {
+      "id": "enu_history_kazakh",
+      "payload": {
+        "session_id": "profiles-live-5ed847cf-eba6-4a66-aae4-08ea4952d870",
+        "university_id": "enu",
+        "city_id": "astana",
+        "message": "ЕҰУ тарихын қысқаша айтып беріңіз: университет қашан құрылды және кімнің атымен аталады?",
+        "lang": "auto",
+        "language_explicit": false,
+        "history": []
+      },
+      "http_status": 200,
+      "status": "ok",
+      "elapsed_ms": 1064,
+      "provider_status": "ok",
+      "llm_backend": "gemini",
+      "university_id": "enu",
+      "city_id": "astana",
+      "lang": "kk",
+      "expected_lang": "kk",
+      "request_id": "f5c75704-d127-4911-8fb5-7dde4510a7f0",
+      "answer": "Л.Н. Гумилев атындағы Еуразия ұлттық университеті (ЕҰУ) 1996 жылы 23 мамырда Целиноград инженерлік-құрылыс институты мен Целиноград мемлекеттік педагогикалық институтын біріктіру арқылы құрылды [S36]. \n\nБұл университет көрнекті ғалым, шығыстанушы және тарихшы Лев Николаевич Гумилевтің атымен аталады [S34]. Университеттің ресми сайты туралы көбірек ақпаратты мына сілтеме арқылы біле аласыз: https://enu.kz/ [S1].",
+      "sources": [
+        {
+          "id": "S32",
+          "url": "https://lib.enu.kz/ru/page/about-us/history",
+          "title": "История | Научная библиотека",
+          "university_id": "enu"
+        },
+        {
+          "id": "S34",
+          "url": "https://web.enu.kz/ru/page/university%2Fabout-us",
+          "title": "О нас | Евразийский национальный университет имени Л.Н. Гумилева",
+          "university_id": "enu"
+        },
+        {
+          "id": "S36",
+          "url": "https://bulpedps.enu.kz/index.php/main/article/download/1459/480/10520#page=1",
+          "title": "ЕНУ — К.Р. Калкеева, «Огниво кузницы кадров» (2021)",
+          "university_id": "enu"
+        },
+        {
+          "id": "S33",
+          "url": "https://enu.kz/",
+          "title": "Unknown profile field",
+          "university_id": "enu"
+        },
+        {
+          "id": "S35",
+          "url": "https://lib.enu.kz/ru/page/about-us/history",
+          "title": "История | Научная библиотека",
+          "university_id": "enu"
+        },
+        {
+          "id": "S37",
+          "url": "https://lib.enu.kz/ru/page/about-us/history",
+          "title": "История | Научная библиотека",
+          "university_id": "enu"
+        },
+        {
+          "id": "S38",
+          "url": "https://enu.kz/",
+          "title": "ENU",
+          "university_id": "enu"
+        },
+        {
+          "id": "S1",
+          "url": "https://enu.kz/",
+          "title": "ENU",
+          "university_id": "enu"
+        }
+      ],
+      "citation_ids": [
+        "S36",
+        "S34",
+        "S1"
+      ],
+      "citations_resolve": true,
+      "sources_isolated": true,
+      "timings": {
+        "total_ms": 1062,
+        "first_token_ms": 604,
+        "attempts": 1,
+        "client_total_ms": 1064,
+        "client_first_event_ms": 6
+      },
+      "events": [
+        {
+          "event": "meta",
+          "elapsed_ms": 6,
+          "request_id": "f5c75704-d127-4911-8fb5-7dde4510a7f0"
+        },
+        {
+          "event": "status",
+          "elapsed_ms": 6,
+          "phase": "connecting",
+          "attempt": 1
+        },
+        {
+          "event": "status",
+          "elapsed_ms": 606,
+          "phase": "generating",
+          "attempt": 1
+        },
+        {
+          "event": "status",
+          "elapsed_ms": 1064,
+          "phase": "verifying",
+          "attempt": 1
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 1064,
+          "characters": 414
+        },
+        {
+          "event": "result",
+          "elapsed_ms": 1064,
+          "request_id": "f5c75704-d127-4911-8fb5-7dde4510a7f0"
+        }
+      ],
+      "manual_review": "The 1996 creation, 23 May date and namesake match the retrieved records. The descriptive namesake roles orientalist and historian are not present in the retrieved excerpts; this known semantic coverage limitation remains noted."
+    },
+    {
+      "id": "aitu_unknown_founder",
+      "payload": {
+        "session_id": "profiles-live-08c46623-9191-410a-9c9d-ded53c64eed5",
+        "university_id": "aitu",
+        "city_id": "astana",
+        "message": "Кто является основателем AITU? Если проверенного имени физического лица нет, прямо скажи об этом и дай официальный источник.",
+        "lang": "auto",
+        "language_explicit": false,
+        "history": []
+      },
+      "http_status": 200,
+      "status": "ok",
+      "elapsed_ms": 958,
+      "provider_status": "ok",
+      "llm_backend": "gemini",
+      "university_id": "aitu",
+      "city_id": "astana",
+      "lang": "ru",
+      "expected_lang": "ru",
+      "request_id": "35c9600d-7249-4edc-a4f4-cc0e69d9c303",
+      "answer": "В официальных источниках Astana IT University (AITU) имя конкретного физического лица или наименование в качестве учредителя не указано [S46]. Страница устава университета содержит решение учредителя, но само имя или название организации в документах не раскрывается [S46].\n\nВы можете ознакомиться с информацией на официальном сайте университета:\nhttps://astanait.edu.kz/ [S46]",
+      "sources": [
+        {
+          "id": "S46",
+          "url": "https://astanait.edu.kz/",
+          "title": "Unknown profile field",
+          "university_id": "aitu"
+        },
+        {
+          "id": "S45",
+          "url": "https://astanait.edu.kz/wp-content/uploads/2024/02/FDP-Brochure.pdf#page=1",
+          "title": "AITU — Faculty Development Programme brochure (2024)",
+          "university_id": "aitu"
+        },
+        {
+          "id": "S47",
+          "url": "https://astanait.edu.kz/",
+          "title": "Unknown profile field",
+          "university_id": "aitu"
+        },
+        {
+          "id": "S50",
+          "url": "https://astanait.edu.kz/en/mit-munther-dahleh-3-day-bootcamp",
+          "title": "Astana IT University",
+          "university_id": "aitu"
+        },
+        {
+          "id": "S48",
+          "url": "https://astanait.edu.kz/study-at-aitu",
+          "title": "Astana IT University",
+          "university_id": "aitu"
+        },
+        {
+          "id": "S49",
+          "url": "https://astanait.edu.kz/wp-content/uploads/2024/02/FDP-Brochure.pdf#page=1",
+          "title": "AITU — Faculty Development Programme brochure (2024)",
+          "university_id": "aitu"
+        },
+        {
+          "id": "S51",
+          "url": "https://astanait.edu.kz/",
+          "title": "AITU",
+          "university_id": "aitu"
+        },
+        {
+          "id": "S1",
+          "url": "https://astanait.edu.kz/",
+          "title": "AITU",
+          "university_id": "aitu"
+        }
+      ],
+      "citation_ids": [
+        "S46"
+      ],
+      "citations_resolve": true,
+      "sources_isolated": true,
+      "timings": {
+        "total_ms": 955,
+        "first_token_ms": 690,
+        "attempts": 1,
+        "client_total_ms": 958,
+        "client_first_event_ms": 13
+      },
+      "events": [
+        {
+          "event": "meta",
+          "elapsed_ms": 13,
+          "request_id": "35c9600d-7249-4edc-a4f4-cc0e69d9c303"
+        },
+        {
+          "event": "status",
+          "elapsed_ms": 13,
+          "phase": "connecting",
+          "attempt": 1
+        },
+        {
+          "event": "status",
+          "elapsed_ms": 693,
+          "phase": "generating",
+          "attempt": 1
+        },
+        {
+          "event": "status",
+          "elapsed_ms": 958,
+          "phase": "verifying",
+          "attempt": 1
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 958,
+          "characters": 377
+        },
+        {
+          "event": "result",
+          "elapsed_ms": 958,
+          "request_id": "35c9600d-7249-4edc-a4f4-cc0e69d9c303"
+        }
+      ],
+      "manual_review": "No personal or organizational founder is invented. The answer reflects the missing founder name in the verified local profile and provides the official website."
+    }
+  ],
+  "summary": {
+    "completed": 6,
+    "ok": 6,
+    "errors": 0,
+    "all_http_200": true,
+    "elapsed_min_ms": 958,
+    "elapsed_max_ms": 4496,
+    "elapsed_mean_ms": 1762,
+    "attempts": [
+      {
+        "id": "aiu_history",
+        "count": 1
+      },
+      {
+        "id": "nu_partners",
+        "count": 2
+      },
+      {
+        "id": "karu_history_stages",
+        "count": 1
+      },
+      {
+        "id": "aiu_founder_english",
+        "count": 1
+      },
+      {
+        "id": "enu_history_kazakh",
+        "count": 1
+      },
+      {
+        "id": "aitu_unknown_founder",
+        "count": 1
+      }
+    ],
+    "total_attempts": 7,
+    "grounding_repair_observed": [
+      "nu_partners"
+    ],
+    "all_citations_resolve": true,
+    "all_sources_isolated": true,
+    "manual_review_complete": true,
+    "semantic_coverage_notes": [
+      "enu_history_kazakh: descriptive namesake roles are outside the retrieved excerpts."
+    ],
+    "extra_chat_api_calls": 0,
+    "debug_repeats": 0,
+    "frozen": true
+  }
+}

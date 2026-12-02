@@ -1,0 +1,578 @@
+question,language,intent,predicted_intent,confidence
+В АИУ французская языковая практика есть,ru,club_french_speaking,club_french_speaking,0.8955970741656897
+Посчитать вероятность гранта по ЕНТ и специальности,ru,grant_prediction,grant_prediction,0.8175106190312929
+есть ли ежемесячная оплата учебы,ru,tuition_fees,tuition_fees,0.747266109378933
+клуб журналистов в университете AIU,ru,club_journalists,club_journalists,0.9740633817465719
+ITea студенттер клубы,kk,club_itea,club_itea,0.9970196769898052
+скидка на обучение кому положена,ru,tuition_fees,tuition_fees,0.6725972825375512
+AIU песни для студентов есть,ru,club_aiu_tunes,club_media_guys,0.2319157859731937
+Media Guys қайда жазыламын,kk,club_media_guys,club_media_guys,0.9954014535674476
+өте пайдалы рахмет,kk,thanks,thanks,0.9768284304989205
+У клуба клуб журналистов есть страница,ru,club_journalists,club_journalists,0.9394209246010238
+AIU баскетбол спорты студенттерге бар ма,kk,club_basketball,club_basketball,0.9903150449015391
+Zheti Zhargy клуб для студентов,ru,club_zheti_zhargy,club_zheti_zhargy,0.9998827887429358
+благодарю,ru,thanks,thanks,0.9860726495623124
+всё понятно благодарю,ru,thanks,thanks,0.9670479646331994
+Астана халықаралық университетіне шолу,kk,about_university,about_university,0.9278379630256337
+Айтиа в университете AIU,ru,club_itea,club_itea,0.49577055397136266
+как найти общежитие AIU на Аманат,ru,dormitory_addresses,dormitory_addresses,0.9101068343688671
+У клуба альянс студентов есть страница,ru,club_student_alliance,club_student_alliance,0.855724931347149
+қабылдау дедлайны қашан,kk,admission_deadlines,admission_deadlines,0.9832526314064759
+келесі жолы сөйлесеміз,kk,goodbye,goodbye,0.48967628258615387
+дебат секциясына қосылу,kk,student_clubs,student_clubs,0.9015561571249758
+библиотека кітапхана когда открыта,ru,library,library,0.9992508865542801
+контакты клуба AIU Psychology Club,ru,club_psychology,club_psychology,0.9959787266195019
+Грантқа өту ықтималдығымды есептеп көріңіз,kk,grant_prediction,grant_prediction,0.8174885362813549
+Психологиялық студенттік бірлестікке қосылғым келеді,kk,club_psychology,club_psychology,0.48635854107838405
+какой проходной балл на грант в AIU,ru,grants_passing_scores,grants_passing_scores,0.8668841614907269
+АХУ ішінде түрлі студент клубтары бар ма,kk,student_clubs,student_clubs,0.9889691243494665
+студенттерге арналған үйірмелер,kk,student_clubs,student_clubs,0.393641390233645
+в AIU есть AIU Basketball,ru,club_basketball,club_basketball,0.9995229138321016
+схема этажей учебного корпуса,ru,campus_address,campus_address,0.853367539017058
+оқу бағдарламасы қанша жыл,kk,courses_programs,tuition_fees,0.8692998528521635
+Записаться в Адал ұрпақ хочу,ru,club_adal_urpaq,club_adal_urpaq,0.9828964989231459
+как сохранить государственный грант,ru,grants_scholarships,grants_scholarships,0.8354847241172971
+какие условия в AIU Dorms,ru,dormitory_info,dormitory_info,0.9719352705561382
+проживание студентов условия,ru,dormitory_info,dormitory_info,0.4830220580936015
+сәлем студент,kk,greeting,greeting,0.9755345575764967
+сәлеметсіз бе студентпін,kk,greeting,greeting,0.9336728400557766
+AIU студенттік журналистер клубы немен айналысады,kk,club_journalists,club_journalists,0.9343081537659147
+жить в общежитии AIU как,ru,dormitory_info,dormitory_info,0.9866092697616137
+ITea туралы кімге хабарласамын,kk,club_itea,club_itea,0.9355300456116933
+асханадағы тамақ бағасы,kk,canteen,canteen,0.9316248083144862
+Хотелось бы узнать подробнее про AIU Basketball,ru,club_basketball,club_basketball,0.9042942663925537
+AIU Volleyball Team студенттер командасын түсіндіріңіз,kk,club_volleyball,club_volleyball,0.9824743531479094
+Собираются ли в AIU любители французского,ru,club_french_speaking,club_french_speaking,0.9272369676705228
+AIU жаңа студентіне журналистер клубы туралы,kk,club_journalists,club_journalists,0.9578354396255189
+бағдарламалау клубы бар ма,kk,student_clubs,courses_programs,0.40528540427113247
+цены учеба сколько денег,ru,tuition_fees,tuition_fees,0.8957301608114738
+время начала и окончания уроков,ru,schedule,schedule,0.8443123939421315
+өтініш пен аттестатты тапсыру,kk,admission_documents,admission_documents,0.6034761553956304
+криптовалюта бағасы қандай,kk,out_of_scope,out_of_scope,0.32726358756992163
+жеке куәлік көшірмесін тапсыру керек пе,kk,admission_documents,admission_documents,0.7433154796977467
+до завтра помощник,ru,goodbye,goodbye,0.9166215513180397
+Студент резиденциясына фото қажет пе,kk,dormitory_documents,dormitory_documents,0.9880646114903526
+хочу присоединиться к AIU Tunes,ru,club_aiu_tunes,club_aiu_tunes,0.990002590581141
+AIU аспаптар студенттерге бар ма,kk,club_aiu_tunes,club_aiu_tunes,0.2776326111443865
+пока,ru,goodbye,goodbye,0.9962816196189562
+Жатақханаға фотосуреттің өлшемі қандай,kk,dormitory_documents,dormitory_documents,0.9429920830770754
+Студент ITea қатысушысы қалай болады,kk,club_itea,club_itea,0.9334773226935547
+Узнать стоимость учебы на психолога,ru,tuition_fees,tuition_fees,0.9669196822298138
+шәкіртақы мөлшерін білейін,kk,grants_scholarships,grants_scholarships,0.9599078924763479
+жатақхананың мекенжайы,kk,dormitory_addresses,dormitory_info,0.5033402607706967
+Расскажите о студенческой команде Tunes,ru,club_aiu_tunes,club_aiu_tunes,0.928062790379227
+университет асханасын қалай табамын,kk,canteen,campus_address,0.7232486894206109
+келесі сабақ қашан болады,kk,schedule,schedule,0.7490623659584068
+У AIU номер здания на Кабанбай батыра,ru,campus_address,campus_address,0.970745149999038
+клуб музыки для студентов,ru,student_clubs,student_clubs,0.4180165461970413
+альянс студентов студенческий клуб AIU чем занимается,ru,club_student_alliance,club_student_alliance,0.7777186846738874
+Про AIU Journalists можно информацию,ru,club_journalists,club_journalists,0.9810321832917164
+AIU жемқорлыққа қарсы клуб студенттерге бар ма,kk,club_adal_urpaq,club_adal_urpaq,0.9430825607599693
+Общага AIU требует удостоверение родителей,ru,dormitory_documents,dormitory_documents,0.9232659844217265
+Главный кампус АИУ адрес здания,ru,campus_address,campus_address,0.9956618028690858
+Тарихтың оқу жылына төлемі,kk,tuition_fees,tuition_fees,0.9782533958245453
+изменения расписания группы,ru,schedule,schedule,0.9591856898929136
+сельская квота IT сколько баллов,ru,grants_passing_scores,grants_passing_scores,0.8681646794735981
+Adal urpaq қауымдастығының жұмысы туралы,kk,club_adal_urpaq,club_adal_urpaq,0.9762766476657981
+Adal urpaq клубы туралы айт,kk,club_adal_urpaq,club_adal_urpaq,0.9978523264410395
+стоимость учебы за один семестр,ru,tuition_fees,tuition_fees,0.9939320704601258
+колледждегі сабақ уақыты,kk,schedule,schedule,0.9471407024782668
+календарь приемной кампании,ru,admission_deadlines,admission_deadlines,0.9400698261139545
+Студент резиденциясына анықтамалар тізімі,kk,dormitory_documents,dormitory_documents,0.7835965985355215
+где найти страницу Media Guys,ru,club_media_guys,club_media_guys,0.9891685320940025
+можно забронировать место в общаге,ru,dormitory_info,dormitory_info,0.9039798839192226
+емтиханнан өтпесем не істеймін,kk,exams_retake,exams_retake,0.9712373486374581
+напиши смешную шутку,ru,out_of_scope,out_of_scope,0.2339135628649418
+в AIU есть French-speaking club,ru,club_french_speaking,club_french_speaking,0.9992815056404485
+где купить горячий обед,ru,canteen,canteen,0.7213818563054064
+грант бөлінген орындар саны,kk,grants_scholarships,grants_scholarships,0.46103711734996705
+талапкер сұрақтарына арналған байланыс,kk,contacts,contacts,0.8054508411260239
+қос дипломға серіктес ЖОО қайсы,kk,double_degree,double_degree,0.9637257991238648
+мемлекеттік грант конкурсының шарттары,kk,grants_scholarships,grants_scholarships,0.7900270843948269
+какую специальность можно выбрать,ru,courses_programs,courses_programs,0.8772212019732188
+кому дают повышенную стипендию,ru,grants_scholarships,grants_scholarships,0.9679826150591188
+емейл приемной комиссии,ru,contacts,contacts,0.9691876833344577
+Astana International University кім басқарады,kk,about_university,about_university,0.9191396619760154
+"Мой ЕНТ 94, оцени грант",ru,grant_prediction,grant_prediction,0.8238862721948936
+чем занимается AIU Tunes,ru,club_aiu_tunes,club_aiu_tunes,0.9983702490491385
+қабылдау құжаттар пакеті қандай,kk,admission_documents,admission_documents,0.9069189749044184
+поступление какие справки собрать,ru,admission_documents,admission_documents,0.8948729793552594
+когда встречи AIU Student Alliance,ru,club_student_alliance,club_student_alliance,0.9949023319336788
+AIU жаңа студентіне ITea туралы,kk,club_itea,club_itea,0.9700398570695695
+қызметкермен сөйлескім келеді,kk,contacts,contacts,0.31393776524026457
+Zheti Zhargy: кого спросить о встречах,ru,club_zheti_zhargy,club_zheti_zhargy,0.9809886610478071
+Где почитать правила участия в Adal urpaq,ru,club_adal_urpaq,club_adal_urpaq,0.9521076986107885
+Аманат жатақханасында қанша орын,kk,dormitory_addresses,dormitory_addresses,0.7655123976231506
+AIU Tunes деген не,kk,club_aiu_tunes,club_aiu_tunes,0.9992301973479195
+емтиханнан құладым не болады,kk,exams_retake,exams_retake,0.9334780712715088
+Какие цели у клуба AIU Volleyball Team,ru,club_volleyball,club_volleyball,0.9949265715756833
+көп рахмет,kk,thanks,thanks,0.9916268773822078
+как пройти в кабинет через главный вход,ru,campus_address,campus_address,0.9910508838705323
+контакты клуба ITea,ru,club_itea,club_itea,0.9768570051190232
+расположение зданий на территории,ru,campus_address,campus_address,0.48269451312668216
+кітапты үйге алып кетуге бола ма,kk,library,library,0.6578916447366748
+сессиядан құладым қайта тапсыру керек,kk,exams_retake,exams_retake,0.9971158062392684
+когда пересдача сессии,ru,exams_retake,exams_retake,0.9736598269385409
+студенттік өзін өзі басқаруға қосылу,kk,student_clubs,student_clubs,0.7559077255529976
+алғашқы жұптың басталуы нешеде,kk,schedule,schedule,0.5942533092539726
+нужна схема кампуса,ru,campus_address,campus_address,0.7889193989979248
+оқуға түсу үшін анықтама тізімі,kk,admission_documents,admission_documents,0.7730043394368243
+B009 ауыл грантының балы,kk,grants_passing_scores,grants_passing_scores,0.9150478863352346
+К кому обратиться насчет AIU Volleyball Team,ru,club_volleyball,club_volleyball,0.9806870118309873
+Бөлме алу үшін студент билеті қажет пе,kk,dormitory_documents,dormitory_documents,0.6431087655170087
+AIU студенттік ITea немен айналысады,kk,club_itea,club_itea,0.9683786325888677
+В какие клубы вступают студенты АИУ,ru,student_clubs,student_clubs,0.9059767883901999
+Какие фотографии требует студенческое общежитие,ru,dormitory_documents,dormitory_documents,0.7859066607333615
+Adal urpaq қосылғым келеді,kk,club_adal_urpaq,club_adal_urpaq,0.9950004876466083
+AIU Journalists когда собираются студенты,ru,club_journalists,club_journalists,0.9855036227727594
+подробнее о студенческом клубе French-speaking club,ru,club_french_speaking,club_french_speaking,0.9896187997135332
+стипендия для первого курса,ru,grants_scholarships,grants_scholarships,0.8978677782267137
+АИУ общежитие размер фотокарточек,ru,dormitory_documents,dormitory_documents,0.46319514126091926
+AIU кейсы по психологии для студентов есть,ru,club_psychology,club_psychology,0.9616885396297912
+студенттердің тұру жағдайлары,kk,dormitory_info,dormitory_info,0.21009429857504772
+корпуса университета где находятся,ru,campus_address,campus_address,0.9527159550567496
+когда выплачивают стипендию,ru,grants_scholarships,grants_scholarships,0.9562977942487352
+AIU Student Alliance бетін қайдан табамын,kk,club_student_alliance,club_student_alliance,0.9881935102469555
+расскажи о клубе AIU Student Alliance,ru,club_student_alliance,club_student_alliance,0.9946546106381438
+қабылдау комиссиясы номер телефона,kk,contacts,contacts,0.9969053307451513
+сессия кестесі қайда,kk,schedule,exams_retake,0.6063870957791764
+есть студенческое кафе,ru,canteen,canteen,0.8642888795340418
+жатақханадағы бөлменің шарттары,kk,dormitory_info,dormitory_info,0.7318943726012699
+Студенту как стать участником AIU Psychology Club,ru,club_psychology,club_psychology,0.9788761411687109
+успею ли я подать документы в августе,ru,admission_deadlines,admission_documents,0.8519152285661856
+Студентов семь тысяч в АИУ это правда,ru,about_university,about_university,0.6067606958653046
+общежитие Аманат какой номер дома,ru,dormitory_addresses,dormitory_addresses,0.8742208584027669
+чем занимается AIU Volleyball Team,ru,club_volleyball,club_volleyball,0.9940674935711583
+время открытия читального зала,ru,library,library,0.45978894229878486
+список документов абитуриента,ru,admission_documents,admission_documents,0.6490564962958052
+как вступить в French-speaking club,ru,club_french_speaking,club_french_speaking,0.9954129917450596
+сәлем здравствуйте бот,kk,greeting,greeting,0.9997065472499104
+Zheti Zhargy где записаться,ru,club_zheti_zhargy,club_zheti_zhargy,0.9982669722340636
+АХУ қабылдау кеңсесінің ватсабы,kk,contacts,contacts,0.804126310474906
+Для получения комнаты нужен студенческий билет,ru,dormitory_documents,dormitory_documents,0.8054837849059766
+double degree қайда өтініш беру,kk,double_degree,admission_deadlines,0.35394226370778104
+маршрут до колледжа,ru,campus_address,campus_address,0.8126607805092224
+AIU театр қауымдастығы студенттерге бар ма,kk,club_ozge_theatre,club_ozge_theatre,0.6302003853975555
+какие бумаги отнести для поступления,ru,admission_documents,admission_documents,0.96952648391347
+АХУ менеджментінде бір жыл оқуға төлем,kk,tuition_fees,tuition_fees,0.9449923118256932
+Фотоснимки 3х4 сколько для общежития,ru,dormitory_documents,dormitory_documents,0.9715222414913194
+AIU құқық ғылымы қауымдастығы студенттерге бар ма,kk,club_zheti_zhargy,club_zheti_zhargy,0.5497478442436445
+кому позвонить о проживании,ru,dormitory_info,contacts,0.21504129497380406
+специальности после школы,ru,courses_programs,courses_programs,0.8091584469867369
+AIU Student Alliance клубының байланысы,kk,club_student_alliance,club_student_alliance,0.9959785355380946
+Студенттер жатақханасы қандай фотосурет сұрайды,kk,dormitory_documents,dormitory_documents,0.9194519257956967
+Қаржыға жылына қанша төлейміз,kk,tuition_fees,tuition_fees,0.6666759940218009
+Общежитие АИУ студбилет документы,ru,dormitory_documents,dormitory_documents,0.8376787176112178
+күлкілі әзіл айтып берші,kk,out_of_scope,out_of_scope,0.6679065204639952
+Хотелось бы узнать подробнее про AIU Volleyball Team,ru,club_volleyball,club_volleyball,0.9361351518299235
+французский клуб студенческий клуб AIU чем занимается,ru,club_french_speaking,club_french_speaking,0.910572846785806
+в AIU есть AIU Journalists,ru,club_journalists,club_journalists,0.9995586158141263
+АИУ главный учебный корпус адрес,ru,campus_address,campus_address,0.992920515865512
+телефон приемной комиссии,ru,contacts,contacts,0.9949586906135061
+ITea қауымдастығының жұмысы туралы,kk,club_itea,club_itea,0.9442816907722176
+где список студенческих объединений,ru,student_clubs,student_clubs,0.9545004130863439
+крайняя дата поступления,ru,admission_deadlines,admission_deadlines,0.6535893544089039
+AIU құқық бағдарламасының бағасы,kk,tuition_fees,tuition_fees,0.3869269499873427
+можно готовить на кухне общежития,ru,dormitory_info,dormitory_documents,0.3330270281065085
+какие документы для общежития AIU,ru,dormitory_documents,dormitory_documents,0.9844135408261985
+мерси за помощь,ru,thanks,thanks,0.978906846379463
+как закрыть академическую задолженность,ru,exams_retake,exams_retake,0.9309564068709394
+қабылдау науқанының уақыты,kk,admission_deadlines,admission_deadlines,0.8832797832198377
+салам досым,kk,greeting,greeting,0.9546320872313648
+Zheti Zhargy кездесуі қашан,kk,club_zheti_zhargy,club_zheti_zhargy,0.996079414681329
+Zheti Zhargy кездесулерін кімнен сұрасам болады,kk,club_zheti_zhargy,club_zheti_zhargy,0.9507500611746622
+кітапханашыны қалай табамын,kk,library,library,0.9662236039261497
+студенттер жатақханасы қайда,kk,dormitory_addresses,dormitory_addresses,0.6162243510373087
+вычисли корень из числа,ru,out_of_scope,admission_deadlines,0.14489457331139022
+AIU талапкері қайда қоңырау шалады,kk,contacts,contacts,0.27710912957328643
+курсы по программированию доступны,ru,courses_programs,courses_programs,0.9082847669038923
+ITea клубының мақсаты қандай,kk,club_itea,club_itea,0.9632798459634915
+Дай статистический прогноз гранта для меня,ru,grant_prediction,grant_prediction,0.9505322869970787
+AIU психологияны талқылау студенттерге бар ма,kk,club_psychology,club_psychology,0.903107791549978
+түсу туралы адамнан көмек керек,kk,contacts,admission_documents,0.49740580960932773
+емтихан тапсыруға екінші мүмкіндік,kk,exams_retake,exams_retake,0.8964971928538938
+AIU баскетбол секциясы студенттерге бар ма,kk,club_basketball,club_basketball,0.9741034248717644
+дата окончания подачи заявлений,ru,admission_deadlines,admission_deadlines,0.9507945667814748
+Ozge theatre студенттер клубы,kk,club_ozge_theatre,club_ozge_theatre,0.9990652886043614
+басқа қаладан келгендерге жатақхана,kk,dormitory_info,dormitory_info,0.8645388158018034
+общежитиеге құжаттар қандай,kk,dormitory_documents,admission_documents,0.481743714781538
+сау бол рахмет,kk,goodbye,thanks,0.5600542089657511
+пакет документов для колледжа,ru,admission_documents,admission_documents,0.4025464307129206
+контакты клуба AIU Basketball,ru,club_basketball,club_basketball,0.995125474304067
+AIU театр үйірмесі студенттерге бар ма,kk,club_ozge_theatre,club_ozge_theatre,0.6816568712786146
+на этом всё до свидания,ru,goodbye,goodbye,0.9245164458071625
+құжаттарымды қалай жіберемін,kk,admission_documents,admission_documents,0.8899423098025351
+Родительский паспорт и фото при поселении,ru,dormitory_documents,dormitory_documents,0.9182130459152177
+Как зовут ректора Международного университета,ru,about_university,about_university,0.7981939177803028
+AIU Basketball клуб для студентов,ru,club_basketball,club_basketball,0.9988943834368974
+топтың сабағы қай кезде,kk,schedule,campus_address,0.1633132776490153
+AIU ішінде AIU Journalists бар ма,kk,club_journalists,club_journalists,0.9976385746851577
+бір семестрдің бағасы қанша,kk,tuition_fees,tuition_fees,0.6756619339282891
+Менеджмент грантына түсу мүмкіндігімді бағалаңыз,kk,grant_prediction,grant_prediction,0.9096322092461473
+Оцени вероятность гранта по моему баллу,ru,grant_prediction,grant_prediction,0.9917697175586182
+Мырзагалиева ректор AIU,ru,about_university,about_university,0.9597278451253372
+академиялық қарызды жабу уақыты,kk,exams_retake,exams_retake,0.9298677696824718
+асхана меню на сегодня қандай,kk,canteen,canteen,0.9452814516954161
+когда дедлайн құжат қабылдау,ru,admission_deadlines,admission_deadlines,0.9981213690690308
+AIU развитие в IT для студентов есть,ru,club_itea,club_itea,0.8652093486476666
+куда подать на double degree,ru,double_degree,grants_scholarships,0.1271663580171798
+Университетте французша сөйлесу үйірмесі бар ма,kk,club_french_speaking,club_french_speaking,0.9391301135016893
+Куда студенты ходят после учебы по клубам,ru,student_clubs,student_clubs,0.3483436241522792
+студенческая столовая часы работы,ru,canteen,canteen,0.8797636362086557
+салют,ru,greeting,greeting,0.856247009034728
+сәлем көмек сұрайын деп едім,kk,greeting,greeting,0.9375815652086473
+Про AIU Student Alliance можно информацию,ru,club_student_alliance,club_student_alliance,0.9861371470355283
+Жеті жарғы клуб для новичка в AIU,ru,club_zheti_zhargy,club_zheti_zhargy,0.9865594587918083
+какие курсы доступны,ru,courses_programs,courses_programs,0.7093432992247147
+доброго дня вам,ru,greeting,greeting,0.8455579665686539
+Media Guys клубының парақшасы бар ма,kk,club_media_guys,club_media_guys,0.9876077768342779
+AIU қабылдау кеңесшісінің контактісі,kk,contacts,contacts,0.9797593712874765
+Какие цели у клуба French-speaking club,ru,club_french_speaking,club_french_speaking,0.9933026280210834
+сау бол до встречи,kk,goodbye,goodbye,0.9995397099566076
+рақмет,kk,thanks,thanks,0.9947957669141304
+оқуға түсу үшін ең төменгі балл,kk,minimum_score,minimum_score,0.9685141767172039
+AIU грант конкурс результат,ru,grants_passing_scores,grants_passing_scores,0.4223239147381806
+АХУ деген қандай оқу орны,kk,about_university,tuition_fees,0.4300982624410074
+асханада түскі ас қанша тұрады,kk,canteen,canteen,0.96787456340668
+как добраться до кампуса,ru,campus_address,campus_address,0.9162094122503553
+какая цена семестра,ru,tuition_fees,tuition_fees,0.699454897743418
+документы можно подать через сайт,ru,admission_documents,admission_documents,0.7281125059427155
+AIU Basketball жайлы көбірек білгім келеді,kk,club_basketball,club_basketball,0.9507525409319606
+Перечислите клубы университета AIU,ru,student_clubs,about_university,0.4617525378702424
+стоимость платного отделения,ru,tuition_fees,tuition_fees,0.7207818177454419
+где находится университет,ru,campus_address,campus_address,0.5093004628075384
+AIU баскетбол үйірмесі студенттерге бар ма,kk,club_basketball,club_basketball,0.9752654890579391
+мне нужен медицинский диагноз,ru,out_of_scope,out_of_scope,0.5265230243924214
+"Набрал 95 баллов, каковы мои шансы получить грант?",ru,grant_prediction,grant_prediction,0.9141502665456592
+AIU ішінде French-speaking club бар ма,kk,club_french_speaking,club_french_speaking,0.9972356654328549
+не прошел экзамен что дальше,ru,exams_retake,exams_retake,0.9589924852629884
+қабылдау кеңесшісіне қалай жазамын,kk,contacts,contacts,0.8193742536778343
+минимальный балл для зачисления,ru,minimum_score,minimum_score,0.9964500930595611
+Adal urpaq қайда жазыламын,kk,club_adal_urpaq,club_adal_urpaq,0.9959351837894244
+AIU қандай университет,kk,about_university,about_university,0.9803294270216788
+оқырман билетін қалай ашамын,kk,library,out_of_scope,0.38069837230123055
+до встречи,ru,goodbye,goodbye,0.9734558036091785
+сізге рахмет,kk,thanks,thanks,0.9980133525472541
+AIU Psychology Club жайлы көбірек білгім келеді,kk,club_psychology,club_psychology,0.9619481999992683
+заполнение анкеты абитуриента,ru,admission_documents,admission_documents,0.8205326150417691
+ертеңгі жұптар кестесі,kk,schedule,schedule,0.9616451962993096
+AIU научное правовое сообщество для студентов есть,ru,club_zheti_zhargy,club_ozge_theatre,0.2679484479583427
+AIU баскетбол для студентов есть,ru,club_basketball,club_basketball,0.9964398192181891
+конкурс государственных грантов,ru,grants_scholarships,grants_scholarships,0.47063616937254155
+AIU актерлік шығармашылық студенттерге бар ма,kk,club_ozge_theatre,club_aiu_tunes,0.24308250517436344
+стоимость питания в столовой,ru,canteen,canteen,0.9943421103231748
+какая цена криптовалюты,ru,out_of_scope,tuition_fees,0.3631316377920364
+AIU волейболшылар студенттерге бар ма,kk,club_volleyball,club_volleyball,0.8072481844451502
+Жинаған 112 балыммен грантқа шансим бар ма,kk,grant_prediction,grant_prediction,0.9572044793963066
+здравствуй помощник,ru,greeting,greeting,0.9835274937971853
+AIU Psychology Club студенттер клубы,kk,club_psychology,club_psychology,0.9995870421298712
+в AIU есть AIU Volleyball Team,ru,club_volleyball,club_volleyball,0.9995504979170947
+аттестаттың түпнұсқасы керек пе,kk,admission_documents,admission_documents,0.8957126378329258
+вегетарианские блюда на обед,ru,canteen,canteen,0.6202947173198992
+прощаюсь с тобой,ru,goodbye,goodbye,0.3313104455895495
+AIU жатақханалары қай көшелерде,kk,dormitory_addresses,dormitory_addresses,0.5200529613218718
+есть ли скидки на оплату обучения,ru,tuition_fees,tuition_fees,0.5249621360630444
+Почта info университета AIU,ru,contacts,about_university,0.8594855046655256
+AIU Student Alliance клубының мақсаты қандай,kk,club_student_alliance,club_student_alliance,0.99143272297772
+Требования к документам при поселении в резиденцию,ru,dormitory_documents,dormitory_documents,0.8965091627984368
+напиши сочинение вместо меня,ru,out_of_scope,grant_prediction,0.09634427382540757
+оқуға түсу шегі мен грант балын ажырат,kk,minimum_score,minimum_score,0.8420279375399367
+хочу присоединиться к AIU Psychology Club,ru,club_psychology,club_psychology,0.9928574176112435
+где найти страницу Zheti Zhargy,ru,club_zheti_zhargy,club_zheti_zhargy,0.9922799282842052
+бірінші курсқа робототехника үйірмесі,kk,student_clubs,student_clubs,0.86967836758051
+грантқа өту шегін қайдан көремін,kk,grants_passing_scores,grants_passing_scores,0.37524045616584756
+университет AIU с какого года работает,ru,about_university,about_university,0.8956356824398904
+волейбол студенческий клуб AIU чем занимается,ru,club_volleyball,club_volleyball,0.8209470373987456
+социальные выплаты стипендии,ru,grants_scholarships,grants_scholarships,0.9817060751079278
+грант B041 проходной балл 2025,ru,grants_passing_scores,grants_passing_scores,0.9570299506707818
+French-speaking club қайда жазыламын,kk,club_french_speaking,club_french_speaking,0.9962227156362213
+Media Guys бетін қайдан табамын,kk,club_media_guys,club_media_guys,0.9857230600441876
+"Менде 102 балл, психологияға грант жетеді ме?",kk,grant_prediction,grants_passing_scores,0.7932249002650854
+B018 ең төменгі шекті балл,kk,minimum_score,minimum_score,0.9304278789985854
+оқу ақысы қанша,kk,tuition_fees,tuition_fees,0.9767314338971356
+АХУ француз тілдік тәжірибе бар ма,kk,club_french_speaking,club_french_speaking,0.9757444929228094
+кто победил на выборах,ru,out_of_scope,out_of_scope,0.39136781826741646
+сколько стоит биткоин,ru,out_of_scope,tuition_fees,0.46574097906280487
+оқу бағыттары қандай,kk,courses_programs,tuition_fees,0.7526028770867422
+Өзге қатарына жазылсам деймін,kk,club_ozge_theatre,club_ozge_theatre,0.4566195610911967
+Ozge theatre клубы туралы айт,kk,club_ozge_theatre,club_ozge_theatre,0.9987643459861509
+AIU психология клубы студенттерге бар ма,kk,club_psychology,club_psychology,0.9952475786619734
+Про Adal urpaq можно информацию,ru,club_adal_urpaq,club_adal_urpaq,0.9805163979981912
+список документов для заселения,ru,dormitory_documents,dormitory_documents,0.9731678081547233
+общага на Аманат адрес,ru,dormitory_addresses,dormitory_addresses,0.9862832398340847
+AIU Tunes бетін қайдан табамын,kk,club_aiu_tunes,club_aiu_tunes,0.9888275907846313
+жатақхана әкімшілігінің байланысы,kk,dormitory_info,dormitory_info,0.7763138031569823
+бірінші сабақ қай уақытта,kk,schedule,schedule,0.9802236266323351
+Расскажите о студенческой команде Adal urpaq,ru,club_adal_urpaq,club_adal_urpaq,0.9771807146776152
+АХУ жеті мың студенті бар деген рас па,kk,about_university,club_zheti_zhargy,0.24126775666400813
+жоғарылатылған шәкіртақы мөлшері,kk,grants_scholarships,grants_scholarships,0.9755021752640924
+Право цена за учебу на год,ru,tuition_fees,tuition_fees,0.994508982398952
+AIU ақылы оқуға түсу шегі қандай,kk,minimum_score,minimum_score,0.9835736294160715
+расскажи о клубе AIU Journalists,ru,club_journalists,club_journalists,0.9971023392646864
+Университет ішінде қандай клуб ашылған,kk,student_clubs,student_clubs,0.4995892235354888
+AIU против коррупции студенты для студентов есть,ru,club_adal_urpaq,club_adal_urpaq,0.4181466665979539
+срок погашения академического долга,ru,exams_retake,exams_retake,0.44006831496692456
+AIU психологический клуб для студентов есть,ru,club_psychology,club_psychology,0.9485762418658988
+көмек үшін рақмет,kk,thanks,thanks,0.9711235757043527
+оқу төлемін бөліп төлеуге бола ма,kk,tuition_fees,tuition_fees,0.7796584350113253
+К кому обратиться насчет AIU Psychology Club,ru,club_psychology,club_psychology,0.9714489228197511
+номер сотрудника по приему,ru,contacts,contacts,0.9583336057774337
+какие есть направления образования,ru,courses_programs,courses_programs,0.8766088817553859
+AIU Basketball: кого спросить о встречах,ru,club_basketball,club_basketball,0.9749303239575934
+студенттерге арналған гранттар,kk,grants_scholarships,grants_scholarships,0.35533515049655084
+где университетское кафе,ru,canteen,canteen,0.9738371960991712
+когда встречи Zheti Zhargy,ru,club_zheti_zhargy,club_zheti_zhargy,0.9961850639822181
+оқуға түсуге фотосурет қажет пе,kk,admission_documents,dormitory_documents,0.5478086703777942
+Ozge theatre қандай қауымдастық,kk,club_ozge_theatre,club_ozge_theatre,0.9902197344224003
+У клуба Айтиа есть страница,ru,club_itea,club_itea,0.6928319865176723
+журналистер клубы қатарына жазылсам деймін,kk,club_journalists,club_journalists,0.8122548842345175
+клуб дебатов какие условия,ru,student_clubs,student_clubs,0.6626105667689087
+талапкерлерге арналған телефон нөмірі,kk,contacts,contacts,0.9302691345990347
+French-speaking club бетін қайдан табамын,kk,club_french_speaking,club_french_speaking,0.9898557864875777
+Студенттік үйірмелердің толық тізімі,kk,student_clubs,student_clubs,0.8254093335592669
+AIU Volleyball Team студенттік клубы туралы толық айт,kk,club_volleyball,club_volleyball,0.9860471527304121
+рахмет бот,kk,thanks,thanks,0.9926665567974227
+Media Guys қандай қауымдастық,kk,club_media_guys,club_media_guys,0.9944294571454305
+сәлеметсің бе,kk,greeting,greeting,0.9244917295357026
+Куда звонить абитуриенту AIU,ru,contacts,admission_documents,0.21410126523894424
+сау бол,kk,goodbye,goodbye,0.9972225476018547
+Какой выбор внеучебных объединений,ru,student_clubs,student_clubs,0.44267861662847147
+Спрогнозируй грант на менеджмент,ru,grant_prediction,grants_passing_scores,0.4887512300527774
+AIU контент жасау студенттерге бар ма,kk,club_media_guys,club_media_guys,0.5231256074975593
+комиссияның емейл мекенжайы,kk,contacts,contacts,0.4909718409042754
+Шертер общага где находится,ru,dormitory_addresses,dormitory_addresses,0.9006846536073981
+как получить место в общежитии,ru,dormitory_info,dormitory_info,0.9916090929907629
+Название AIU Basketball какой это клуб,ru,club_basketball,club_basketball,0.9788375082630115
+кешкі оқу бағдарламалары,kk,courses_programs,tuition_fees,0.38341348433689665
+на сегодня всё пока,ru,goodbye,goodbye,0.639437368251993
+ITea бойынша ақпарат берші,kk,club_itea,club_itea,0.9187294392840427
+какая плата за семестр,ru,tuition_fees,tuition_fees,0.9074215054095427
+адрес колледжа,ru,campus_address,campus_address,0.8097460342347103
+негізгі кіреберіске қалай өтемін,kk,campus_address,campus_address,0.8491906582724185
+AIU Dorms орын алу құжаттары,kk,dormitory_documents,dormitory_info,0.7146266497265785
+бай бай,ru,goodbye,campus_address,0.1406070591846075
+общежитие на улице Булбул номер,ru,dormitory_addresses,dormitory_addresses,0.9503370213878836
+общага AIU қандай жағдай,kk,dormitory_info,dormitory_info,0.8925636631394566
+AIU Basketball немен айналысады,kk,club_basketball,club_basketball,0.9958959566263725
+где список обладателей грантов,ru,grants_scholarships,grants_scholarships,0.29253054695848796
+AIU музыка қауымдастығы студенттерге бар ма,kk,club_aiu_tunes,club_aiu_tunes,0.8418172476109215
+әңгімені аяқтайық,kk,goodbye,out_of_scope,0.09121772421671143
+картаға ақша жібер,kk,out_of_scope,tuition_fees,0.3724426699692031
+адрес главного учебного здания,ru,campus_address,campus_address,0.9502688998198985
+қабылдаудың нақты күндері,kk,admission_deadlines,admission_deadlines,0.4711579837920434
+как отправить сканы документов,ru,admission_documents,admission_documents,0.35619492073518577
+Астана халықаралық университеті студенттерінің саны,kk,about_university,about_university,0.990234345168878
+академиялық берешекті жою мерзімдері,kk,exams_retake,exams_retake,0.9069756447801302
+Грантқа түсу ықтималдығын бағалаңыз,kk,grant_prediction,grant_prediction,0.9327437538766248
+жақсы қал,kk,goodbye,goodbye,0.9504745746375793
+AIU общаться по французски для студентов есть,ru,club_french_speaking,club_french_speaking,0.9433696038838485
+как зарегистрироваться в библиотеке,ru,library,library,0.972766880892161
+ассалаумағалейкум көмекші,kk,greeting,greeting,0.9846898740509836
+в AIU есть Ozge theatre,ru,club_ozge_theatre,club_ozge_theatre,0.9999190346227371
+өтінішті қай күнге дейін беруге болады,kk,admission_deadlines,admission_deadlines,0.7447506582812198
+мне нужен библиотекарь,ru,library,library,0.8413334068561872
+реши домашку по математике,ru,out_of_scope,out_of_scope,0.8932580914344133
+тамызда құжат тапсыруға үлгеремін бе,kk,admission_deadlines,admission_documents,0.4198194024678313
+AIU Psychology Club когда собираются студенты,ru,club_psychology,club_psychology,0.9926066655122153
+қандай мамандық таңдай аламын,kk,courses_programs,courses_programs,0.8919575064267801
+ай сайынғы оқу ақысы,kk,tuition_fees,tuition_fees,0.9434200395469758
+саясат туралы сөйлесейік,kk,out_of_scope,out_of_scope,0.13524141325996553
+Информация о студенческих сервисах AIU,ru,about_university,student_clubs,0.43270920083319464
+колледжге кіретін есік қайда,kk,campus_address,canteen,0.18360740486351199
+пока сау бол көмекші,ru,goodbye,goodbye,0.9989152223733289
+AIU Student Alliance бойынша ақпарат берші,kk,club_student_alliance,club_student_alliance,0.9807885272800054
+AIU студент құқығын қорғау студенттерге бар ма,kk,club_student_alliance,club_student_alliance,0.6123608527682676
+оқу төлем мерзімі қандай,kk,tuition_fees,admission_deadlines,0.4869971301669866
+студент клубтарының іс шаралары,kk,student_clubs,student_clubs,0.9861927196409159
+бағдарламалау курстары ашық па,kk,courses_programs,courses_programs,0.7197926012574369
+ертеңгі оқу сабақтары,kk,schedule,schedule,0.6270141537091577
+столовая работает вечером,ru,canteen,canteen,0.8391792544991618
+AIU Student Alliance қатысу ережесін қайдан оқимын,kk,club_student_alliance,club_student_alliance,0.9724881843725112
+расскажи про Международный университет Астана,ru,about_university,about_university,0.9597923588638931
+оқу сабақтарының апталық кестесі,kk,schedule,schedule,0.8139243105376379
+Клубы на территории AIU какие бывают,ru,student_clubs,student_clubs,0.3901431889090612
+Zheti Zhargy клубы туралы айт,kk,club_zheti_zhargy,club_zheti_zhargy,0.9991685720797061
+кампуста қайда тамақтануға болады,kk,canteen,canteen,0.6738599467854656
+на заселение какие документы взять,ru,dormitory_documents,dormitory_documents,0.5994651502256262
+всего хорошего,ru,goodbye,goodbye,0.9421678819780474
+Клуб общения на французском для студентов,ru,club_french_speaking,club_french_speaking,0.9858417259109918
+French-speaking club қандай қауымдастық,kk,club_french_speaking,club_french_speaking,0.9942068372031273
+шәкіртақы тағайындау ережелері,kk,grants_scholarships,grants_scholarships,0.944897007870514
+кабылдау кашан бітеді,kk,admission_deadlines,admission_deadlines,0.9672411229724518
+Жеті жарғы клубының парақшасы бар ма,kk,club_zheti_zhargy,club_zheti_zhargy,0.96209207290407
+AIU студенческие журналисты для студентов есть,ru,club_journalists,club_journalists,0.8739448191605964
+как вступить в Media Guys,ru,club_media_guys,club_media_guys,0.9963118751198651
+Астана халықаралық университеті туралы,kk,about_university,about_university,0.9750218984876556
+Ozge theatre клуб для студентов,ru,club_ozge_theatre,club_ozge_theatre,0.9998384877253143
+Adal urpaq немен айналысады,kk,club_adal_urpaq,club_adal_urpaq,0.9975826302965275
+AIU IT студенттері студенттерге бар ма,kk,club_itea,club_itea,0.9735481968273417
+нақты қабылдау күндерін көрсет,kk,admission_deadlines,admission_deadlines,0.5635531584284992
+Хотелось бы узнать подробнее про Ozge theatre,ru,club_ozge_theatre,club_ozge_theatre,0.9324981372309824
+АХУ жатақханасына фотокарточка өлшемдері,kk,dormitory_documents,dormitory_documents,0.8305337437437379
+спокойной ночи,ru,goodbye,goodbye,0.7054261026212504
+AIU Journalists кездесуі қашан,kk,club_journalists,club_journalists,0.9964564884346271
+Media Guys клуб для студентов,ru,club_media_guys,club_media_guys,0.9996908158386429
+AIU Volleyball Team студенттер қашан жиналады,kk,club_volleyball,club_volleyball,0.990074133937362
+Шертер 11 неше орын бар,kk,dormitory_addresses,dormitory_addresses,0.8519026098936775
+с каким баллом выиграли грант,ru,grants_passing_scores,grants_passing_scores,0.384407180877122
+AIU Tunes студенттер клубы,kk,club_aiu_tunes,club_aiu_tunes,0.9982693450434987
+Tunes жайлы көбірек білгім келеді,kk,club_aiu_tunes,club_aiu_tunes,0.8155416257757743
+поставь диагноз по симптомам,ru,out_of_scope,out_of_scope,0.6178015521079195
+қабылдау бөлімінің телефоны мен кестесі,kk,contacts,contacts,0.9416073294531427
+плохая оценка на экзамене как исправить,ru,exams_retake,exams_retake,0.7531106476350465
+буфет бар ма,kk,canteen,canteen,0.985813925368193
+кітапхана где взять учебник,kk,library,library,0.9992142424114269
+оқу ғимараттарының картасы,kk,campus_address,campus_address,0.7071113599407665
+оқуға түсуге қашан өтініш беремін,kk,admission_deadlines,admission_deadlines,0.6414826076604628
+учиться платно какая стоимость,ru,tuition_fees,tuition_fees,0.7330479650034281
+робототехника кружок есть,ru,student_clubs,student_clubs,0.8188016415400731
+всё ясно огромное спасибо,ru,thanks,thanks,0.9513200998274638
+колледжде оқу бағасы қанша,kk,tuition_fees,tuition_fees,0.9609403618319409
+AIU Psychology Club қандай қауымдастық,kk,club_psychology,club_psychology,0.9968485585772655
+AIU студенттік Tunes немен айналысады,kk,club_aiu_tunes,club_aiu_tunes,0.9633014513663154
+Adal urpaq туралы кімге хабарласамын,kk,club_adal_urpaq,club_adal_urpaq,0.9829197140968151
+оқулықтардың цифрлық каталогы бар ма,kk,library,courses_programs,0.43379285055914185
+AIU Psychology Club қайда жазыламын,kk,club_psychology,club_psychology,0.9964276224147312
+как пересдать емтихан снова,ru,exams_retake,exams_retake,0.9959652902887668
+как получить допуск к пересдаче,ru,exams_retake,exams_retake,0.8240947174627776
+что такое Ozge theatre,ru,club_ozge_theatre,club_ozge_theatre,0.9986583761831844
+Хотелось бы узнать подробнее про Adal urpaq,ru,club_adal_urpaq,club_adal_urpaq,0.9023475425916568
+на менеджмент по квоте проходной,ru,grants_passing_scores,grants_passing_scores,0.30857698522201754
+Заселение в общежитие пакет справок,ru,dormitory_documents,dormitory_documents,0.47557771458017817
+Tunes студенттер қашан жиналады,kk,club_aiu_tunes,club_aiu_tunes,0.9732227484810215
+Zheti Zhargy қосылғым келеді,kk,club_zheti_zhargy,club_zheti_zhargy,0.9958954751538228
+өтініш тапсырудың дедлайны,kk,admission_deadlines,admission_deadlines,0.6062979466401903
+каталог специальностей для поступающих,ru,courses_programs,courses_programs,0.5614516684508594
+AIU медиа шығармашылық студенттерге бар ма,kk,club_media_guys,club_media_guys,0.9018178716846699
+75 баллов достаточно для платного,ru,minimum_score,minimum_score,0.9178899737952875
+AIU число учащихся по открытым данным,ru,about_university,about_university,0.45797212063895293
+AIU республиканская студенческая организация для студентов есть,ru,club_student_alliance,club_student_alliance,0.3149982183976008
+колледжге баратын жол,kk,campus_address,campus_address,0.4430745308000686
+көп рақмет көмегіңізге,kk,thanks,thanks,0.9860102836703738
+AIU студенттік Media Guys немен айналысады,kk,club_media_guys,club_media_guys,0.994470137101623
+жатақханаға қалай орналасамын,kk,dormitory_info,dormitory_documents,0.7425602641178174
+общежитие свободные комнаты,ru,dormitory_info,dormitory_info,0.9121208337950694
+спорттық үйірмелер мен секциялар,kk,student_clubs,student_clubs,0.9733271082842759
+привет,ru,greeting,greeting,0.9931848611173073
+Халықаралық университеттің бас корпусы қай көшеде,kk,campus_address,campus_address,0.7623947760337636
+что принести в приёмную комиссию,ru,admission_documents,contacts,0.7204902573391082
+кәсіптік білім беру бағдарламалары,kk,courses_programs,courses_programs,0.9770301358239626
+AIU клубта журналист болу студенттерге бар ма,kk,club_journalists,club_journalists,0.8919276229267169
+альянс студентов в университете AIU,ru,club_student_alliance,club_student_alliance,0.9278531078464115
+күлкілі анекдот айт,kk,out_of_scope,out_of_scope,0.8422818243120719
+қандай студенттік клубтар бар,kk,student_clubs,student_clubs,0.9982561857893647
+учебное расписание по группам,ru,schedule,schedule,0.9368477749699251
+кампусқа баратын автобус нөмірі,kk,campus_address,campus_address,0.9738738460870933
+Ozge theatre қауымдастығының жұмысы туралы,kk,club_ozge_theatre,club_ozge_theatre,0.9804028220142051
+AIU университетіндегі Өзге,kk,club_ozge_theatre,club_ozge_theatre,0.8395600701765674
+что такое AIU Journalists,ru,club_journalists,club_journalists,0.9951472241072119
+жатақханаға қандай доки жинаймын,kk,dormitory_documents,dormitory_info,0.8822508321898617
+French-speaking club студенттер қашан жиналады,kk,club_french_speaking,club_french_speaking,0.991639461075338
+чем занимается AIU Student Alliance,ru,club_student_alliance,club_student_alliance,0.9926568349491772
+перечень документов при подаче заявления,ru,admission_documents,admission_deadlines,0.5869297395649334
+приветствую доброго времени суток,ru,greeting,greeting,0.9964909527429994
+К кому обратиться насчет Media Guys,ru,club_media_guys,club_media_guys,0.976621242834239
+AIU франкоязычный клуб для студентов есть,ru,club_french_speaking,club_french_speaking,0.3554386438623389
+спасибочки,ru,thanks,thanks,0.9245088393081144
+расписание онлайн где открыть,ru,schedule,schedule,0.9823712428518626
+Психология тәжірибесімен айналысатын студенттер бірлестігі,kk,club_psychology,club_psychology,0.7918060639786756
+akily oku minimaldy ball,kk,minimum_score,club_basketball,0.107327850812746
+где посмотреть расписание на неделю,ru,schedule,schedule,0.909124330381678
+қабылдау қашан аяқталады,kk,admission_deadlines,admission_deadlines,0.9787074649675495
+Adal urpaq бойынша ақпарат берші,kk,club_adal_urpaq,club_adal_urpaq,0.974238936237358
+амансыздар ма,kk,greeting,greeting,0.3476659162695241
+хочу записаться на спорт,ru,student_clubs,student_clubs,0.40067413790281814
+какие направления обучения,ru,courses_programs,courses_programs,0.8264000794145107
+есть ли интернет в общежитии,ru,dormitory_info,dormitory_info,0.9691063452886699
+Tunes сообщество что это,ru,club_aiu_tunes,club_aiu_tunes,0.9840211902622128
+жатақхана ережелері қандай,kk,dormitory_info,dormitory_info,0.9262332646007919
+кружки для студентов,ru,student_clubs,student_clubs,0.382394837502407
+асхананың бүгінгі мәзірі,kk,canteen,canteen,0.9376634809995793
+можно пересдать неуд по предмету,ru,exams_retake,exams_retake,0.9695535175475812
+Университет жанында қандай клуб жұмыс істейді,kk,student_clubs,student_clubs,0.5393956082287069
+сессияны қайта тапсыру қашан,kk,exams_retake,exams_retake,0.9921609100121506
+очень благодарен,ru,thanks,thanks,0.9535109124716323
+контакты отдела поступления,ru,contacts,contacts,0.6486996231730563
+приём абитуриентов до какого месяца,ru,admission_deadlines,admission_deadlines,0.9917766037742798
+университет факультеттерінің тізімі,kk,courses_programs,about_university,0.39221280726327634
+доступ к библиотечным ресурсам,ru,library,library,0.7192195114947575
+грантты қалай алуға болады,kk,grants_scholarships,grants_scholarships,0.8402796914962394
+AIU студенттерінің тұрғын жағдайы,kk,dormitory_info,about_university,0.3906287604178146
+мерси большое,ru,thanks,thanks,0.8581676095658342
+French-speaking club бойынша ақпарат берші,kk,club_french_speaking,club_french_speaking,0.9820753923328545
+AIU университетіндегі волейбол,kk,club_volleyball,club_volleyball,0.9580505288603155
+Қабылдау поштасына кім жауап береді,kk,contacts,contacts,0.35661799303232683
+программы двух дипломов,ru,double_degree,double_degree,0.9890399175628842
+как различить порог зачисления и грант,ru,minimum_score,minimum_score,0.5126971875352185
+сәлем танысайық,kk,greeting,greeting,0.9945380643219739
+оқырман абонементін рәсімдеу,kk,library,dormitory_documents,0.09388582577804852
+в AIU есть AIU Psychology Club,ru,club_psychology,club_psychology,0.9989970662795777
+AIU баскет для студентов для студентов есть,ru,club_basketball,club_basketball,0.5586156392027343
+грантты сақтап қалу шарттары,kk,grants_scholarships,grants_scholarships,0.8814630748881142
+жатақхана құжаттарының толық тізімі,kk,dormitory_documents,dormitory_info,0.8113003452312805
+кітапхана ресурстарына қол жеткізу,kk,library,library,0.9628167228447705
+что такое French-speaking club,ru,club_french_speaking,club_french_speaking,0.9977144952666349
+пересдача экзамена платная,ru,exams_retake,exams_retake,0.9902127666717137
+AIU Volleyball Team бойынша ақпарат берші,kk,club_volleyball,club_volleyball,0.9853140765389106
+чем занимается AIU Basketball,ru,club_basketball,club_basketball,0.9955402398392162
+Астана университетінде екі диплом,kk,double_degree,double_degree,0.9304636538909157
+расскажи о клубе Media Guys,ru,club_media_guys,club_media_guys,0.9917554459276
+AIU адалдық және антикоррупция студенттерге бар ма,kk,club_adal_urpaq,club_adal_urpaq,0.8873538204378367
+AIU французша қарым қатынас студенттерге бар ма,kk,club_french_speaking,club_french_speaking,0.9731208504811265
+каталог книг библиотеки,ru,library,library,0.9979661061590785
+Клуб разговорного французского когда занятия,ru,club_french_speaking,club_french_speaking,0.9495467807181968
+грант и стипендия условия,ru,grants_scholarships,grants_scholarships,0.9988390919965664
+что предоставляют общежития AIU,ru,dormitory_info,dormitory_info,0.3363360486288289
+ITea қосылғым келеді,kk,club_itea,club_itea,0.9814432245428759
+благодарю за разъяснение,ru,thanks,thanks,0.9768742861072345
+сколько денег на обучение в колледже,ru,tuition_fees,tuition_fees,0.9343007056494381
+Оплата обучения на переводческом деле,ru,tuition_fees,tuition_fees,0.8986621969560259
+Хотелось бы узнать подробнее про ITea,ru,club_itea,club_itea,0.7623259983330398
+Zheti Zhargy қалай қосыламын,kk,club_zheti_zhargy,club_zheti_zhargy,0.9965935102562454
+Tunes клубының парақшасы бар ма,kk,club_aiu_tunes,club_aiu_tunes,0.9698837662264944
+ссылка на онлайн библиотеку,ru,library,library,0.9732644567660875
+қабылдау бөлімінің электронды поштасы,kk,contacts,contacts,0.9952260689103699
+Media Guys атауы қай клубқа тиесілі,kk,club_media_guys,club_media_guys,0.9676016667444534
+aiu kandai universitet,kk,about_university,about_university,0.9285075021698274
+AIU практиковать французский для студентов есть,ru,club_french_speaking,club_french_speaking,0.9623324725035334
+Ozge theatre атауы қай клубқа тиесілі,kk,club_ozge_theatre,club_ozge_theatre,0.9773329872718042
+Astana International University ақпарат,kk,about_university,about_university,0.9209394489908452
+жатакханадан болмe керек,kk,dormitory_info,dormitory_info,0.9225195724446084
+электронная почта приемного отдела,ru,contacts,contacts,0.9682139487789929
+буфет работает после пар,ru,canteen,canteen,0.5003347340858713
+жаңа сабақ кестесі қайда,kk,schedule,schedule,0.9894847538011765
+волейбол в университете AIU,ru,club_volleyball,club_volleyball,0.9742332743313795
+во сколько начинаются занятия,ru,schedule,schedule,0.7710370817686695
+участие в студенческих организациях,ru,student_clubs,student_clubs,0.9320926727577247
+қос дипломмен оқуға қалай түсемін,kk,double_degree,double_degree,0.8320330067299088
+Цена образовательной программы Право в AIU,ru,tuition_fees,courses_programs,0.7698074345418212
+қабылдау комиссиясымен чат,kk,contacts,contacts,0.8758213203052921
+когда встречи Media Guys,ru,club_media_guys,club_media_guys,0.996021422431527
+оплата за проживание в общаге,ru,dormitory_info,dormitory_info,0.7636389058294839
+AIU жаңа студентіне француз клубы туралы,kk,club_french_speaking,club_french_speaking,0.9757132926892066
+какой политик победил на выборах,ru,out_of_scope,out_of_scope,0.7765707285669289
+AIU Fudan екі диплом,kk,double_degree,double_degree,0.9988436520139223
+неше кітап алуға болады,kk,library,library,0.9612037160231247
+кітапхана сенбіде ашық па,kk,library,library,0.9242653293191344
+сәлем қуаныштымын,kk,greeting,greeting,0.9830777841030303
+Озге клуб для новичка в AIU,ru,club_ozge_theatre,club_ozge_theatre,0.8431815305236624
+жатақханаға қажет құжаттар,kk,dormitory_info,dormitory_documents,0.8662201348088457
+Про AIU Volleyball Team можно информацию,ru,club_volleyball,club_volleyball,0.9845156897734447
+Media Guys студенттер қашан жиналады,kk,club_media_guys,club_media_guys,0.9881069109200081
+можно оплатить обед картой,ru,canteen,tuition_fees,0.3703565035236307
+ауа райы прогноз погоды какой,kk,out_of_scope,out_of_scope,0.9934922648285909
+AIU волейбол ойнау студенттерге бар ма,kk,club_volleyball,club_volleyball,0.967642517212853
+психология клубы клубының парақшасы бар ма,kk,club_psychology,club_psychology,0.8945659864774046
+Tunes қауымдастығының жұмысы туралы,kk,club_aiu_tunes,club_aiu_tunes,0.9033165331190283
+Астана университетінің ватсап байланысы,kk,contacts,contacts,0.6810160608642144
+расскажи про курсы,ru,courses_programs,courses_programs,0.38315653073553396
+Zheti Zhargy немен айналысады,kk,club_zheti_zhargy,club_zheti_zhargy,0.9980538658403829
+местоположение кампуса на карте,ru,campus_address,campus_address,0.9633719622382494
+можно изучать информационные технологии,ru,courses_programs,club_itea,0.4406090208835199
+Студенту как стать участником AIU Journalists,ru,club_journalists,club_journalists,0.9771734978479713
+У клуба клуб психологов есть страница,ru,club_psychology,club_psychology,0.9291665639388963
+AIU студент құқығы ұйымы студенттерге бар ма,kk,club_student_alliance,club_student_alliance,0.5579431162993368
+aiu kos diplom bagdarlama,kk,double_degree,about_university,0.7963831596328755
+АХУ email сұрақты қайда жіберемін,kk,contacts,contacts,0.8787407487201636
+AIU Basketball студенттер клубы,kk,club_basketball,club_basketball,0.9976546995247483
+рахмет көп көмек болды,kk,thanks,thanks,0.9868987825437532

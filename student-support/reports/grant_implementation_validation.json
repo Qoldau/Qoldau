@@ -1,0 +1,11 @@
+{
+  "python_unit_tests_passed": 45,
+  "python_js_full_response_cases": 848,
+  "python_js_parser_cases": 19,
+  "maximum_probability_difference": 0,
+  "production_history_years": [2025],
+  "production_history_rows": 40,
+  "production_outcome_rows": 0,
+  "empirically_validated_admission_probability": false,
+  "note": "Implementation and no-leakage tests. Artificial unit fixtures are not production observations or forecast validation."
+}

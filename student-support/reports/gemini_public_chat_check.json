@@ -1,0 +1,123 @@
+{
+  "http_status": 200,
+  "answer": "По образовательной группе **B057** (на примере программы «Информационные системы», код 6B06103) в Евразийском национальном университете имени Л.Н. Гумилева исторический проходной балл на грант в 2025 году по общему конкурсу составлял **110** баллов (количество грантов — 81). \n\nОбратите внимание, что это данные исторического конкурса прошлых лет, а не минимальный порог допуска и не гарантия поступления в новом учебном году. Актуальные требования текущего приема лучше проверять на официальном сайте университета: [enu.kz](https://enu.kz/).",
+  "provider_status": "ok",
+  "llm_backend": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "university_id": "enu",
+  "city_id": "astana",
+  "lang": "ru",
+  "message_id": "b7e61811-6d4e-4af5-907f-903c1c5fc556",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://enu.kz/",
+      "title": "ENU",
+      "university_id": "enu"
+    },
+    {
+      "id": "S29",
+      "url": "https://univision.kz/univ/23-evraziyskiy-natsionalnyy-universitet-im-l-n-gumileva/ball",
+      "title": "ENU",
+      "university_id": "enu"
+    },
+    {
+      "id": "S19",
+      "url": "https://enu.kz/v1/smartapi/serve?path=%2Fgeneral%2Ffiles%2F5627afdc-af53-4142-9d46-c1b2ea5a902a.pdf",
+      "title": "ENU",
+      "university_id": "enu"
+    },
+    {
+      "id": "S33",
+      "url": "https://enu.enu.kz/ru/page/applicants/bachelor",
+      "title": "ENU: бакалавриат и правила приёма",
+      "university_id": "enu"
+    },
+    {
+      "id": "S40",
+      "url": "https://fit.enu.kz/ru/page/departments/department-of-computer-and-software-engineering",
+      "title": "Dated statistic",
+      "university_id": "enu"
+    },
+    {
+      "id": "S48",
+      "url": "https://enu.kz/",
+      "title": "ENU",
+      "university_id": "enu"
+    },
+    {
+      "id": "S2",
+      "url": "https://enu.enu.kz/ru/page/university/faculties",
+      "title": "ENU",
+      "university_id": "enu"
+    },
+    {
+      "id": "S3",
+      "url": "https://enu.enu.kz/ru/page/university/faculties",
+      "title": "ENU",
+      "university_id": "enu"
+    },
+    {
+      "id": "S4",
+      "url": "https://enu.enu.kz/ru/page/university/faculties",
+      "title": "ENU",
+      "university_id": "enu"
+    },
+    {
+      "id": "S5",
+      "url": "https://enu.enu.kz/ru/page/university/faculties",
+      "title": "ENU",
+      "university_id": "enu"
+    },
+    {
+      "id": "S6",
+      "url": "https://enu.enu.kz/ru/page/university/faculties",
+      "title": "ENU",
+      "university_id": "enu"
+    },
+    {
+      "id": "S7",
+      "url": "https://enu.enu.kz/ru/page/university/faculties",
+      "title": "ENU",
+      "university_id": "enu"
+    },
+    {
+      "id": "S8",
+      "url": "https://enu.enu.kz/ru/page/university/faculties",
+      "title": "ENU",
+      "university_id": "enu"
+    },
+    {
+      "id": "S9",
+      "url": "https://enu.enu.kz/ru/page/university/faculties",
+      "title": "ENU",
+      "university_id": "enu"
+    },
+    {
+      "id": "S10",
+      "url": "https://enu.enu.kz/ru/page/university/faculties",
+      "title": "ENU",
+      "university_id": "enu"
+    },
+    {
+      "id": "S11",
+      "url": "https://enu.enu.kz/ru/page/university/faculties",
+      "title": "ENU",
+      "university_id": "enu"
+    },
+    {
+      "id": "S12",
+      "url": "https://enu.enu.kz/ru/page/university/faculties",
+      "title": "ENU",
+      "university_id": "enu"
+    },
+    {
+      "id": "S13",
+      "url": "https://enu.enu.kz/ru/page/applicants/bachelor",
+      "title": "ENU",
+      "university_id": "enu"
+    }
+  ],
+  "verified": false,
+  "fallback": false
+}

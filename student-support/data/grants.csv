@@ -1,0 +1,41 @@
+bb_group,name_ru,name_kk,category,year,min_score,grants_count,min_admission_score,source,verified
+B001,Педагогика и психология,Педагогика және психология,general,2025,81,20,80,https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball,false
+B001,Педагогика и психология,Педагогика және психология,rural,2025,85,9,80,https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball,false
+B002,Дошкольное обучение и воспитание,Мектепке дейінгі оқыту және тәрбиелеу,general,2025,80,41,80,https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball,false
+B002,Дошкольное обучение и воспитание,Мектепке дейінгі оқыту және тәрбиелеу,rural,2025,80,2,80,https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball,false
+B003,Педагогика и методика начального обучения,Бастауышта оқыту педагогикасы мен әдістемесі,general,2025,82,55,80,https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball,false
+B003,Педагогика и методика начального обучения,Бастауышта оқыту педагогикасы мен әдістемесі,rural,2025,84,20,80,https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball,false
+B006,Подготовка учителей музыки,Музыка мұғалімдерін даярлау,general,2025,117,8,80,https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball,false
+B007,Подготовка учителей художественного труда и черчения,Көркем еңбек және сызу мұғалімдерін даярлау,general,2025,116,5,80,https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball,false
+B009,Подготовка учителей математики,Математика мұғалімдерін даярлау,general,2025,106,70,80,https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball,false
+B009,Подготовка учителей математики,Математика мұғалімдерін даярлау,rural,2025,91,72,80,https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball,false
+B010,Подготовка учителей физики,Физика мұғалімдерін даярлау,general,2025,81,16,80,https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball,false
+B010,Подготовка учителей физики,Физика мұғалімдерін даярлау,rural,2025,86,17,80,https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball,false
+B011,Подготовка учителей информатики,Информатика мұғалімдерін даярлау,general,2025,80,107,80,https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball,false
+B012,Подготовка учителей химии,Химия мұғалімдерін даярлау,general,2025,95,47,80,https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball,false
+B012,Подготовка учителей химии,Химия мұғалімдерін даярлау,rural,2025,93,12,80,https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball,false
+B013,Подготовка учителей биологии,Биология мұғалімдерін даярлау,general,2025,90,63,80,https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball,false
+B013,Подготовка учителей биологии,Биология мұғалімдерін даярлау,rural,2025,92,28,80,https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball,false
+B014,Подготовка учителей географии,География мұғалімдерін даярлау,general,2025,91,59,80,https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball,false
+B014,Подготовка учителей географии,География мұғалімдерін даярлау,rural,2025,94,24,80,https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball,false
+B015,Подготовка учителей гуманитарных дисциплин,Гуманитарлық пәндер мұғалімдерін даярлау,general,2025,107,16,80,https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball,false
+B016,Подготовка учителей казахского языка и литературы,Қазақ тілі мен әдебиеті мұғалімдерін даярлау,general,2025,119,16,80,https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball,false
+B016,Подготовка учителей казахского языка и литературы,Қазақ тілі мен әдебиеті мұғалімдерін даярлау,rural,2025,117,6,80,https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball,false
+B017,Подготовка учителей русского языка и литературы,Орыс тілі мен әдебиеті мұғалімдерін даярлау,general,2025,81,34,80,https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball,false
+B017,Подготовка учителей русского языка и литературы,Орыс тілі мен әдебиеті мұғалімдерін даярлау,rural,2025,80,23,80,https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball,false
+B018,Подготовка учителей иностранного языка,Шет тілі мұғалімдерін даярлау,general,2025,107,34,90,https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball,false
+B018,Подготовка учителей иностранного языка,Шет тілі мұғалімдерін даярлау,rural,2025,117,13,90,https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball,false
+B031,"Мода, дизайн","Сән, дизайн",general,2025,121,16,90,https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball,false
+B034,История,Тарих,general,2025,98,4,80,https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball,false
+B036,Переводческое дело,Аударма ісі,general,2025,126,1,80,https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball,false
+B041,Психология,Психология,general,2025,88,4,80,https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball,false
+B044,Менеджмент и управление,Менеджмент және басқару,general,2025,93,1,75,https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball,false
+B044,Менеджмент и управление,Менеджмент және басқару,rural,2025,106,2,75,https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball,false
+B046,"Финансы, экономика, банковское и страховое дело","Қаржы, экономика, банк және сақтандыру ісі",general,2025,99,12,75,https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball,false
+B047,Маркетинг и реклама,Маркетинг және жарнама,general,2025,81,10,75,https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball,false
+B050,Биологические и смежные науки,Биологиялық және сабақтас ғылымдар,general,2025,81,193,80,https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball,false
+B051,Окружающая среда,Қоршаған орта,general,2025,80,47,80,https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball,false
+B052,Науки о Земле,Жер туралы ғылымдар,general,2025,80,385,80,https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball,false
+B057,Информационные технологии,Ақпараттық технологиялар,general,2025,81,72,80,https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball,false
+B057,Информационные технологии,Ақпараттық технологиялар,rural,2025,80,82,80,https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball,false
+B140,Международные отношения и дипломатия,Халықаралық қатынастар және дипломатия,general,2025,104,3,80,https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball,false

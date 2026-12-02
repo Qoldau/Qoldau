@@ -1,0 +1,168 @@
+{
+  "checkedAt": "2026-12-01",
+  "model": "gemini-3.5-flash-lite",
+  "status": "passed_local_and_public_checks",
+  "python": {
+    "status": "passed",
+    "command": "pytest -q",
+    "passed": 443,
+    "durationSeconds": 15.11,
+    "normalEventLoop": true,
+    "realProviderRequests": 0,
+    "geminiRagTestsIncluded": 43,
+    "detailsSchemaTestsIncluded": 20
+  },
+  "details": {
+    "status": "passed",
+    "command": "python tools/validate_details.py",
+    "files": 2,
+    "universities": 24,
+    "sections": 124,
+    "staffRecords": 81,
+    "enrollmentObservations": 12,
+    "universitiesWithEnrollmentObservations": 10,
+    "resources": 154,
+    "checks": [
+      "catalog_id_coverage",
+      "ru_kk_en",
+      "calendar_dates",
+      "http_urls",
+      "duplicate_records",
+      "empty_statistics_allowed"
+    ]
+  },
+  "worker": {
+    "status": "passed",
+    "passed": 93,
+    "command": "node --test python-project/tests/worker.test.mjs",
+    "realProviderRequestsInTests": 0,
+    "durationSeconds": 1.42
+  },
+  "liveProvider": {
+    "status": "passed_listed_scenarios",
+    "model": "gemini-3.5-flash-lite",
+    "cases": [
+      {
+        "id": "general_ru",
+        "httpStatus": 200,
+        "status": "passed"
+      },
+      {
+        "id": "enu_dormitory_kk",
+        "httpStatus": 200,
+        "status": "passed",
+        "universityId": "enu"
+      },
+      {
+        "id": "explanation_en",
+        "httpStatus": 200,
+        "status": "passed"
+      },
+      {
+        "id": "photosynthesis_memory_en_to_ru",
+        "httpStatus": 200,
+        "status": "passed"
+      },
+      {
+        "id": "public_staff_kaznu",
+        "httpStatus": 200,
+        "status": "passed",
+        "universityId": "kaznu"
+      },
+      {
+        "id": "unknown_dormitory_price_2027",
+        "httpStatus": 200,
+        "status": "passed",
+        "inventedPriceObserved": false
+      }
+    ],
+    "grantCutoffRetest": {
+      "status": "passed",
+      "provider_status": "ok",
+      "universityId": "enu",
+      "group": "B057",
+      "cutoff": 110,
+      "year": 2025,
+      "grants": 81,
+      "artifact": "reports/gemini_cutoff_live_check.json"
+    }
+  },
+  "browser": {
+    "status": "passed_listed_scenarios",
+    "artifact": "reports/gemini_browser_checks.json",
+    "layoutCases": 16,
+    "viewportWidths": [
+      390,
+      1440
+    ],
+    "interfaceLocales": [
+      "ru",
+      "kk"
+    ],
+    "routes": [
+      "/",
+      "/ml-demo",
+      "/university?id=enu",
+      "/university?id=nu"
+    ],
+    "horizontalOverflowObserved": false,
+    "newMenuObserved": true,
+    "notoFontsObserved": true,
+    "menuThemesObserved": [
+      "light",
+      "dark"
+    ],
+    "completeThemeMatrixClaimed": false,
+    "liveChatCases": [
+      "kk",
+      "en",
+      "ru_followup"
+    ],
+    "disabledGeminiFallback": {
+      "status": "passed",
+      "universityId": "enu",
+      "historicalValuePreserved": 110,
+      "yearPreserved": 2025,
+      "sourceHost": "univision.kz",
+      "geminiAnswerBadgeObserved": false
+    }
+  },
+  "publication": {
+    "productionPublish": "succeeded",
+    "verifiedVersion": 7,
+    "verifiedSourceCommit": "b34b06c845fa5498712023ceb84c686fd00a6e97",
+    "url": "https://qoldau-student-ai-kz.kobeevalmas2.chatgpt.site/",
+    "publicRuntimeVerification": "passed",
+    "publicAccess": "public",
+    "serverSecretConfigured": true,
+    "model": "gemini-3.5-flash-lite",
+    "publicAssetsStatus": 200,
+    "publicChatStatus": 200,
+    "publicChatProvider": "gemini",
+    "publicChatUniversitySwitch": "aiu_to_enu",
+    "publicBrowserCases": [
+      "English general explanation",
+      "Kazakh ENU dormitories",
+      "unknown 2027 ENU dorm price without invented amount"
+    ],
+    "publicBrowserGeminiBadges": 3,
+    "publicBrowserConsoleErrors": 0,
+    "finalZipSecretScan": "passed",
+    "finalPublicBundleSecretScan": "passed",
+    "privateEnvTracked": false,
+    "workerSha256": "ed350330339fabfb97c7d3450e0f2c92b2b315177819fa8a611db5be24fcbc50",
+    "artifacts": [
+      "reports/gemini_public_assets_check.json",
+      "reports/gemini_public_chat_check.json",
+      "reports/gemini_public_browser_check.json"
+    ]
+  },
+  "limitations": [
+    "Selected successful scenarios are not an independent estimate of general answer quality.",
+    "The university corpus and staff lists are incomplete; checkedAt does not establish that every fact is currently applicable.",
+    "Dated enrollment observations retain their scope and do not establish current total enrollment.",
+    "Grounding guards do not prove every generated sentence true.",
+    "Historical grant scenarios are uncalibrated and do not guarantee admission or a grant.",
+    "Earlier 380 Python tests and 170 browser checks belong to the preceding multi-university release."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-02",
+  "fixture": "local preview deliberately drops the first chat connection",
+  "errorVisible": true,
+  "retryVisible": true,
+  "composerRecovered": true,
+  "userBubblesBefore": 1,
+  "userBubblesAfter": 1,
+  "successfulGeminiBadges": 1,
+  "streamingObservedBeforeCompletion": true,
+  "partialTextObserved": "Два месяца до ҰБТ — это короткий, но вполне реальный срок",
+  "completedWithoutError": true
+}

@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-01",
+  "layoutChecks": [
+    {
+      "width": 390,
+      "height": 844,
+      "locale": "RU",
+      "route": "/university?id=enu",
+      "font": "\"Noto Sans\", Arial, sans-serif",
+      "menu": true,
+      "newSections": 5,
+      "oldHeading": false,
+      "scroll": 375,
+      "staff": 3
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "locale": "RU",
+      "route": "/university?id=nu",
+      "font": "\"Noto Sans\", Arial, sans-serif",
+      "menu": true,
+      "newSections": 6,
+      "oldHeading": false,
+      "scroll": 375,
+      "staff": 4
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "locale": "RU",
+      "route": "/ml-demo",
+      "font": "\"Noto Serif\", Georgia, serif",
+      "menu": true,
+      "newSections": 0,
+      "oldHeading": false,
+      "scroll": 375,
+      "staff": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "locale": "RU",
+      "route": "/",
+      "font": "\"Noto Sans\", Arial, sans-serif",
+      "menu": true,
+      "newSections": 0,
+      "oldHeading": false,
+      "scroll": 375,
+      "staff": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "locale": "KZ",
+      "route": "/university?id=enu",
+      "font": "\"Noto Sans\", Arial, sans-serif",
+      "menu": true,
+      "newSections": 5,
+      "oldHeading": false,
+      "scroll": 375,
+      "staff": 3
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "locale": "KZ",
+      "route": "/university?id=nu",
+      "font": "\"Noto Sans\", Arial, sans-serif",
+      "menu": true,
+      "newSections": 6,
+      "oldHeading": false,
+      "scroll": 375,
+      "staff": 4
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "locale": "KZ",
+      "route": "/ml-demo",
+      "font": "\"Noto Serif\", Georgia, serif",
+      "menu": true,
+      "newSections": 0,
+      "oldHeading": false,
+      "scroll": 375,
+      "staff": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "locale": "KZ",
+      "route": "/",
+      "font": "\"Noto Sans\", Arial, sans-serif",
+      "menu": true,
+      "newSections": 0,
+      "oldHeading": false,
+      "scroll": 375,
+      "staff": 0
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "locale": "RU",
+      "route": "/university?id=enu",
+      "font": "\"Noto Sans\", Arial, sans-serif",
+      "menu": true,
+      "newSections": 5,
+      "oldHeading": false,
+      "scroll": 1425,
+      "staff": 3
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "locale": "RU",
+      "route": "/university?id=nu",
+      "font": "\"Noto Sans\", Arial, sans-serif",
+      "menu": true,
+      "newSections": 6,
+      "oldHeading": false,
+      "scroll": 1425,
+      "staff": 4
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "locale": "RU",
+      "route": "/ml-demo",
+      "font": "\"Noto Serif\", Georgia, serif",
+      "menu": true,
+      "newSections": 0,
+      "oldHeading": false,
+      "scroll": 1425,
+      "staff": 0
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "locale": "RU",
+      "route": "/",
+      "font": "\"Noto Sans\", Arial, sans-serif",
+      "menu": true,
+      "newSections": 0,
+      "oldHeading": false,
+      "scroll": 1425,
+      "staff": 0
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "locale": "KZ",
+      "route": "/university?id=enu",
+      "font": "\"Noto Sans\", Arial, sans-serif",
+      "menu": true,
+      "newSections": 5,
+      "oldHeading": false,
+      "scroll": 1425,
+      "staff": 3
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "locale": "KZ",
+      "route": "/university?id=nu",
+      "font": "\"Noto Sans\", Arial, sans-serif",
+      "menu": true,
+      "newSections": 6,
+      "oldHeading": false,
+      "scroll": 1425,
+      "staff": 4
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "locale": "KZ",
+      "route": "/ml-demo",
+      "font": "\"Noto Serif\", Georgia, serif",
+      "menu": true,
+      "newSections": 0,
+      "oldHeading": false,
+      "scroll": 1425,
+      "staff": 0
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "locale": "KZ",
+      "route": "/",
+      "font": "\"Noto Sans\", Arial, sans-serif",
+      "menu": true,
+      "newSections": 0,
+      "oldHeading": false,
+      "scroll": 1425,
+      "staff": 0
+    }
+  ],
+  "liveChatChecks": [
+    "Kazakh ENU dormitory answer with Gemini badge and source links",
+    "English photosynthesis despite Russian UI",
+    "Russian follow-up preserved photosynthesis context"
+  ],
+  "menuChecks": [
+    "open",
+    "Escape closes and returns focus",
+    "mobile menu visible"
+  ],
+  "consoleErrors": [],
+  "fallbackCheck": {
+    "providerDisabled": true,
+    "university": "enu",
+    "historicalCutoff": 110,
+    "year": 2025,
+    "noticeVisible": true,
+    "geminiBadgeCount": 0
+  }
+}

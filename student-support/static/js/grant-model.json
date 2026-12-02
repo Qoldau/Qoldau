@@ -1,0 +1,2400 @@
+{
+  "format": "qoldau-grant-v1",
+  "model_version": "threshold-scenario-v1-2026",
+  "config": {
+    "score_min": 0,
+    "score_max": 140,
+    "forecast_year": 2026,
+    "interval_level": 0.8,
+    "assumed_sigma_one_year": 12.0,
+    "assumed_sigma_two_years": 10.0,
+    "residual_sigma_floor": 3.0,
+    "minimum_residual_count": 20,
+    "minimum_v2_rows": 50,
+    "minimum_v2_train": 30,
+    "minimum_v2_test": 20,
+    "minimum_v2_class_support": 5,
+    "ridge_alpha": 10.0,
+    "university": "Astana International University (AIU)",
+    "score_max_verified_at": "2026-11-25",
+    "score_max_source": "https://www.gov.kz/org/sci/press/news/details/1259037",
+    "score_max_note": "Основная пятидисциплинарная шкала ҰБТ 2026. Творческие и сокращённые программы могут иметь другую шкалу; модель не проверяет допустимость профильных предметов.",
+    "missing_history_years": [
+      2023,
+      2024
+    ],
+    "history_search_note": "На указанной странице Univision доступны таблицы 2025. Архивные снимки и CDX недоступны через используемый инструмент; подтверждённые таблицы AIU 2023/2024 не получены. Ничего не синтезировано."
+  },
+  "groups": [
+    {
+      "bb_group": "B001",
+      "code": "B001",
+      "name_ru": "Педагогика и психология",
+      "name_kk": "Педагогика және психология",
+      "quotas": [
+        "general",
+        "rural"
+      ],
+      "years": [
+        2025
+      ],
+      "aliases": [
+        "педагогика и психология",
+        "педагогика жане психология",
+        "pedagogika psihologiya"
+      ]
+    },
+    {
+      "bb_group": "B002",
+      "code": "B002",
+      "name_ru": "Дошкольное обучение и воспитание",
+      "name_kk": "Мектепке дейінгі оқыту және тәрбиелеу",
+      "quotas": [
+        "general",
+        "rural"
+      ],
+      "years": [
+        2025
+      ],
+      "aliases": [
+        "дошколь",
+        "мектепке дейин",
+        "балабакша",
+        "doshkol",
+        "6b01204",
+        "дошкольное образование ip",
+        "мектепке дейинги билим беру ip"
+      ]
+    },
+    {
+      "bb_group": "B003",
+      "code": "B003",
+      "name_ru": "Педагогика и методика начального обучения",
+      "name_kk": "Бастауышта оқыту педагогикасы мен әдістемесі",
+      "quotas": [
+        "general",
+        "rural"
+      ],
+      "years": [
+        2025
+      ],
+      "aliases": [
+        "начальн",
+        "бастауыш",
+        "bastauysh",
+        "6b01304",
+        "начальное образование ip",
+        "бастауыш билим беру ip"
+      ]
+    },
+    {
+      "bb_group": "B006",
+      "code": "B006",
+      "name_ru": "Подготовка учителей музыки",
+      "name_kk": "Музыка мұғалімдерін даярлау",
+      "quotas": [
+        "general"
+      ],
+      "years": [
+        2025
+      ],
+      "aliases": [
+        "музык",
+        "музыка",
+        "music",
+        "6b01401",
+        "музыкальное образование",
+        "музыкалык билим беру"
+      ]
+    },
+    {
+      "bb_group": "B007",
+      "code": "B007",
+      "name_ru": "Подготовка учителей художественного труда и черчения",
+      "name_kk": "Көркем еңбек және сызу мұғалімдерін даярлау",
+      "quotas": [
+        "general"
+      ],
+      "years": [
+        2025
+      ],
+      "aliases": [
+        "художественн",
+        "коркем енбек",
+        "черчен",
+        "коркем",
+        "6b01403",
+        "художественное образование ip",
+        "коркем билим беру ip",
+        "6b01404",
+        "трудовое обучение и основы предпринимательства ip",
+        "енбекке баулу жане касипкерлик негиздери ip"
+      ]
+    },
+    {
+      "bb_group": "B009",
+      "code": "B009",
+      "name_ru": "Подготовка учителей математики",
+      "name_kk": "Математика мұғалімдерін даярлау",
+      "quotas": [
+        "general",
+        "rural"
+      ],
+      "years": [
+        2025
+      ],
+      "aliases": [
+        "математ",
+        "matemat",
+        "6b01506",
+        "математика"
+      ]
+    },
+    {
+      "bb_group": "B010",
+      "code": "B010",
+      "name_ru": "Подготовка учителей физики",
+      "name_kk": "Физика мұғалімдерін даярлау",
+      "quotas": [
+        "general",
+        "rural"
+      ],
+      "years": [
+        2025
+      ],
+      "aliases": [
+        "физик",
+        "fizik",
+        "physics",
+        "6b01505",
+        "физика"
+      ]
+    },
+    {
+      "bb_group": "B011",
+      "code": "B011",
+      "name_ru": "Подготовка учителей информатики",
+      "name_kk": "Информатика мұғалімдерін даярлау",
+      "quotas": [
+        "general"
+      ],
+      "years": [
+        2025
+      ],
+      "aliases": [
+        "информатик",
+        "informatik",
+        "6b01501",
+        "информатика"
+      ]
+    },
+    {
+      "bb_group": "B012",
+      "code": "B012",
+      "name_ru": "Подготовка учителей химии",
+      "name_kk": "Химия мұғалімдерін даярлау",
+      "quotas": [
+        "general",
+        "rural"
+      ],
+      "years": [
+        2025
+      ],
+      "aliases": [
+        "хими",
+        "химия",
+        "chemistry",
+        "himi",
+        "6b01503",
+        "himia"
+      ]
+    },
+    {
+      "bb_group": "B013",
+      "code": "B013",
+      "name_ru": "Подготовка учителей биологии",
+      "name_kk": "Биология мұғалімдерін даярлау",
+      "quotas": [
+        "general",
+        "rural"
+      ],
+      "years": [
+        2025
+      ],
+      "aliases": [
+        "учителей биологии",
+        "биология мугалим",
+        "биология мугалимдер",
+        "6b01502",
+        "биология"
+      ]
+    },
+    {
+      "bb_group": "B014",
+      "code": "B014",
+      "name_ru": "Подготовка учителей географии",
+      "name_kk": "География мұғалімдерін даярлау",
+      "quotas": [
+        "general",
+        "rural"
+      ],
+      "years": [
+        2025
+      ],
+      "aliases": [
+        "географ",
+        "geograf",
+        "6b01504",
+        "география"
+      ]
+    },
+    {
+      "bb_group": "B015",
+      "code": "B015",
+      "name_ru": "Подготовка учителей гуманитарных дисциплин",
+      "name_kk": "Гуманитарлық пәндер мұғалімдерін даярлау",
+      "quotas": [
+        "general"
+      ],
+      "years": [
+        2025
+      ],
+      "aliases": [
+        "гуманитар",
+        "гуманитарлык",
+        "6b01603",
+        "история и обществознание ip",
+        "тарих жане когамтану ip"
+      ]
+    },
+    {
+      "bb_group": "B016",
+      "code": "B016",
+      "name_ru": "Подготовка учителей казахского языка и литературы",
+      "name_kk": "Қазақ тілі мен әдебиеті мұғалімдерін даярлау",
+      "quotas": [
+        "general",
+        "rural"
+      ],
+      "years": [
+        2025
+      ],
+      "aliases": [
+        "казахского языка",
+        "казак тили",
+        "kazakh language",
+        "6b01707",
+        "казахский язык и литература",
+        "казак тили мен адебиети"
+      ]
+    },
+    {
+      "bb_group": "B017",
+      "code": "B017",
+      "name_ru": "Подготовка учителей русского языка и литературы",
+      "name_kk": "Орыс тілі мен әдебиеті мұғалімдерін даярлау",
+      "quotas": [
+        "general",
+        "rural"
+      ],
+      "years": [
+        2025
+      ],
+      "aliases": [
+        "русского языка",
+        "орыс тили",
+        "russian language",
+        "6b01712",
+        "русский язык и литература в школах с русским и нерусским языками обучения ip",
+        "орыс жане орыс емес тилде окытатын мектептердеги орыс тили мен адебиети ip"
+      ]
+    },
+    {
+      "bb_group": "B018",
+      "code": "B018",
+      "name_ru": "Подготовка учителей иностранного языка",
+      "name_kk": "Шет тілі мұғалімдерін даярлау",
+      "quotas": [
+        "general",
+        "rural"
+      ],
+      "years": [
+        2025
+      ],
+      "aliases": [
+        "иностранн",
+        "шет тили",
+        "английск",
+        "агылшын",
+        "english",
+        "6b01713",
+        "английский язык ip",
+        "агылшын тили ip"
+      ]
+    },
+    {
+      "bb_group": "B031",
+      "code": "B031",
+      "name_ru": "Мода, дизайн",
+      "name_kk": "Сән, дизайн",
+      "quotas": [
+        "general"
+      ],
+      "years": [
+        2025
+      ],
+      "aliases": [
+        "дизайн",
+        "design",
+        "мода",
+        "сан дизайн",
+        "6b02101",
+        "6b02104",
+        "web дизайн",
+        "веб дизайн",
+        "web design",
+        "вебдизайн",
+        "6b02105",
+        "графический дизайн",
+        "графикалык дизайн",
+        "6b02106",
+        "архитектурный дизайн",
+        "саулеттик дизайн",
+        "саулеттик орта",
+        "дизайн архитектурной среды"
+      ]
+    },
+    {
+      "bb_group": "B034",
+      "code": "B034",
+      "name_ru": "История",
+      "name_kk": "Тарих",
+      "quotas": [
+        "general"
+      ],
+      "years": [
+        2025
+      ],
+      "aliases": [
+        "история",
+        "тарих",
+        "history",
+        "6b02201"
+      ]
+    },
+    {
+      "bb_group": "B036",
+      "code": "B036",
+      "name_ru": "Переводческое дело",
+      "name_kk": "Аударма ісі",
+      "quotas": [
+        "general"
+      ],
+      "years": [
+        2025
+      ],
+      "aliases": [
+        "перевод",
+        "аударма",
+        "translation",
+        "6b02301",
+        "перевод и переводоведение",
+        "аударма жане аударматану",
+        "переводческое дело",
+        "6b02303",
+        "переводческое дело китайский язык",
+        "аударма иси кытай тили",
+        "китайский перевод",
+        "кытай аударма"
+      ]
+    },
+    {
+      "bb_group": "B041",
+      "code": "B041",
+      "name_ru": "Психология",
+      "name_kk": "Психология",
+      "quotas": [
+        "general"
+      ],
+      "years": [
+        2025
+      ],
+      "aliases": [
+        "психолог",
+        "psiholog",
+        "psikholog",
+        "psycholog",
+        "6b03103",
+        "психология",
+        "psychology",
+        "psihologiya"
+      ]
+    },
+    {
+      "bb_group": "B044",
+      "code": "B044",
+      "name_ru": "Менеджмент и управление",
+      "name_kk": "Менеджмент және басқару",
+      "quotas": [
+        "general",
+        "rural"
+      ],
+      "years": [
+        2025
+      ],
+      "aliases": [
+        "менедж",
+        "менеж",
+        "мендж",
+        "баскар",
+        "management",
+        "menedzh",
+        "menedj",
+        "6b04114",
+        "менеджмент",
+        "баскару",
+        "menedzhment"
+      ]
+    },
+    {
+      "bb_group": "B046",
+      "code": "B046",
+      "name_ru": "Финансы, экономика, банковское и страховое дело",
+      "name_kk": "Қаржы, экономика, банк және сақтандыру ісі",
+      "quotas": [
+        "general"
+      ],
+      "years": [
+        2025
+      ],
+      "aliases": [
+        "финанс",
+        "каржы",
+        "экономик",
+        "finance",
+        "econom",
+        "банк",
+        "страхов",
+        "6b04102",
+        "финансы",
+        "6b04117",
+        "экономика",
+        "экономист",
+        "economics",
+        "6b04122",
+        "международный бизнес uibe кнр",
+        "халыкаралык бизнес uibe кхр"
+      ]
+    },
+    {
+      "bb_group": "B047",
+      "code": "B047",
+      "name_ru": "Маркетинг и реклама",
+      "name_kk": "Маркетинг және жарнама",
+      "quotas": [
+        "general"
+      ],
+      "years": [
+        2025
+      ],
+      "aliases": [
+        "маркет",
+        "жарнама",
+        "реклам",
+        "marketing"
+      ]
+    },
+    {
+      "bb_group": "B050",
+      "code": "B050",
+      "name_ru": "Биологические и смежные науки",
+      "name_kk": "Биологиялық және сабақтас ғылымдар",
+      "quotas": [
+        "general"
+      ],
+      "years": [
+        2025
+      ],
+      "aliases": [
+        "биологи",
+        "biolog"
+      ]
+    },
+    {
+      "bb_group": "B051",
+      "code": "B051",
+      "name_ru": "Окружающая среда",
+      "name_kk": "Қоршаған орта",
+      "quotas": [
+        "general"
+      ],
+      "years": [
+        2025
+      ],
+      "aliases": [
+        "эколог",
+        "окруж",
+        "коршаган",
+        "ecolog"
+      ]
+    },
+    {
+      "bb_group": "B052",
+      "code": "B052",
+      "name_ru": "Науки о Земле",
+      "name_kk": "Жер туралы ғылымдар",
+      "quotas": [
+        "general"
+      ],
+      "years": [
+        2025
+      ],
+      "aliases": [
+        "геоинформ",
+        "земле",
+        "жер туралы",
+        "гидролог",
+        "geoinform"
+      ]
+    },
+    {
+      "bb_group": "B057",
+      "code": "B057",
+      "name_ru": "Информационные технологии",
+      "name_kk": "Ақпараттық технологиялар",
+      "quotas": [
+        "general",
+        "rural"
+      ],
+      "years": [
+        2025
+      ],
+      "aliases": [
+        "информационн",
+        "акпараттык технология",
+        "айти",
+        "it",
+        "data science",
+        "it technology"
+      ]
+    },
+    {
+      "bb_group": "B140",
+      "code": "B140",
+      "name_ru": "Международные отношения и дипломатия",
+      "name_kk": "Халықаралық қатынастар және дипломатия",
+      "quotas": [
+        "general"
+      ],
+      "years": [
+        2025
+      ],
+      "aliases": [
+        "международные отношения",
+        "халыкаралык катынастар",
+        "дипломат",
+        "international relations",
+        "6b03101"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 2025,
+      "bb_group": "B001",
+      "bb_name_kk": "Педагогика және психология",
+      "bb_name_ru": "Педагогика и психология",
+      "quota": "general",
+      "min_score": 81.0,
+      "grants_count": 20,
+      "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "bb_group": "B001",
+      "bb_name_kk": "Педагогика және психология",
+      "bb_name_ru": "Педагогика и психология",
+      "quota": "rural",
+      "min_score": 85.0,
+      "grants_count": 9,
+      "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "bb_group": "B002",
+      "bb_name_kk": "Мектепке дейінгі оқыту және тәрбиелеу",
+      "bb_name_ru": "Дошкольное обучение и воспитание",
+      "quota": "general",
+      "min_score": 80.0,
+      "grants_count": 41,
+      "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "bb_group": "B002",
+      "bb_name_kk": "Мектепке дейінгі оқыту және тәрбиелеу",
+      "bb_name_ru": "Дошкольное обучение и воспитание",
+      "quota": "rural",
+      "min_score": 80.0,
+      "grants_count": 2,
+      "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "bb_group": "B003",
+      "bb_name_kk": "Бастауышта оқыту педагогикасы мен әдістемесі",
+      "bb_name_ru": "Педагогика и методика начального обучения",
+      "quota": "general",
+      "min_score": 82.0,
+      "grants_count": 55,
+      "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "bb_group": "B003",
+      "bb_name_kk": "Бастауышта оқыту педагогикасы мен әдістемесі",
+      "bb_name_ru": "Педагогика и методика начального обучения",
+      "quota": "rural",
+      "min_score": 84.0,
+      "grants_count": 20,
+      "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "bb_group": "B006",
+      "bb_name_kk": "Музыка мұғалімдерін даярлау",
+      "bb_name_ru": "Подготовка учителей музыки",
+      "quota": "general",
+      "min_score": 117.0,
+      "grants_count": 8,
+      "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "bb_group": "B007",
+      "bb_name_kk": "Көркем еңбек және сызу мұғалімдерін даярлау",
+      "bb_name_ru": "Подготовка учителей художественного труда и черчения",
+      "quota": "general",
+      "min_score": 116.0,
+      "grants_count": 5,
+      "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "bb_group": "B009",
+      "bb_name_kk": "Математика мұғалімдерін даярлау",
+      "bb_name_ru": "Подготовка учителей математики",
+      "quota": "general",
+      "min_score": 106.0,
+      "grants_count": 70,
+      "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "bb_group": "B009",
+      "bb_name_kk": "Математика мұғалімдерін даярлау",
+      "bb_name_ru": "Подготовка учителей математики",
+      "quota": "rural",
+      "min_score": 91.0,
+      "grants_count": 72,
+      "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "bb_group": "B010",
+      "bb_name_kk": "Физика мұғалімдерін даярлау",
+      "bb_name_ru": "Подготовка учителей физики",
+      "quota": "general",
+      "min_score": 81.0,
+      "grants_count": 16,
+      "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "bb_group": "B010",
+      "bb_name_kk": "Физика мұғалімдерін даярлау",
+      "bb_name_ru": "Подготовка учителей физики",
+      "quota": "rural",
+      "min_score": 86.0,
+      "grants_count": 17,
+      "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "bb_group": "B011",
+      "bb_name_kk": "Информатика мұғалімдерін даярлау",
+      "bb_name_ru": "Подготовка учителей информатики",
+      "quota": "general",
+      "min_score": 80.0,
+      "grants_count": 107,
+      "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "bb_group": "B012",
+      "bb_name_kk": "Химия мұғалімдерін даярлау",
+      "bb_name_ru": "Подготовка учителей химии",
+      "quota": "general",
+      "min_score": 95.0,
+      "grants_count": 47,
+      "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "bb_group": "B012",
+      "bb_name_kk": "Химия мұғалімдерін даярлау",
+      "bb_name_ru": "Подготовка учителей химии",
+      "quota": "rural",
+      "min_score": 93.0,
+      "grants_count": 12,
+      "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "bb_group": "B013",
+      "bb_name_kk": "Биология мұғалімдерін даярлау",
+      "bb_name_ru": "Подготовка учителей биологии",
+      "quota": "general",
+      "min_score": 90.0,
+      "grants_count": 63,
+      "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "bb_group": "B013",
+      "bb_name_kk": "Биология мұғалімдерін даярлау",
+      "bb_name_ru": "Подготовка учителей биологии",
+      "quota": "rural",
+      "min_score": 92.0,
+      "grants_count": 28,
+      "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "bb_group": "B014",
+      "bb_name_kk": "География мұғалімдерін даярлау",
+      "bb_name_ru": "Подготовка учителей географии",
+      "quota": "general",
+      "min_score": 91.0,
+      "grants_count": 59,
+      "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "bb_group": "B014",
+      "bb_name_kk": "География мұғалімдерін даярлау",
+      "bb_name_ru": "Подготовка учителей географии",
+      "quota": "rural",
+      "min_score": 94.0,
+      "grants_count": 24,
+      "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "bb_group": "B015",
+      "bb_name_kk": "Гуманитарлық пәндер мұғалімдерін даярлау",
+      "bb_name_ru": "Подготовка учителей гуманитарных дисциплин",
+      "quota": "general",
+      "min_score": 107.0,
+      "grants_count": 16,
+      "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "bb_group": "B016",
+      "bb_name_kk": "Қазақ тілі мен әдебиеті мұғалімдерін даярлау",
+      "bb_name_ru": "Подготовка учителей казахского языка и литературы",
+      "quota": "general",
+      "min_score": 119.0,
+      "grants_count": 16,
+      "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "bb_group": "B016",
+      "bb_name_kk": "Қазақ тілі мен әдебиеті мұғалімдерін даярлау",
+      "bb_name_ru": "Подготовка учителей казахского языка и литературы",
+      "quota": "rural",
+      "min_score": 117.0,
+      "grants_count": 6,
+      "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "bb_group": "B017",
+      "bb_name_kk": "Орыс тілі мен әдебиеті мұғалімдерін даярлау",
+      "bb_name_ru": "Подготовка учителей русского языка и литературы",
+      "quota": "general",
+      "min_score": 81.0,
+      "grants_count": 34,
+      "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "bb_group": "B017",
+      "bb_name_kk": "Орыс тілі мен әдебиеті мұғалімдерін даярлау",
+      "bb_name_ru": "Подготовка учителей русского языка и литературы",
+      "quota": "rural",
+      "min_score": 80.0,
+      "grants_count": 23,
+      "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "bb_group": "B018",
+      "bb_name_kk": "Шет тілі мұғалімдерін даярлау",
+      "bb_name_ru": "Подготовка учителей иностранного языка",
+      "quota": "general",
+      "min_score": 107.0,
+      "grants_count": 34,
+      "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "bb_group": "B018",
+      "bb_name_kk": "Шет тілі мұғалімдерін даярлау",
+      "bb_name_ru": "Подготовка учителей иностранного языка",
+      "quota": "rural",
+      "min_score": 117.0,
+      "grants_count": 13,
+      "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "bb_group": "B031",
+      "bb_name_kk": "Сән, дизайн",
+      "bb_name_ru": "Мода, дизайн",
+      "quota": "general",
+      "min_score": 121.0,
+      "grants_count": 16,
+      "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "bb_group": "B034",
+      "bb_name_kk": "Тарих",
+      "bb_name_ru": "История",
+      "quota": "general",
+      "min_score": 98.0,
+      "grants_count": 4,
+      "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "bb_group": "B036",
+      "bb_name_kk": "Аударма ісі",
+      "bb_name_ru": "Переводческое дело",
+      "quota": "general",
+      "min_score": 126.0,
+      "grants_count": 1,
+      "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "bb_group": "B041",
+      "bb_name_kk": "Психология",
+      "bb_name_ru": "Психология",
+      "quota": "general",
+      "min_score": 88.0,
+      "grants_count": 4,
+      "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "bb_group": "B044",
+      "bb_name_kk": "Менеджмент және басқару",
+      "bb_name_ru": "Менеджмент и управление",
+      "quota": "general",
+      "min_score": 93.0,
+      "grants_count": 1,
+      "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "bb_group": "B044",
+      "bb_name_kk": "Менеджмент және басқару",
+      "bb_name_ru": "Менеджмент и управление",
+      "quota": "rural",
+      "min_score": 106.0,
+      "grants_count": 2,
+      "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "bb_group": "B046",
+      "bb_name_kk": "Қаржы, экономика, банк және сақтандыру ісі",
+      "bb_name_ru": "Финансы, экономика, банковское и страховое дело",
+      "quota": "general",
+      "min_score": 99.0,
+      "grants_count": 12,
+      "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "bb_group": "B047",
+      "bb_name_kk": "Маркетинг және жарнама",
+      "bb_name_ru": "Маркетинг и реклама",
+      "quota": "general",
+      "min_score": 81.0,
+      "grants_count": 10,
+      "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "bb_group": "B050",
+      "bb_name_kk": "Биологиялық және сабақтас ғылымдар",
+      "bb_name_ru": "Биологические и смежные науки",
+      "quota": "general",
+      "min_score": 81.0,
+      "grants_count": 193,
+      "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "bb_group": "B051",
+      "bb_name_kk": "Қоршаған орта",
+      "bb_name_ru": "Окружающая среда",
+      "quota": "general",
+      "min_score": 80.0,
+      "grants_count": 47,
+      "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "bb_group": "B052",
+      "bb_name_kk": "Жер туралы ғылымдар",
+      "bb_name_ru": "Науки о Земле",
+      "quota": "general",
+      "min_score": 80.0,
+      "grants_count": 385,
+      "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "bb_group": "B057",
+      "bb_name_kk": "Ақпараттық технологиялар",
+      "bb_name_ru": "Информационные технологии",
+      "quota": "general",
+      "min_score": 81.0,
+      "grants_count": 72,
+      "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "bb_group": "B057",
+      "bb_name_kk": "Ақпараттық технологиялар",
+      "bb_name_ru": "Информационные технологии",
+      "quota": "rural",
+      "min_score": 80.0,
+      "grants_count": 82,
+      "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+      "verified": false
+    },
+    {
+      "year": 2025,
+      "bb_group": "B140",
+      "bb_name_kk": "Халықаралық қатынастар және дипломатия",
+      "bb_name_ru": "Международные отношения и дипломатия",
+      "quota": "general",
+      "min_score": 104.0,
+      "grants_count": 3,
+      "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+      "verified": false
+    }
+  ],
+  "scenarios": {
+    "B001|general": {
+      "bb_group": "B001",
+      "quota": "general",
+      "forecast_threshold": 81.0,
+      "sigma": 12.0,
+      "interval": [
+        65.62,
+        96.38
+      ],
+      "last_year_threshold": 81.0,
+      "last_year": 2025,
+      "forecast_year": 2026,
+      "grants_count": 20,
+      "history": [
+        {
+          "year": 2025,
+          "min_score": 81.0,
+          "grants_count": 20,
+          "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "verified": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "year": 2025,
+          "verified": false
+        }
+      ],
+      "limited_data": true,
+      "uncertainty_method": "assumed_sparse",
+      "model_method": "last_observed_threshold"
+    },
+    "B001|rural": {
+      "bb_group": "B001",
+      "quota": "rural",
+      "forecast_threshold": 85.0,
+      "sigma": 12.0,
+      "interval": [
+        69.62,
+        100.38
+      ],
+      "last_year_threshold": 85.0,
+      "last_year": 2025,
+      "forecast_year": 2026,
+      "grants_count": 9,
+      "history": [
+        {
+          "year": 2025,
+          "min_score": 85.0,
+          "grants_count": 9,
+          "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "verified": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "year": 2025,
+          "verified": false
+        }
+      ],
+      "limited_data": true,
+      "uncertainty_method": "assumed_sparse",
+      "model_method": "last_observed_threshold"
+    },
+    "B002|general": {
+      "bb_group": "B002",
+      "quota": "general",
+      "forecast_threshold": 80.0,
+      "sigma": 12.0,
+      "interval": [
+        64.62,
+        95.38
+      ],
+      "last_year_threshold": 80.0,
+      "last_year": 2025,
+      "forecast_year": 2026,
+      "grants_count": 41,
+      "history": [
+        {
+          "year": 2025,
+          "min_score": 80.0,
+          "grants_count": 41,
+          "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "verified": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "year": 2025,
+          "verified": false
+        }
+      ],
+      "limited_data": true,
+      "uncertainty_method": "assumed_sparse",
+      "model_method": "last_observed_threshold"
+    },
+    "B002|rural": {
+      "bb_group": "B002",
+      "quota": "rural",
+      "forecast_threshold": 80.0,
+      "sigma": 12.0,
+      "interval": [
+        64.62,
+        95.38
+      ],
+      "last_year_threshold": 80.0,
+      "last_year": 2025,
+      "forecast_year": 2026,
+      "grants_count": 2,
+      "history": [
+        {
+          "year": 2025,
+          "min_score": 80.0,
+          "grants_count": 2,
+          "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "verified": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "year": 2025,
+          "verified": false
+        }
+      ],
+      "limited_data": true,
+      "uncertainty_method": "assumed_sparse",
+      "model_method": "last_observed_threshold"
+    },
+    "B003|general": {
+      "bb_group": "B003",
+      "quota": "general",
+      "forecast_threshold": 82.0,
+      "sigma": 12.0,
+      "interval": [
+        66.62,
+        97.38
+      ],
+      "last_year_threshold": 82.0,
+      "last_year": 2025,
+      "forecast_year": 2026,
+      "grants_count": 55,
+      "history": [
+        {
+          "year": 2025,
+          "min_score": 82.0,
+          "grants_count": 55,
+          "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "verified": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "year": 2025,
+          "verified": false
+        }
+      ],
+      "limited_data": true,
+      "uncertainty_method": "assumed_sparse",
+      "model_method": "last_observed_threshold"
+    },
+    "B003|rural": {
+      "bb_group": "B003",
+      "quota": "rural",
+      "forecast_threshold": 84.0,
+      "sigma": 12.0,
+      "interval": [
+        68.62,
+        99.38
+      ],
+      "last_year_threshold": 84.0,
+      "last_year": 2025,
+      "forecast_year": 2026,
+      "grants_count": 20,
+      "history": [
+        {
+          "year": 2025,
+          "min_score": 84.0,
+          "grants_count": 20,
+          "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "verified": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "year": 2025,
+          "verified": false
+        }
+      ],
+      "limited_data": true,
+      "uncertainty_method": "assumed_sparse",
+      "model_method": "last_observed_threshold"
+    },
+    "B006|general": {
+      "bb_group": "B006",
+      "quota": "general",
+      "forecast_threshold": 117.0,
+      "sigma": 12.0,
+      "interval": [
+        101.43,
+        130.81
+      ],
+      "last_year_threshold": 117.0,
+      "last_year": 2025,
+      "forecast_year": 2026,
+      "grants_count": 8,
+      "history": [
+        {
+          "year": 2025,
+          "min_score": 117.0,
+          "grants_count": 8,
+          "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "verified": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "year": 2025,
+          "verified": false
+        }
+      ],
+      "limited_data": true,
+      "uncertainty_method": "assumed_sparse",
+      "model_method": "last_observed_threshold"
+    },
+    "B007|general": {
+      "bb_group": "B007",
+      "quota": "general",
+      "forecast_threshold": 116.0,
+      "sigma": 12.0,
+      "interval": [
+        100.46,
+        130.07
+      ],
+      "last_year_threshold": 116.0,
+      "last_year": 2025,
+      "forecast_year": 2026,
+      "grants_count": 5,
+      "history": [
+        {
+          "year": 2025,
+          "min_score": 116.0,
+          "grants_count": 5,
+          "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "verified": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "year": 2025,
+          "verified": false
+        }
+      ],
+      "limited_data": true,
+      "uncertainty_method": "assumed_sparse",
+      "model_method": "last_observed_threshold"
+    },
+    "B009|general": {
+      "bb_group": "B009",
+      "quota": "general",
+      "forecast_threshold": 106.0,
+      "sigma": 12.0,
+      "interval": [
+        90.61,
+        121.24
+      ],
+      "last_year_threshold": 106.0,
+      "last_year": 2025,
+      "forecast_year": 2026,
+      "grants_count": 70,
+      "history": [
+        {
+          "year": 2025,
+          "min_score": 106.0,
+          "grants_count": 70,
+          "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "verified": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "year": 2025,
+          "verified": false
+        }
+      ],
+      "limited_data": true,
+      "uncertainty_method": "assumed_sparse",
+      "model_method": "last_observed_threshold"
+    },
+    "B009|rural": {
+      "bb_group": "B009",
+      "quota": "rural",
+      "forecast_threshold": 91.0,
+      "sigma": 12.0,
+      "interval": [
+        75.62,
+        106.38
+      ],
+      "last_year_threshold": 91.0,
+      "last_year": 2025,
+      "forecast_year": 2026,
+      "grants_count": 72,
+      "history": [
+        {
+          "year": 2025,
+          "min_score": 91.0,
+          "grants_count": 72,
+          "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "verified": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "year": 2025,
+          "verified": false
+        }
+      ],
+      "limited_data": true,
+      "uncertainty_method": "assumed_sparse",
+      "model_method": "last_observed_threshold"
+    },
+    "B010|general": {
+      "bb_group": "B010",
+      "quota": "general",
+      "forecast_threshold": 81.0,
+      "sigma": 12.0,
+      "interval": [
+        65.62,
+        96.38
+      ],
+      "last_year_threshold": 81.0,
+      "last_year": 2025,
+      "forecast_year": 2026,
+      "grants_count": 16,
+      "history": [
+        {
+          "year": 2025,
+          "min_score": 81.0,
+          "grants_count": 16,
+          "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "verified": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "year": 2025,
+          "verified": false
+        }
+      ],
+      "limited_data": true,
+      "uncertainty_method": "assumed_sparse",
+      "model_method": "last_observed_threshold"
+    },
+    "B010|rural": {
+      "bb_group": "B010",
+      "quota": "rural",
+      "forecast_threshold": 86.0,
+      "sigma": 12.0,
+      "interval": [
+        70.62,
+        101.38
+      ],
+      "last_year_threshold": 86.0,
+      "last_year": 2025,
+      "forecast_year": 2026,
+      "grants_count": 17,
+      "history": [
+        {
+          "year": 2025,
+          "min_score": 86.0,
+          "grants_count": 17,
+          "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "verified": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "year": 2025,
+          "verified": false
+        }
+      ],
+      "limited_data": true,
+      "uncertainty_method": "assumed_sparse",
+      "model_method": "last_observed_threshold"
+    },
+    "B011|general": {
+      "bb_group": "B011",
+      "quota": "general",
+      "forecast_threshold": 80.0,
+      "sigma": 12.0,
+      "interval": [
+        64.62,
+        95.38
+      ],
+      "last_year_threshold": 80.0,
+      "last_year": 2025,
+      "forecast_year": 2026,
+      "grants_count": 107,
+      "history": [
+        {
+          "year": 2025,
+          "min_score": 80.0,
+          "grants_count": 107,
+          "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "verified": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "year": 2025,
+          "verified": false
+        }
+      ],
+      "limited_data": true,
+      "uncertainty_method": "assumed_sparse",
+      "model_method": "last_observed_threshold"
+    },
+    "B012|general": {
+      "bb_group": "B012",
+      "quota": "general",
+      "forecast_threshold": 95.0,
+      "sigma": 12.0,
+      "interval": [
+        79.62,
+        110.37
+      ],
+      "last_year_threshold": 95.0,
+      "last_year": 2025,
+      "forecast_year": 2026,
+      "grants_count": 47,
+      "history": [
+        {
+          "year": 2025,
+          "min_score": 95.0,
+          "grants_count": 47,
+          "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "verified": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "year": 2025,
+          "verified": false
+        }
+      ],
+      "limited_data": true,
+      "uncertainty_method": "assumed_sparse",
+      "model_method": "last_observed_threshold"
+    },
+    "B012|rural": {
+      "bb_group": "B012",
+      "quota": "rural",
+      "forecast_threshold": 93.0,
+      "sigma": 12.0,
+      "interval": [
+        77.62,
+        108.38
+      ],
+      "last_year_threshold": 93.0,
+      "last_year": 2025,
+      "forecast_year": 2026,
+      "grants_count": 12,
+      "history": [
+        {
+          "year": 2025,
+          "min_score": 93.0,
+          "grants_count": 12,
+          "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "verified": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "year": 2025,
+          "verified": false
+        }
+      ],
+      "limited_data": true,
+      "uncertainty_method": "assumed_sparse",
+      "model_method": "last_observed_threshold"
+    },
+    "B013|general": {
+      "bb_group": "B013",
+      "quota": "general",
+      "forecast_threshold": 90.0,
+      "sigma": 12.0,
+      "interval": [
+        74.62,
+        105.38
+      ],
+      "last_year_threshold": 90.0,
+      "last_year": 2025,
+      "forecast_year": 2026,
+      "grants_count": 63,
+      "history": [
+        {
+          "year": 2025,
+          "min_score": 90.0,
+          "grants_count": 63,
+          "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "verified": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "year": 2025,
+          "verified": false
+        }
+      ],
+      "limited_data": true,
+      "uncertainty_method": "assumed_sparse",
+      "model_method": "last_observed_threshold"
+    },
+    "B013|rural": {
+      "bb_group": "B013",
+      "quota": "rural",
+      "forecast_threshold": 92.0,
+      "sigma": 12.0,
+      "interval": [
+        76.62,
+        107.38
+      ],
+      "last_year_threshold": 92.0,
+      "last_year": 2025,
+      "forecast_year": 2026,
+      "grants_count": 28,
+      "history": [
+        {
+          "year": 2025,
+          "min_score": 92.0,
+          "grants_count": 28,
+          "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "verified": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "year": 2025,
+          "verified": false
+        }
+      ],
+      "limited_data": true,
+      "uncertainty_method": "assumed_sparse",
+      "model_method": "last_observed_threshold"
+    },
+    "B014|general": {
+      "bb_group": "B014",
+      "quota": "general",
+      "forecast_threshold": 91.0,
+      "sigma": 12.0,
+      "interval": [
+        75.62,
+        106.38
+      ],
+      "last_year_threshold": 91.0,
+      "last_year": 2025,
+      "forecast_year": 2026,
+      "grants_count": 59,
+      "history": [
+        {
+          "year": 2025,
+          "min_score": 91.0,
+          "grants_count": 59,
+          "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "verified": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "year": 2025,
+          "verified": false
+        }
+      ],
+      "limited_data": true,
+      "uncertainty_method": "assumed_sparse",
+      "model_method": "last_observed_threshold"
+    },
+    "B014|rural": {
+      "bb_group": "B014",
+      "quota": "rural",
+      "forecast_threshold": 94.0,
+      "sigma": 12.0,
+      "interval": [
+        78.62,
+        109.37
+      ],
+      "last_year_threshold": 94.0,
+      "last_year": 2025,
+      "forecast_year": 2026,
+      "grants_count": 24,
+      "history": [
+        {
+          "year": 2025,
+          "min_score": 94.0,
+          "grants_count": 24,
+          "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "verified": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "year": 2025,
+          "verified": false
+        }
+      ],
+      "limited_data": true,
+      "uncertainty_method": "assumed_sparse",
+      "model_method": "last_observed_threshold"
+    },
+    "B015|general": {
+      "bb_group": "B015",
+      "quota": "general",
+      "forecast_threshold": 107.0,
+      "sigma": 12.0,
+      "interval": [
+        91.6,
+        122.2
+      ],
+      "last_year_threshold": 107.0,
+      "last_year": 2025,
+      "forecast_year": 2026,
+      "grants_count": 16,
+      "history": [
+        {
+          "year": 2025,
+          "min_score": 107.0,
+          "grants_count": 16,
+          "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "verified": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "year": 2025,
+          "verified": false
+        }
+      ],
+      "limited_data": true,
+      "uncertainty_method": "assumed_sparse",
+      "model_method": "last_observed_threshold"
+    },
+    "B016|general": {
+      "bb_group": "B016",
+      "quota": "general",
+      "forecast_threshold": 119.0,
+      "sigma": 12.0,
+      "interval": [
+        103.34,
+        132.18
+      ],
+      "last_year_threshold": 119.0,
+      "last_year": 2025,
+      "forecast_year": 2026,
+      "grants_count": 16,
+      "history": [
+        {
+          "year": 2025,
+          "min_score": 119.0,
+          "grants_count": 16,
+          "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "verified": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "year": 2025,
+          "verified": false
+        }
+      ],
+      "limited_data": true,
+      "uncertainty_method": "assumed_sparse",
+      "model_method": "last_observed_threshold"
+    },
+    "B016|rural": {
+      "bb_group": "B016",
+      "quota": "rural",
+      "forecast_threshold": 117.0,
+      "sigma": 12.0,
+      "interval": [
+        101.43,
+        130.81
+      ],
+      "last_year_threshold": 117.0,
+      "last_year": 2025,
+      "forecast_year": 2026,
+      "grants_count": 6,
+      "history": [
+        {
+          "year": 2025,
+          "min_score": 117.0,
+          "grants_count": 6,
+          "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "verified": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "year": 2025,
+          "verified": false
+        }
+      ],
+      "limited_data": true,
+      "uncertainty_method": "assumed_sparse",
+      "model_method": "last_observed_threshold"
+    },
+    "B017|general": {
+      "bb_group": "B017",
+      "quota": "general",
+      "forecast_threshold": 81.0,
+      "sigma": 12.0,
+      "interval": [
+        65.62,
+        96.38
+      ],
+      "last_year_threshold": 81.0,
+      "last_year": 2025,
+      "forecast_year": 2026,
+      "grants_count": 34,
+      "history": [
+        {
+          "year": 2025,
+          "min_score": 81.0,
+          "grants_count": 34,
+          "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "verified": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "year": 2025,
+          "verified": false
+        }
+      ],
+      "limited_data": true,
+      "uncertainty_method": "assumed_sparse",
+      "model_method": "last_observed_threshold"
+    },
+    "B017|rural": {
+      "bb_group": "B017",
+      "quota": "rural",
+      "forecast_threshold": 80.0,
+      "sigma": 12.0,
+      "interval": [
+        64.62,
+        95.38
+      ],
+      "last_year_threshold": 80.0,
+      "last_year": 2025,
+      "forecast_year": 2026,
+      "grants_count": 23,
+      "history": [
+        {
+          "year": 2025,
+          "min_score": 80.0,
+          "grants_count": 23,
+          "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "verified": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "year": 2025,
+          "verified": false
+        }
+      ],
+      "limited_data": true,
+      "uncertainty_method": "assumed_sparse",
+      "model_method": "last_observed_threshold"
+    },
+    "B018|general": {
+      "bb_group": "B018",
+      "quota": "general",
+      "forecast_threshold": 107.0,
+      "sigma": 12.0,
+      "interval": [
+        91.6,
+        122.2
+      ],
+      "last_year_threshold": 107.0,
+      "last_year": 2025,
+      "forecast_year": 2026,
+      "grants_count": 34,
+      "history": [
+        {
+          "year": 2025,
+          "min_score": 107.0,
+          "grants_count": 34,
+          "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "verified": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "year": 2025,
+          "verified": false
+        }
+      ],
+      "limited_data": true,
+      "uncertainty_method": "assumed_sparse",
+      "model_method": "last_observed_threshold"
+    },
+    "B018|rural": {
+      "bb_group": "B018",
+      "quota": "rural",
+      "forecast_threshold": 117.0,
+      "sigma": 12.0,
+      "interval": [
+        101.43,
+        130.81
+      ],
+      "last_year_threshold": 117.0,
+      "last_year": 2025,
+      "forecast_year": 2026,
+      "grants_count": 13,
+      "history": [
+        {
+          "year": 2025,
+          "min_score": 117.0,
+          "grants_count": 13,
+          "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "verified": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "year": 2025,
+          "verified": false
+        }
+      ],
+      "limited_data": true,
+      "uncertainty_method": "assumed_sparse",
+      "model_method": "last_observed_threshold"
+    },
+    "B031|general": {
+      "bb_group": "B031",
+      "quota": "general",
+      "forecast_threshold": 121.0,
+      "sigma": 12.0,
+      "interval": [
+        105.23,
+        133.39
+      ],
+      "last_year_threshold": 121.0,
+      "last_year": 2025,
+      "forecast_year": 2026,
+      "grants_count": 16,
+      "history": [
+        {
+          "year": 2025,
+          "min_score": 121.0,
+          "grants_count": 16,
+          "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "verified": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "year": 2025,
+          "verified": false
+        }
+      ],
+      "limited_data": true,
+      "uncertainty_method": "assumed_sparse",
+      "model_method": "last_observed_threshold"
+    },
+    "B034|general": {
+      "bb_group": "B034",
+      "quota": "general",
+      "forecast_threshold": 98.0,
+      "sigma": 12.0,
+      "interval": [
+        82.62,
+        113.36
+      ],
+      "last_year_threshold": 98.0,
+      "last_year": 2025,
+      "forecast_year": 2026,
+      "grants_count": 4,
+      "history": [
+        {
+          "year": 2025,
+          "min_score": 98.0,
+          "grants_count": 4,
+          "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "verified": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "year": 2025,
+          "verified": false
+        }
+      ],
+      "limited_data": true,
+      "uncertainty_method": "assumed_sparse",
+      "model_method": "last_observed_threshold"
+    },
+    "B036|general": {
+      "bb_group": "B036",
+      "quota": "general",
+      "forecast_threshold": 126.0,
+      "sigma": 12.0,
+      "interval": [
+        109.75,
+        135.7
+      ],
+      "last_year_threshold": 126.0,
+      "last_year": 2025,
+      "forecast_year": 2026,
+      "grants_count": 1,
+      "history": [
+        {
+          "year": 2025,
+          "min_score": 126.0,
+          "grants_count": 1,
+          "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "verified": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "year": 2025,
+          "verified": false
+        }
+      ],
+      "limited_data": true,
+      "uncertainty_method": "assumed_sparse",
+      "model_method": "last_observed_threshold"
+    },
+    "B041|general": {
+      "bb_group": "B041",
+      "quota": "general",
+      "forecast_threshold": 88.0,
+      "sigma": 12.0,
+      "interval": [
+        72.62,
+        103.38
+      ],
+      "last_year_threshold": 88.0,
+      "last_year": 2025,
+      "forecast_year": 2026,
+      "grants_count": 4,
+      "history": [
+        {
+          "year": 2025,
+          "min_score": 88.0,
+          "grants_count": 4,
+          "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "verified": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "year": 2025,
+          "verified": false
+        }
+      ],
+      "limited_data": true,
+      "uncertainty_method": "assumed_sparse",
+      "model_method": "last_observed_threshold"
+    },
+    "B044|general": {
+      "bb_group": "B044",
+      "quota": "general",
+      "forecast_threshold": 93.0,
+      "sigma": 12.0,
+      "interval": [
+        77.62,
+        108.38
+      ],
+      "last_year_threshold": 93.0,
+      "last_year": 2025,
+      "forecast_year": 2026,
+      "grants_count": 1,
+      "history": [
+        {
+          "year": 2025,
+          "min_score": 93.0,
+          "grants_count": 1,
+          "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "verified": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "year": 2025,
+          "verified": false
+        }
+      ],
+      "limited_data": true,
+      "uncertainty_method": "assumed_sparse",
+      "model_method": "last_observed_threshold"
+    },
+    "B044|rural": {
+      "bb_group": "B044",
+      "quota": "rural",
+      "forecast_threshold": 106.0,
+      "sigma": 12.0,
+      "interval": [
+        90.61,
+        121.24
+      ],
+      "last_year_threshold": 106.0,
+      "last_year": 2025,
+      "forecast_year": 2026,
+      "grants_count": 2,
+      "history": [
+        {
+          "year": 2025,
+          "min_score": 106.0,
+          "grants_count": 2,
+          "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "verified": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "year": 2025,
+          "verified": false
+        }
+      ],
+      "limited_data": true,
+      "uncertainty_method": "assumed_sparse",
+      "model_method": "last_observed_threshold"
+    },
+    "B046|general": {
+      "bb_group": "B046",
+      "quota": "general",
+      "forecast_threshold": 99.0,
+      "sigma": 12.0,
+      "interval": [
+        83.62,
+        114.36
+      ],
+      "last_year_threshold": 99.0,
+      "last_year": 2025,
+      "forecast_year": 2026,
+      "grants_count": 12,
+      "history": [
+        {
+          "year": 2025,
+          "min_score": 99.0,
+          "grants_count": 12,
+          "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "verified": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "year": 2025,
+          "verified": false
+        }
+      ],
+      "limited_data": true,
+      "uncertainty_method": "assumed_sparse",
+      "model_method": "last_observed_threshold"
+    },
+    "B047|general": {
+      "bb_group": "B047",
+      "quota": "general",
+      "forecast_threshold": 81.0,
+      "sigma": 12.0,
+      "interval": [
+        65.62,
+        96.38
+      ],
+      "last_year_threshold": 81.0,
+      "last_year": 2025,
+      "forecast_year": 2026,
+      "grants_count": 10,
+      "history": [
+        {
+          "year": 2025,
+          "min_score": 81.0,
+          "grants_count": 10,
+          "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "verified": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "year": 2025,
+          "verified": false
+        }
+      ],
+      "limited_data": true,
+      "uncertainty_method": "assumed_sparse",
+      "model_method": "last_observed_threshold"
+    },
+    "B050|general": {
+      "bb_group": "B050",
+      "quota": "general",
+      "forecast_threshold": 81.0,
+      "sigma": 12.0,
+      "interval": [
+        65.62,
+        96.38
+      ],
+      "last_year_threshold": 81.0,
+      "last_year": 2025,
+      "forecast_year": 2026,
+      "grants_count": 193,
+      "history": [
+        {
+          "year": 2025,
+          "min_score": 81.0,
+          "grants_count": 193,
+          "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "verified": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "year": 2025,
+          "verified": false
+        }
+      ],
+      "limited_data": true,
+      "uncertainty_method": "assumed_sparse",
+      "model_method": "last_observed_threshold"
+    },
+    "B051|general": {
+      "bb_group": "B051",
+      "quota": "general",
+      "forecast_threshold": 80.0,
+      "sigma": 12.0,
+      "interval": [
+        64.62,
+        95.38
+      ],
+      "last_year_threshold": 80.0,
+      "last_year": 2025,
+      "forecast_year": 2026,
+      "grants_count": 47,
+      "history": [
+        {
+          "year": 2025,
+          "min_score": 80.0,
+          "grants_count": 47,
+          "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "verified": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "year": 2025,
+          "verified": false
+        }
+      ],
+      "limited_data": true,
+      "uncertainty_method": "assumed_sparse",
+      "model_method": "last_observed_threshold"
+    },
+    "B052|general": {
+      "bb_group": "B052",
+      "quota": "general",
+      "forecast_threshold": 80.0,
+      "sigma": 12.0,
+      "interval": [
+        64.62,
+        95.38
+      ],
+      "last_year_threshold": 80.0,
+      "last_year": 2025,
+      "forecast_year": 2026,
+      "grants_count": 385,
+      "history": [
+        {
+          "year": 2025,
+          "min_score": 80.0,
+          "grants_count": 385,
+          "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "verified": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "year": 2025,
+          "verified": false
+        }
+      ],
+      "limited_data": true,
+      "uncertainty_method": "assumed_sparse",
+      "model_method": "last_observed_threshold"
+    },
+    "B057|general": {
+      "bb_group": "B057",
+      "quota": "general",
+      "forecast_threshold": 81.0,
+      "sigma": 12.0,
+      "interval": [
+        65.62,
+        96.38
+      ],
+      "last_year_threshold": 81.0,
+      "last_year": 2025,
+      "forecast_year": 2026,
+      "grants_count": 72,
+      "history": [
+        {
+          "year": 2025,
+          "min_score": 81.0,
+          "grants_count": 72,
+          "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "verified": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "year": 2025,
+          "verified": false
+        }
+      ],
+      "limited_data": true,
+      "uncertainty_method": "assumed_sparse",
+      "model_method": "last_observed_threshold"
+    },
+    "B057|rural": {
+      "bb_group": "B057",
+      "quota": "rural",
+      "forecast_threshold": 80.0,
+      "sigma": 12.0,
+      "interval": [
+        64.62,
+        95.38
+      ],
+      "last_year_threshold": 80.0,
+      "last_year": 2025,
+      "forecast_year": 2026,
+      "grants_count": 82,
+      "history": [
+        {
+          "year": 2025,
+          "min_score": 80.0,
+          "grants_count": 82,
+          "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "verified": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "year": 2025,
+          "verified": false
+        }
+      ],
+      "limited_data": true,
+      "uncertainty_method": "assumed_sparse",
+      "model_method": "last_observed_threshold"
+    },
+    "B140|general": {
+      "bb_group": "B140",
+      "quota": "general",
+      "forecast_threshold": 104.0,
+      "sigma": 12.0,
+      "interval": [
+        88.61,
+        119.3
+      ],
+      "last_year_threshold": 104.0,
+      "last_year": 2025,
+      "forecast_year": 2026,
+      "grants_count": 3,
+      "history": [
+        {
+          "year": 2025,
+          "min_score": 104.0,
+          "grants_count": 3,
+          "source_url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "verified": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://univision.kz/kk/univ/120-astana-halykaralyk-universiteti/ball",
+          "year": 2025,
+          "verified": false
+        }
+      ],
+      "limited_data": true,
+      "uncertainty_method": "assumed_sparse",
+      "model_method": "last_observed_threshold"
+    }
+  },
+  "metrics": {
+    "history_years": [
+      2025
+    ],
+    "history_rows": 40,
+    "backtest_rows": 0,
+    "backtest_years": [],
+    "mae": null,
+    "baseline_mae": null,
+    "ridge_mae": null,
+    "ridge_comparison_baseline_mae": null,
+    "selected_method": "last_observed_threshold",
+    "interval_80_temporal_coverage": null,
+    "interval_calibration_rows": 0,
+    "probability_calibration": null,
+    "roc_auc": null,
+    "brier_score": null,
+    "limited_data": true,
+    "uncertainty_assumed": true,
+    "note": "Нет временного бэктеста: доступен только один год.",
+    "v2": {
+      "active": false,
+      "reviewed_rows": 0,
+      "required_rows": 50,
+      "reason": "Недостаточно проверенных реальных исходов с временной контрольной выборкой.",
+      "comparison": null
+    }
+  },
+  "v2": {
+    "active": false,
+    "reviewed_rows": 0,
+    "required_rows": 50,
+    "reason": "Недостаточно проверенных реальных исходов с временной контрольной выборкой.",
+    "comparison": null
+  }
+}

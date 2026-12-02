@@ -1,0 +1,24 @@
+{
+  "score_min": 0,
+  "score_max": 140,
+  "forecast_year": 2026,
+  "interval_level": 0.8,
+  "assumed_sigma_one_year": 12.0,
+  "assumed_sigma_two_years": 10.0,
+  "residual_sigma_floor": 3.0,
+  "minimum_residual_count": 20,
+  "minimum_v2_rows": 50,
+  "minimum_v2_train": 30,
+  "minimum_v2_test": 20,
+  "minimum_v2_class_support": 5,
+  "ridge_alpha": 10.0,
+  "university": "Astana International University (AIU)",
+  "score_max_verified_at": "2026-11-25",
+  "score_max_source": "https://www.gov.kz/org/sci/press/news/details/1259037",
+  "score_max_note": "Основная пятидисциплинарная шкала ҰБТ 2026. Творческие и сокращённые программы могут иметь другую шкалу; модель не проверяет допустимость профильных предметов.",
+  "missing_history_years": [
+    2023,
+    2024
+  ],
+  "history_search_note": "На указанной странице Univision доступны таблицы 2025. Архивные снимки и CDX недоступны через используемый инструмент; подтверждённые таблицы AIU 2023/2024 не получены. Ничего не синтезировано."
+}

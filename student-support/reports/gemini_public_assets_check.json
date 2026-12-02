@@ -1,0 +1,51 @@
+[
+  {
+    "path": "/api/health",
+    "status": 200,
+    "type": "application/json; charset=utf-8",
+    "bytes": 104,
+    "contentLength": null,
+    "health": {
+      "status": "ok",
+      "mode": "hybrid",
+      "llm_backend": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "configured": true
+    }
+  },
+  {
+    "path": "/",
+    "status": 200,
+    "type": "text/html",
+    "bytes": 2585,
+    "contentLength": null
+  },
+  {
+    "path": "/static/js/app.js",
+    "status": 200,
+    "type": "text/javascript",
+    "bytes": 58111,
+    "contentLength": null
+  },
+  {
+    "path": "/static/css/refinements.css",
+    "status": 200,
+    "type": "text/css",
+    "bytes": 4289,
+    "contentLength": null
+  },
+  {
+    "path": "/static/data/university_details.json",
+    "status": 200,
+    "type": "application/json",
+    "bytes": 222197,
+    "contentLength": null
+  },
+  {
+    "path": "/student-support.zip",
+    "status": 200,
+    "type": "application/zip",
+    "bytes": 0,
+    "contentLength": null
+  }
+]

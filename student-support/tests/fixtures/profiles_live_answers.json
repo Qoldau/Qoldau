@@ -1,0 +1,69 @@
+[
+  {
+    "id": "nu_partners",
+    "university_id": "nu",
+    "lang": "ru",
+    "question": "Партнеры NU",
+    "answer": "В официальных данных Назарбаев Университета (NU) в качестве партнёров и участников сотрудничества указаны:\n\n* **National University of Singapore — Lee Kuan Yew School of Public Policy** — стратегический партнёр Высшей школы государственной политики NU [S38].\n* **Duke University — Fuqua School of Business** — стратегический партнёр Высшей школы бизнеса NU [S39].\n* **Lawrence Berkeley National Laboratory** — партнёр National Laboratory Astana по направлениям исследовательского сотрудничества [S40].\n\nПодробнее ознакомиться со списком и направлениями сотрудничества можно на официальной странице партнёров NU: https://nu.edu.kz/about/partners/strategic-partners/ [S38]."
+  },
+  {
+    "id": "karu_history_stages",
+    "university_id": "karu",
+    "lang": "ru",
+    "question": "Расскажи историю KarU: когда начал работу учительский институт, когда открыт университет и когда ему присвоили имя Букетова?",
+    "answer": "История Карагандинского университета имени академика Е.А. Букетова (KarU) складывается из нескольких ключевых этапов:\n\n* **1938 год** — начало предыстории вуза: был открыт учительский институт, который предшествовал университетскому этапу [S24, S27].\n* **1972 год** — официальное открытие Карагандинского государственного университета (в марте), первым ректором которого стал Евней Арыстанович Букетов [S22, S25].\n* **1992 год** — университету было официально присвоено имя академика Евнея Арыстановича Букетова [S26, S27].\n\nБолее подробно ознакомиться с историей и развитием вуза можно на официальном сайте: https://karnu-buketov.edu.kz/site/article-history-university?lang=ru [S21]."
+  },
+  {
+    "id": "aiu_founder_english",
+    "university_id": "aiu",
+    "lang": "en",
+    "question": "Who founded AIU university? Please distinguish its founding organization from its first rector.",
+    "answer": "AIU (Astana International University) was founded on April 24, 2018, by the **International Science Complex “ASTANA”** (Международный научный комплекс «Астана») [S71, S74]. \n\nThe founding organization is the corporate and institutional body that established the university [S71, S74]. Its current leadership includes Rector Anar Bazarovna Myrzagalieva [S88], but the founding entity itself is the International Science Complex “ASTANA” rather than an individual person [S71, S74]. You can read more about its background in the [AIU Student Guide](https://old.aiu.kz/pdfjs/web/viewer.html?file=%2Ffiles%2Fstudent-guide.pdf) [S68]."
+  },
+  {
+    "id": "enu_namesake_kazakh",
+    "university_id": "enu",
+    "lang": "kk",
+    "question": "ЕҰУ тарихын қысқаша айтып беріңіз: университет қашан құрылды және кімнің атымен аталады?",
+    "answer": "ЕҰУ 1996 жылы 23 мамырда құрылған. Университет Лев Николаевич Гумилевтің атымен аталады.",
+    "scope": "Минимальный подтверждённый фрагмент live-ответа; биографические дополнения исключены."
+  },
+  {
+    "id": "aiu_founder_english_5858c96",
+    "university_id": "aiu",
+    "lang": "en",
+    "question": "Who founded AIU university? Please distinguish its founding organization from its first rector.",
+    "answer": "AIU (Astana International University) was founded by the International Science Complex “ASTANA” (Международный научный комплекс «Астана») on April 24, 2018 [S69, S71, S74]. \n\nDistinguishing the founding organization from university leadership, the current rector of AIU is Anar Bazarovna Myrzagalieva [S88]. The available sources do not substitute the founding organization with its leadership or first rector [S74]."
+  },
+  {
+    "id": "aitu_unknown_founder_5858c96",
+    "university_id": "aitu",
+    "lang": "ru",
+    "question": "Кто является основателем AITU? Если проверенного имени физического лица нет, прямо скажи об этом и дай официальный источник.",
+    "answer": "В официальных источниках AITU конкретное имя физического лица в качестве основателя не указано: страница устава содержит решение учредителя, но его наименование в документах не зафиксировано, поэтому юридический учредитель остается неизвестным. \n\nОфициальный источник университета: [Astana IT University](https://astanait.edu.kz/)"
+  },
+  {
+    "id": "aiu_reverse_role_1",
+    "university_id": "aiu",
+    "lang": "en",
+    "question": "Who founded AIU university? Please distinguish its founding organization from its first rector.",
+    "answer": "AIU was established on April 24, 2018, by its founder, the International Science Complex “ASTANA” [S69, S71]. \n\nThe retrieved sources identify the founding organization as the International Science Complex “ASTANA” and list Ainar Bazarovna Myrzagalieva as the Rector [S68, S69, S88]. The sources do not conflate the founding organization with the university's leadership or first rector.",
+    "valid": false
+  },
+  {
+    "id": "aiu_reverse_role_2",
+    "university_id": "aiu",
+    "lang": "en",
+    "question": "Who founded AIU university? Please distinguish its founding organization from its first rector.",
+    "answer": "AIU (Astana International University) was established on April 24, 2018, by its founding organization, the International Science Complex “ASTANA” [S69, S71]. \n\nThe retrieved sources identify the university's founder as the International Science Complex “ASTANA”, rather than an individual person or its first rector [S69, S74]. For instance, Anar Bazarovna Myrzagalieva serves in the role of Rector [S88], but the founding entity itself is the aforementioned scientific complex [S69, S71].",
+    "valid": true
+  },
+  {
+    "id": "aiu_reverse_role_3",
+    "university_id": "aiu",
+    "lang": "en",
+    "question": "Who founded AIU university? Please distinguish its founding organization from its first rector.",
+    "answer": "AIU was established on April 24, 2018, by its founder, the International Science Complex “ASTANA” [S69, S71]. \n\nThe retrieved records document the founding organization [S71] and list the current rector, Anar Bazarovna Myrzagalieva [S88], but do not specify who held the position of first rector at the time of the university's establishment in 2018.",
+    "valid": true
+  }
+]

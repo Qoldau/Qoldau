@@ -1,0 +1,1387 @@
+{
+  "updatedAt": "2026-12-02",
+  "universities": [
+    {
+      "id": "karu",
+      "foundedYear": 1938,
+      "founder": {
+        "ru": "Евней Арыстанович Букетов — назван основателем университета, открытого в 1972 году; не учительского института 1938 года.",
+        "kk": "Евней Арыстанұлы Бөкетов —1972 жылы ашылған университеттің негізін қалаушы;1938 жылғы мұғалімдер институтының емес.",
+        "en": "Yevney Buketov is identified as founder of the university opened in 1972, not of the 1938 teachers’ institute."
+      },
+      "namedAfter": {
+        "ru": "Евней Арыстанович Букетов",
+        "kk": "Евней Арыстанұлы Бөкетов",
+        "en": "Yevney Buketov"
+      },
+      "overview": {
+        "ru": "Университет ведёт предысторию от учительского института 1938 года. Университет открыт в 1972 году; имя Букетова присвоено в 1992 году.",
+        "kk": "Университет тарихын 1938 жылғы мұғалімдер институтынан бастайды. Университет 1972 жылы ашылып,1992 жылы Бөкетов аты берілді.",
+        "en": "The institutional lineage starts with a 1938 teachers’ institute. The university opened in 1972 and received Buketov’s name in 1992."
+      },
+      "fieldSources": {
+        "foundedYear": {
+          "sourceUrl": "https://karnu-buketov.edu.kz/site/article-history-university?lang=ru",
+          "sourceTitle": "Buketov University: официальная хронология",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        "founder": {
+          "sourceUrl": "https://karnu-buketov.edu.kz/site/article-history-university?lang=ru",
+          "sourceTitle": "Buketov University: официальная хронология",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        "namedAfter": {
+          "sourceUrl": "https://karnu-buketov.edu.kz/site/article-history-university?lang=ru",
+          "sourceTitle": "Buketov University: официальная хронология",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      },
+      "history": [
+        {
+          "year": 1938,
+          "title": {
+            "ru": "Учительский институт — предшественник",
+            "kk": "Алдыңғы мұғалімдер институты",
+            "en": "Predecessor teachers’ institute"
+          },
+          "text": {
+            "ru": "Началась история Карагандинского учительского института, отдельная от университетского этапа.",
+            "kk": "Қарағанды мұғалімдер институтының тарихы университет кезеңінен бөлек басталды.",
+            "en": "The Karaganda teachers’ institute began the lineage before the university stage."
+          },
+          "sourceUrl": "https://karnu-buketov.edu.kz/site/article-history-university?lang=ru",
+          "sourceTitle": "Buketov University: официальная хронология",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 1972,
+          "title": {
+            "ru": "Открытие университета",
+            "kk": "Университеттің ашылуы",
+            "en": "University opening"
+          },
+          "text": {
+            "ru": "В марте открыт Карагандинский государственный университет; первым ректором стал Букетов.",
+            "kk": "Наурызда Қарағанды мемлекеттік университеті ашылды; алғашқы ректоры Бөкетов болды.",
+            "en": "Karaganda State University opened in March; Buketov became its first rector."
+          },
+          "sourceUrl": "https://karnu-buketov.edu.kz/site/article-history-university?lang=ru",
+          "sourceTitle": "Buketov University: официальная хронология",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 1992,
+          "title": {
+            "ru": "Присвоение имени",
+            "kk": "Есім беру",
+            "en": "Naming"
+          },
+          "text": {
+            "ru": "Официальная хронология датирует присвоение имени академика Букетова 1992 годом.",
+            "kk": "Ресми хронология академик Бөкетов есімін беруді 1992 жылмен белгілейді.",
+            "en": "The official chronology dates the Buketov naming to 1992."
+          },
+          "sourceUrl": "https://karnu-buketov.edu.kz/site/article-history-university?lang=ru",
+          "sourceTitle": "Buketov University: официальная хронология",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "partners": [
+        {
+          "name": "Liaoning Petrochemical University",
+          "type": "university",
+          "cooperation": {
+            "ru": "Сообщается о меморандуме и обсуждении нефтехимических исследований; совместная лаборатория обозначена как возможность.",
+            "kk": "Меморандум және мұнай-химия зерттеулері талқыланған; ортақ зертхана мүмкіндік ретінде көрсетілген.",
+            "en": "The report describes a memorandum and petrochemical research discussions; a joint laboratory is a possibility, not a completed facility."
+          },
+          "sourceUrl": "https://buketov.edu.kz/ru/media/buketov-university-podpisal-memorandum-o-sotrudniestve-s-vuzom-kitaya-642",
+          "sourceTitle": "Меморандум Buketov University с Ляонинским нефтехимическим университетом",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "missing": [
+        {
+          "field": "foundedYear.scope",
+          "note": {
+            "ru": "1938 — начало предшественника;1972 — открытие университета. Эти даты нельзя использовать как взаимозаменяемые.",
+            "kk": "1938 — алдыңғы институттың басталуы;1972 — университеттің ашылуы. Бұл даталар бірін-бірі алмастырмайды.",
+            "en": "1938 is the predecessor’s origin;1972 is the university opening. The dates are not interchangeable."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ktu",
+      "foundedYear": 1953,
+      "founder": null,
+      "namedAfter": {
+        "ru": "Абылкас Сагинов",
+        "kk": "Әбілқас Сағынов",
+        "en": "Abylkas Saginov"
+      },
+      "overview": {
+        "ru": "История началась с Карагандинского горного института 1953 года. В 1958 году он стал политехническим; имя Сагинова присвоено в 2022 году.",
+        "kk": "Тарихы 1953 жылғы Қарағанды тау-кен институтынан басталады.1958 жылы политехникалық институт болды;2022 жылы Сағынов аты берілді.",
+        "en": "The institution began as Karaganda Mining Institute in 1953, became polytechnic in 1958, and received Saginov’s name in 2022."
+      },
+      "fieldSources": {
+        "foundedYear": {
+          "sourceUrl": "https://museum.kstu.kz/",
+          "sourceTitle": "Официальный музей КарТУ: основание и присвоение имени",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        "founder": null,
+        "namedAfter": {
+          "sourceUrl": "https://www.kstu.kz/istoriya-universiteta/?lang=ru",
+          "sourceTitle": "КарТУ имени Сагинова: история университета",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      },
+      "history": [
+        {
+          "year": 1953,
+          "title": {
+            "ru": "Создание горного института",
+            "kk": "Тау-кен институтының құрылуы",
+            "en": "Mining institute founded"
+          },
+          "text": {
+            "ru": "Создан Карагандинский горный институт — исходный вуз нынешнего университета.",
+            "kk": "Қазіргі университеттің бастапқы оқу орны — Қарағанды тау-кен институты құрылды.",
+            "en": "Karaganda Mining Institute established the institution underlying today’s university."
+          },
+          "sourceUrl": "https://www.kstu.kz/istoriya-universiteta/?lang=ru",
+          "sourceTitle": "КарТУ имени Сагинова: история университета",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 1958,
+          "title": {
+            "ru": "Политехнический этап",
+            "kk": "Политехникалық кезең",
+            "en": "Polytechnic stage"
+          },
+          "text": {
+            "ru": "Горный институт преобразован в Карагандинский политехнический институт.",
+            "kk": "Тау-кен институты Қарағанды политехникалық институтына айналды.",
+            "en": "The mining institute was reorganized as Karaganda Polytechnic Institute."
+          },
+          "sourceUrl": "https://www.kstu.kz/istoriya-universiteta/?lang=ru",
+          "sourceTitle": "КарТУ имени Сагинова: история университета",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 2022,
+          "title": {
+            "ru": "Имя Абылкаса Сагинова",
+            "kk": "Әбілқас Сағынов есімі",
+            "en": "Saginov naming"
+          },
+          "text": {
+            "ru": "18 февраля постановлением Правительства № 67 университету присвоено имя Абылкаса Сагинова.",
+            "kk": "18 ақпанда Үкіметтің № 67 қаулысымен университетке Әбілқас Сағынов аты берілді.",
+            "en": "Government Resolution 67 of 18 February assigned Abylkas Saginov’s name to the university."
+          },
+          "sourceUrl": "https://www.kstu.kz/istoriya-universiteta/?lang=ru",
+          "sourceTitle": "КарТУ имени Сагинова: история университета",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "partners": [
+        {
+          "name": "ТОО «Корпорация Казахмыс»",
+          "type": "company",
+          "cooperation": {
+            "ru": "Публикация 16.06.2026 подтверждает меморандум о совместных исследованиях, практиках и стажировках студентов.",
+            "kk": "16.06.2026 жарияланымы ортақ зерттеу, студенттік практика және тағылымдама меморандумын растайды.",
+            "en": "The 16 June 2026 report confirms a memorandum covering joint research, student placements and internships."
+          },
+          "sourceUrl": "https://www.kstu.kz/rektor-karagandinskogo-tehnicheskogo-universiteta-imeni-abylkasa-saginova-prinyala-uchastie-v-mezhdunarodnom-kongresse-amm-2026/?lang=ru",
+          "sourceTitle": "КарТУ: меморандум с Корпорацией Казахмыс на AMM 2026",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "missing": [
+        {
+          "field": "founder",
+          "note": {
+            "ru": "В проверенных официальных материалах основатель как отдельное лицо не установлен. Первый руководитель не приравнен к основателю.",
+            "kk": "Тексерілген ресми материалдарда жеке негізін қалаушы анықталмады. Алғашқы басшы негізін қалаушы деп есептелмейді.",
+            "en": "The reviewed official sources do not establish an individual founder. The first head is not treated as the founder."
+          }
+        }
+      ]
+    },
+    {
+      "id": "qmu",
+      "foundedYear": 1950,
+      "founder": {
+        "ru": "Пётр Моисеевич Поспелов",
+        "kk": "Пётр Моисеевич Поспелов",
+        "en": "Pyotr Moiseyevich Pospelov"
+      },
+      "namedAfter": {
+        "ru": "Пётр Поспелов",
+        "kk": "Пётр Поспелов",
+        "en": "Pyotr Pospelov"
+      },
+      "overview": {
+        "ru": "Медицинский институт начал обучение в 1950 году. Официальная публикация 2026 года прямо называет Поспелова основателем и первым ректором.",
+        "kk": "Медициналық институт 1950 жылы оқытуды бастады.2026 жылғы ресми жарияланым Поспеловты негізін қалаушы әрі алғашқы ректор деп атайды.",
+        "en": "Medical teaching began in 1950. The university’s 2026 report explicitly identifies Pospelov as founder and first rector."
+      },
+      "fieldSources": {
+        "foundedYear": {
+          "sourceUrl": "https://qmu.edu.kz/ru/ob-universitete/istoriya-universiteta/index.php",
+          "sourceTitle": "Карагандинский медицинский университет: история",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        "founder": {
+          "sourceUrl": "https://moodle.qmu.edu.kz/ru/novosti/ot-osnovatelya-vuza-k-universitetu-emu-imeni/",
+          "sourceTitle": "QMU: От основателя вуза к университету ему имени,29.10.2026",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        "namedAfter": {
+          "sourceUrl": "https://qmu.edu.kz/ru/novosti/prikazom-ministra-zdravookhraneniya-respubliki-kazakhstan-nao-karagandinskiy-meditsinskiy-universite/",
+          "sourceTitle": "QMU: приказ о присвоении имени Петра Поспелова,16.10.2026",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      },
+      "history": [
+        {
+          "year": 1950,
+          "title": {
+            "ru": "Открытие медицинского института",
+            "kk": "Медициналық институттың ашылуы",
+            "en": "Medical institute opens"
+          },
+          "text": {
+            "ru": "1 сентября Карагандинский медицинский институт принял первых студентов.",
+            "kk": "1 қыркүйекте Қарағанды медициналық институты алғашқы студенттерін қабылдады.",
+            "en": "Karaganda Medical Institute welcomed its first students on 1 September."
+          },
+          "sourceUrl": "https://qmu.edu.kz/ru/ob-universitete/istoriya-universiteta/index.php",
+          "sourceTitle": "Карагандинский медицинский университет: история",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 1997,
+          "title": {
+            "ru": "Медицинская академия",
+            "kk": "Медициналық академия",
+            "en": "Medical academy"
+          },
+          "text": {
+            "ru": "Институт преобразован в Карагандинскую государственную медицинскую академию.",
+            "kk": "Институт Қарағанды мемлекеттік медициналық академиясына айналды.",
+            "en": "The institute became Karaganda State Medical Academy."
+          },
+          "sourceUrl": "https://qmu.edu.kz/ru/ob-universitete/istoriya-universiteta/index.php",
+          "sourceTitle": "Карагандинский медицинский университет: история",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 2026,
+          "title": {
+            "ru": "Университет имени Поспелова",
+            "kk": "Поспелов атындағы университет",
+            "en": "Pospelov naming"
+          },
+          "text": {
+            "ru": "16 октября опубликовано сообщение о присвоении университету имени Петра Поспелова.",
+            "kk": "16 қазанда университетке Пётр Поспелов есімін беру туралы хабар жарияланды.",
+            "en": "The university published its Pospelov naming announcement on 16 October."
+          },
+          "sourceUrl": "https://qmu.edu.kz/ru/novosti/prikazom-ministra-zdravookhraneniya-respubliki-kazakhstan-nao-karagandinskiy-meditsinskiy-universite/",
+          "sourceTitle": "QMU: приказ о присвоении имени Петра Поспелова,16.10.2026",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "partners": [
+        {
+          "name": "Xidian University",
+          "type": "university",
+          "cooperation": {
+            "ru": "В обращении 01.09.2026 объявлен старт двудипломной «Биоинженерии» в 2026–2027 учебном году.",
+            "kk": "01.09.2026 үндеуі 2026–2027 оқу жылында «Биоинженерия» қос диплом бағдарламасының басталуын хабарлайды.",
+            "en": "The 1 September 2026 address announces a joint Bioengineering double-degree programme for 2026–2027."
+          },
+          "sourceUrl": "https://moodle.qmu.edu.kz/ru/novosti/1-sentyabrya-den-znaniy/",
+          "sourceTitle": "QMU: День знаний,1 сентября 2026",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "missing": []
+    },
+    {
+      "id": "zhubanov",
+      "foundedYear": 1966,
+      "founder": null,
+      "namedAfter": {
+        "ru": "Кудайберген Жубанов",
+        "kk": "Құдайберген Жұбанов",
+        "en": "Kudaibergen Zhubanov"
+      },
+      "overview": {
+        "ru": "Пединститут возобновлён в 1966 году; ранний предшественник работал с 1935 года и был закрыт в 1958 году. Региональный университет образован слиянием в 2013 году.",
+        "kk": "Пединститут 1966 жылы қайта ашылды;1935 жылғы ертерек оқу орны 1958 жылы жабылған. Өңірлік университет 2013 жылы бірігуден құрылды.",
+        "en": "The pedagogical institute reopened in 1966 after an earlier 1935 institution closed in 1958. The regional university resulted from a 2013 merger."
+      },
+      "fieldSources": {
+        "foundedYear": {
+          "sourceUrl": "https://zhubanov.edu.kz/ru/univer/category/7/",
+          "sourceTitle": "Zhubanov University: история университета",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        "founder": null,
+        "namedAfter": {
+          "sourceUrl": "https://zhubanov.edu.kz/ru/univer/category/7/",
+          "sourceTitle": "Zhubanov University: история университета",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      },
+      "history": [
+        {
+          "year": 1966,
+          "title": {
+            "ru": "Возобновление пединститута",
+            "kk": "Пединституттың қайта ашылуы",
+            "en": "Pedagogical institute re-established"
+          },
+          "text": {
+            "ru": "Постановление 15 апреля № 261 оформило Актюбинский педагогический институт.",
+            "kk": "15 сәуірдегі № 261 қаулы Ақтөбе педагогикалық институтын құрды.",
+            "en": "The 15 April Resolution 261 established the Aktobe pedagogical institute."
+          },
+          "sourceUrl": "https://zhubanov.edu.kz/ru/univer/category/7/",
+          "sourceTitle": "Zhubanov University: история университета",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 1990,
+          "title": {
+            "ru": "Имя Кудайбергена Жубанова",
+            "kk": "Құдайберген Жұбанов есімі",
+            "en": "Zhubanov naming"
+          },
+          "text": {
+            "ru": "23 февраля институту присвоено имя языковеда Кудайбергена Жубанова.",
+            "kk": "23 ақпанда институтқа тілші Құдайберген Жұбановтың аты берілді.",
+            "en": "On 23 February the institute received linguist Kudaibergen Zhubanov’s name."
+          },
+          "sourceUrl": "https://zhubanov.edu.kz/ru/univer/category/7/",
+          "sourceTitle": "Zhubanov University: история университета",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 2013,
+          "title": {
+            "ru": "Слияние двух вузов",
+            "kk": "Екі оқу орнының бірігуі",
+            "en": "Two-institution merger"
+          },
+          "text": {
+            "ru": "Государственный университет и педагогический институт объединены в региональный университет.",
+            "kk": "Мемлекеттік университет пен педагогикалық институт өңірлік университетке біріктірілді.",
+            "en": "The state university and pedagogical institute merged into the regional university."
+          },
+          "sourceUrl": "https://zhubanov.edu.kz/ru/univer/category/7/",
+          "sourceTitle": "Zhubanov University: история университета",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "partners": [
+        {
+          "name": "Heriot-Watt University",
+          "type": "university",
+          "cooperation": {
+            "ru": "С 2023 года подтверждён совместный кампус; источник описывает двойные дипломы и академическую мобильность.",
+            "kk": "2023 жылдан ортақ кампус расталған; дереккөз қос диплом мен академиялық ұтқырлықты сипаттайды.",
+            "en": "A joint campus is documented from 2023, with double degrees and academic mobility described by the source."
+          },
+          "sourceUrl": "https://zhubanov.edu.kz/ru/uru/category/22/",
+          "sourceTitle": "Zhubanov University: ЦУР 17, кампус Heriot-Watt",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "missing": [
+        {
+          "field": "founder",
+          "note": {
+            "ru": "В проверенных официальных материалах основатель как отдельное лицо не установлен. Первый руководитель не приравнен к основателю.",
+            "kk": "Тексерілген ресми материалдарда жеке негізін қалаушы анықталмады. Алғашқы басшы негізін қалаушы деп есептелмейді.",
+            "en": "The reviewed official sources do not establish an individual founder. The first head is not treated as the founder."
+          }
+        }
+      ]
+    },
+    {
+      "id": "zkmu",
+      "foundedYear": 1957,
+      "founder": null,
+      "namedAfter": {
+        "ru": "Марат Оспанов",
+        "kk": "Марат Оспанов",
+        "en": "Marat Ospanov"
+      },
+      "overview": {
+        "ru": "Официальный сайт отсчитывает историю медицинского университета с 1957 года. Нынешнее наименование сохраняет имя Марата Оспанова.",
+        "kk": "Ресми сайт медицина университетінің тарихын 1957 жылдан бастайды. Қазіргі атауында Марат Оспанов есімі сақталған.",
+        "en": "The official website dates the medical university’s history to 1957 and retains Marat Ospanov’s name."
+      },
+      "fieldSources": {
+        "foundedYear": {
+          "sourceUrl": "https://ospanov.university/",
+          "sourceTitle": "Ospanov Medical University: официальный сайт и историческая справка",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        "founder": null,
+        "namedAfter": {
+          "sourceUrl": "https://ospanov.university/",
+          "sourceTitle": "Ospanov Medical University: официальный сайт и историческая справка",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      },
+      "history": [
+        {
+          "year": 1957,
+          "title": {
+            "ru": "Начало истории вуза",
+            "kk": "Оқу орны тарихының басталуы",
+            "en": "Institutional origins"
+          },
+          "text": {
+            "ru": "Официальная историческая справка относит начало университета к 1957 году.",
+            "kk": "Ресми тарихи анықтама университеттің басталуын 1957 жылға жатқызады.",
+            "en": "The official historical summary places the institution’s origins in 1957."
+          },
+          "sourceUrl": "https://ospanov.university/",
+          "sourceTitle": "Ospanov Medical University: официальный сайт и историческая справка",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 2021,
+          "title": {
+            "ru": "Решение стратегического партнёра",
+            "kk": "Стратегиялық серіктестің шешімі",
+            "en": "Strategic partner resolution"
+          },
+          "text": {
+            "ru": "15 декабря Сенат PUMS одобрил заключение соглашения с медицинским университетом Оспанова.",
+            "kk": "15 желтоқсанда PUMS сенаты Оспанов медицина университетімен келісім жасауды мақұлдады.",
+            "en": "On 15 December PUMS’s Senate approved concluding a cooperation agreement with Ospanov medical university."
+          },
+          "sourceUrl": "https://bip.ump.edu.pl/uchwala/15561/uchwala-nr-195",
+          "sourceTitle": "PUMS Senate Resolution 195,15.12.2021",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "partners": [
+        {
+          "name": "Poznan University of Medical Sciences",
+          "type": "university",
+          "cooperation": {
+            "ru": "Официальный сайт PUMS прямо называет университет Оспанова стратегическим партнёром по медицинскому образованию и развитию кадров.",
+            "kk": "PUMS ресми сайты Оспанов университетін медициналық білім мен кадрларды дамытудағы стратегиялық серіктес деп атайды.",
+            "en": "PUMS explicitly identifies Ospanov university as a strategic partner for medical education and staff development."
+          },
+          "sourceUrl": "https://pums.edu.pl/about-pums/international-cooperation/",
+          "sourceTitle": "Poznan University of Medical Sciences: International Cooperation",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "missing": [
+        {
+          "field": "founder",
+          "note": {
+            "ru": "В проверенных официальных материалах основатель как отдельное лицо не установлен. Первый руководитель не приравнен к основателю.",
+            "kk": "Тексерілген ресми материалдарда жеке негізін қалаушы анықталмады. Алғашқы басшы негізін қалаушы деп есептелмейді.",
+            "en": "The reviewed official sources do not establish an individual founder. The first head is not treated as the founder."
+          }
+        },
+        {
+          "field": "history.namingDate",
+          "note": {
+            "ru": "Точная дата присвоения имени в проверенном доступном первичном материале не установлена; не подменять её 1957 годом.",
+            "kk": "Қолжетімді тексерілген бастапқы деректе есім беру күні анықталмады; оны 1957 жылмен алмастырмаңыз.",
+            "en": "The checked accessible primary material does not establish the naming date;1957 is not used as that date."
+          }
+        }
+      ]
+    },
+    {
+      "id": "baishev",
+      "foundedYear": 1996,
+      "founder": null,
+      "namedAfter": {
+        "ru": "Сактаган Баишев",
+        "kk": "Сақтаған Бәйішев",
+        "en": "Saktagan Baishev"
+      },
+      "overview": {
+        "ru": "Возник в 1996 году как актюбинский филиал Казахской государственной академии управления. Имя Баишева вошло в название в 2001 году; нынешний бренд используется с 2019 года.",
+        "kk": "1996 жылы Қазақ мемлекеттік басқару академиясының Ақтөбе филиалы ретінде құрылды.2001 жылы Бәйішев аты беріліп,2019 жылы қазіргі брендке ауысты.",
+        "en": "It began in 1996 as an Aktobe branch of the Kazakh State Academy of Management, took Baishev’s name in 2001 and rebranded in 2019."
+      },
+      "fieldSources": {
+        "foundedYear": {
+          "sourceUrl": "https://bu.edu.kz/about",
+          "sourceTitle": "Baishev University: Университет туралы, Даму кезеңдері",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        "founder": null,
+        "namedAfter": {
+          "sourceUrl": "https://bu.edu.kz/about",
+          "sourceTitle": "Baishev University: Университет туралы, Даму кезеңдері",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      },
+      "history": [
+        {
+          "year": 1996,
+          "title": {
+            "ru": "Создание филиала",
+            "kk": "Филиалдың құрылуы",
+            "en": "Branch founded"
+          },
+          "text": {
+            "ru": "Открыт Актюбинский филиал Казахской государственной академии управления.",
+            "kk": "Қазақ мемлекеттік басқару академиясының Ақтөбе филиалы ашылды.",
+            "en": "The Aktobe branch of the Kazakh State Academy of Management opened."
+          },
+          "sourceUrl": "https://bu.edu.kz/about",
+          "sourceTitle": "Baishev University: Университет туралы, Даму кезеңдері",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 2001,
+          "title": {
+            "ru": "Университет имени Баишева",
+            "kk": "Бәйішев атындағы университет",
+            "en": "Baishev university naming"
+          },
+          "text": {
+            "ru": "Институт экономики и финансов переименован в Актюбинский университет имени Сактагана Баишева.",
+            "kk": "Экономика және қаржы институты Сақтаған Бәйішев атындағы Ақтөбе университеті атанды.",
+            "en": "The Economics and Finance Institute became Aktobe University named after Saktagan Baishev."
+          },
+          "sourceUrl": "https://bu.edu.kz/about",
+          "sourceTitle": "Baishev University: Университет туралы, Даму кезеңдері",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 2019,
+          "title": {
+            "ru": "Ребрендинг",
+            "kk": "Ребрендинг",
+            "en": "Rebranding"
+          },
+          "text": {
+            "ru": "Начал использоваться бренд «Баишев Университет».",
+            "kk": "«Баишев Университеті» бренді қолданыла бастады.",
+            "en": "The institution started using the Baishev University brand."
+          },
+          "sourceUrl": "https://bu.edu.kz/about",
+          "sourceTitle": "Baishev University: Университет туралы, Даму кезеңдері",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "partners": [
+        {
+          "name": "КММ «Гимназия №17», Актобе",
+          "type": "organization",
+          "cooperation": {
+            "ru": "Приказ 02.09.2024 закрепляет наставников гимназии для практических занятий по иностранному и русскому языкам.",
+            "kk": "02.09.2024 бұйрығы гимназия тәлімгерлерін шет тілі мен орыс тілі практикалық сабақтарына бекітеді.",
+            "en": "The 2 September 2024 order assigns gymnasium mentors to practical foreign-language and Russian-language classes."
+          },
+          "sourceUrl": "https://site.bu.edu.kz/wp-content/uploads/2024/11/%D0%B4%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%BA.pdf",
+          "sourceTitle": "Баишев Университет: приказ 01133 о дуальном обучении,02.09.2024",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "name": "ТОО «Актобе нефтепереработка»",
+          "type": "company",
+          "cooperation": {
+            "ru": "В приказе 02.09.2024 предприятие включено в дуальное обучение по нефтегазовому направлению и лабораторным занятиям.",
+            "kk": "02.09.2024 бұйрығында кәсіпорын мұнай-газ бағыты бойынша дуалды оқыту мен зертханалық сабақтарға енгізілген.",
+            "en": "The 2 September 2024 order links this company to dual oil-and-gas training and laboratory teaching."
+          },
+          "sourceUrl": "https://site.bu.edu.kz/wp-content/uploads/2024/11/%D0%B4%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%BA.pdf",
+          "sourceTitle": "Баишев Университет: приказ 01133 о дуальном обучении,02.09.2024",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "missing": [
+        {
+          "field": "founder",
+          "note": {
+            "ru": "В проверенных официальных материалах основатель как отдельное лицо не установлен. Первый руководитель не приравнен к основателю.",
+            "kk": "Тексерілген ресми материалдарда жеке негізін қалаушы анықталмады. Алғашқы басшы негізін қалаушы деп есептелмейді.",
+            "en": "The reviewed official sources do not establish an individual founder. The first head is not treated as the founder."
+          }
+        }
+      ]
+    },
+    {
+      "id": "tou",
+      "foundedYear": 1960,
+      "founder": null,
+      "namedAfter": {
+        "ru": "Султанмахмут Торайгыров",
+        "kk": "Сұлтанмахмұт Торайғыров",
+        "en": "Sultanmakhmut Toraighyrov"
+      },
+      "overview": {
+        "ru": "Ведёт историю от Павлодарского индустриального института 1960 года. Имя поэта Торайгырова присвоено в 2000 году; переход к НАО описан отдельно в 2020 году.",
+        "kk": "Тарихы 1960 жылғы Павлодар индустриалдық институтынан басталады. Ақын Торайғыров есімі 2000 жылы беріліп,2020 жылы КЕАҚ кезеңі басталды.",
+        "en": "Its origins are the 1960 Pavlodar Industrial Institute. The poet’s name was assigned in 2000; the 2020 non-profit reorganization is a separate event."
+      },
+      "fieldSources": {
+        "foundedYear": {
+          "sourceUrl": "https://tou.edu.kz/ru/?Itemid=456&lang=kaz",
+          "sourceTitle": "Toraighyrov University: О нас",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        "founder": null,
+        "namedAfter": {
+          "sourceUrl": "https://tou.edu.kz/ru/news/5763-s-ltanmakhm-t-toraj-yrov-kesenesine-sapar",
+          "sourceTitle": "ToU: поездка к мавзолею Султанмахмута Торайгырова",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      },
+      "history": [
+        {
+          "year": 1960,
+          "title": {
+            "ru": "Индустриальный институт",
+            "kk": "Индустриалдық институт",
+            "en": "Industrial institute"
+          },
+          "text": {
+            "ru": "Павлодарский индустриальный институт создан по постановлению Совета Министров СССР 20 сентября.",
+            "kk": "Павлодар индустриалдық институты КСРО Министрлер Кеңесінің 20 қыркүйек қаулысымен құрылды.",
+            "en": "Pavlodar Industrial Institute was created under a 20 September USSR Council of Ministers resolution."
+          },
+          "sourceUrl": "https://tou.edu.kz/ru/?Itemid=456&lang=kaz",
+          "sourceTitle": "Toraighyrov University: О нас",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 2000,
+          "title": {
+            "ru": "Имя поэта",
+            "kk": "Ақын есімі",
+            "en": "Poet’s name assigned"
+          },
+          "text": {
+            "ru": "Университетская публикация относит присвоение имени Султанмахмута Торайгырова к 2000 году.",
+            "kk": "Университет жарияланымы Сұлтанмахмұт Торайғыров есімін беруді 2000 жылмен белгілейді.",
+            "en": "A university report dates the Sultanmakhmut Toraighyrov naming to 2000."
+          },
+          "sourceUrl": "https://tou.edu.kz/ru/news/5763-s-ltanmakhm-t-toraj-yrov-kesenesine-sapar",
+          "sourceTitle": "ToU: поездка к мавзолею Султанмахмута Торайгырова",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 2020,
+          "title": {
+            "ru": "Некоммерческое общество",
+            "kk": "Коммерциялық емес қоғам",
+            "en": "Non-profit company stage"
+          },
+          "text": {
+            "ru": "Официальная справка выделяет переход к некоммерческому акционерному обществу.",
+            "kk": "Ресми анықтама коммерциялық емес акционерлік қоғамға көшуді бөлек көрсетеді.",
+            "en": "The official account records the transition to a non-profit joint-stock company."
+          },
+          "sourceUrl": "https://tou.edu.kz/ru/?Itemid=456&lang=kaz",
+          "sourceTitle": "Toraighyrov University: О нас",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "partners": [
+        {
+          "name": "Shenyang Agricultural University",
+          "type": "university",
+          "cooperation": {
+            "ru": "Реестр фиксирует меморандум от 19.09.2025 со сроком до 18.09.2030; конкретные наборы уточняются отдельно.",
+            "kk": "Тізілім 19.09.2025 меморандумын 18.09.2030 мерзіміне дейін көрсетеді; нақты қабылдау бөлек нақтыланады.",
+            "en": "The register records a 19 September 2025 memorandum through 18 September 2030; individual intake opportunities require confirmation."
+          },
+          "sourceUrl": "https://tou.edu.kz/kz/?id=2712&option=com_content&section=agreements&view=article",
+          "sourceTitle": "Toraighyrov University: международные договоры",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "name": "Adam Mickiewicz University",
+          "type": "university",
+          "cooperation": {
+            "ru": "В официальном реестре указан меморандум о взаимопонимании, подписанный 24.09.2025.",
+            "kk": "Ресми тізілімде 24.09.2025 қол қойылған өзара түсіністік меморандумы берілген.",
+            "en": "The official register lists a memorandum of understanding signed on 24 September 2025."
+          },
+          "sourceUrl": "https://tou.edu.kz/kz/?id=2712&option=com_content&section=agreements&view=article",
+          "sourceTitle": "Toraighyrov University: международные договоры",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "missing": [
+        {
+          "field": "founder",
+          "note": {
+            "ru": "В проверенных официальных материалах основатель как отдельное лицо не установлен. Первый руководитель не приравнен к основателю.",
+            "kk": "Тексерілген ресми материалдарда жеке негізін қалаушы анықталмады. Алғашқы басшы негізін қалаушы деп есептелмейді.",
+            "en": "The reviewed official sources do not establish an individual founder. The first head is not treated as the founder."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ppu",
+      "foundedYear": 1962,
+      "founder": null,
+      "namedAfter": {
+        "ru": "Әлкей Марғұлан",
+        "kk": "Әлкей Марғұлан",
+        "en": "Alkey Margulan"
+      },
+      "overview": {
+        "ru": "Создан как педагогический институт в 1962 году, университетский статус получил в 2017 году. Имя Маргулана связано с решениями 2022 года.",
+        "kk": "1962 жылы педагогикалық институт болып құрылып,2017 жылы университет мәртебесін алды. Марғұлан есімі 2022 жылғы шешімдермен байланысты.",
+        "en": "Founded as a pedagogical institute in 1962, it gained university status in 2017. Margulan’s naming belongs to the 2022 decisions."
+      },
+      "fieldSources": {
+        "foundedYear": {
+          "sourceUrl": "https://ppu.edu.kz/ru/istoriya-vuza",
+          "sourceTitle": "Margulan University: история университета",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        "founder": null,
+        "namedAfter": {
+          "sourceUrl": "https://ppu.edu.kz/ru/podvedenyi-itogi-ucebnogo-goda-i-namecenyi-planyi",
+          "sourceTitle": "ППУ: итоги учебного года и присвоение имени,2022",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      },
+      "history": [
+        {
+          "year": 1962,
+          "title": {
+            "ru": "Педагогический институт",
+            "kk": "Педагогикалық институт",
+            "en": "Pedagogical institute"
+          },
+          "text": {
+            "ru": "19 сентября создан Павлодарский педагогический институт; занятия начались 1 декабря.",
+            "kk": "19 қыркүйекте Павлодар педагогикалық институты құрылып,1 желтоқсанда сабақ басталды.",
+            "en": "The institute was established on 19 September; teaching started on 1 December."
+          },
+          "sourceUrl": "https://ppu.edu.kz/ru/istoriya-vuza",
+          "sourceTitle": "Margulan University: история университета",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 2017,
+          "title": {
+            "ru": "Статус университета",
+            "kk": "Университет мәртебесі",
+            "en": "University status"
+          },
+          "text": {
+            "ru": "Постановлением Правительства институт получил статус университета.",
+            "kk": "Үкімет қаулысымен институт университет мәртебесін алды.",
+            "en": "A government resolution granted the institution university status."
+          },
+          "sourceUrl": "https://ppu.edu.kz/ru/istoriya-vuza",
+          "sourceTitle": "Margulan University: история университета",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 2022,
+          "title": {
+            "ru": "Имя Әлкея Маргулана",
+            "kk": "Әлкей Марғұлан есімі",
+            "en": "Margulan naming"
+          },
+          "text": {
+            "ru": "Университет сообщил о присвоении имени учёного; публикация ссылается на решение комиссии 20 июня.",
+            "kk": "Университет ғалым есімін беру туралы хабарлап,20 маусымдағы комиссия шешімін келтіреді.",
+            "en": "The university announced the scholar’s naming and cited the commission’s 20 June decision."
+          },
+          "sourceUrl": "https://ppu.edu.kz/ru/podvedenyi-itogi-ucebnogo-goda-i-namecenyi-planyi",
+          "sourceTitle": "ППУ: итоги учебного года и присвоение имени,2022",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "partners": [
+        {
+          "name": "University of Sopron",
+          "type": "university",
+          "cooperation": {
+            "ru": "Указан на официальном портале академической мобильности в списке партнёров; текущий конкурс проверяется отдельно.",
+            "kk": "Ресми академиялық ұтқырлық порталында серіктес ретінде көрсетілген; ағымдағы конкурс бөлек тексеріледі.",
+            "en": "Listed as a partner on the official academic-mobility portal; current calls require separate confirmation."
+          },
+          "sourceUrl": "https://global.ppu.edu.kz/",
+          "sourceTitle": "Официальный портал международной мобильности Margulan University",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "name": "Vytautas Magnus University",
+          "type": "university",
+          "cooperation": {
+            "ru": "Назван партнёром международного портала; наличие конкретного обменного места не гарантируется.",
+            "kk": "Халықаралық порталда серіктес ретінде аталған; нақты алмасу орны кепілденбейді.",
+            "en": "Named on the international portal’s partner list; a particular exchange place is not guaranteed."
+          },
+          "sourceUrl": "https://global.ppu.edu.kz/",
+          "sourceTitle": "Официальный портал международной мобильности Margulan University",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "missing": [
+        {
+          "field": "founder",
+          "note": {
+            "ru": "В проверенных официальных материалах основатель как отдельное лицо не установлен. Первый руководитель не приравнен к основателю.",
+            "kk": "Тексерілген ресми материалдарда жеке негізін қалаушы анықталмады. Алғашқы басшы негізін қалаушы деп есептелмейді.",
+            "en": "The reviewed official sources do not establish an individual founder. The first head is not treated as the founder."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ineu",
+      "foundedYear": 1991,
+      "founder": null,
+      "namedAfter": null,
+      "overview": {
+        "ru": "История начинается с учебно-научно-производственного центра 1991 года. Павлодарский университет организован в 1997 году, нынешнее название принято в 2006 году.",
+        "kk": "Тарихы 1991 жылғы оқу-ғылыми-өндірістік орталықтан басталады.1997 жылы Павлодар университеті құрылып,2006 жылы қазіргі атауын алды.",
+        "en": "The lineage starts with a 1991 education–research–production centre. Pavlodar University followed in 1997 and adopted the current name in 2006."
+      },
+      "fieldSources": {
+        "foundedYear": {
+          "sourceUrl": "https://ineu.edu.kz/ru/istorija.html",
+          "sourceTitle": "ИнЕУ: История успеха",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        "founder": null,
+        "namedAfter": null
+      },
+      "history": [
+        {
+          "year": 1991,
+          "title": {
+            "ru": "Учебно-научно-производственный центр",
+            "kk": "Оқу-ғылыми-өндірістік орталық",
+            "en": "Education–research–production centre"
+          },
+          "text": {
+            "ru": "Создан центр, от которого университет ведёт свою историю.",
+            "kk": "Университет тарихын бастайтын орталық құрылды.",
+            "en": "The centre from which the university traces its history was established."
+          },
+          "sourceUrl": "https://ineu.edu.kz/ru/istorija.html",
+          "sourceTitle": "ИнЕУ: История успеха",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 1997,
+          "title": {
+            "ru": "Павлодарский университет",
+            "kk": "Павлодар университеті",
+            "en": "Pavlodar University"
+          },
+          "text": {
+            "ru": "Организован Павлодарский университет с многоуровневым образовательным комплексом.",
+            "kk": "Көпдеңгейлі білім беру кешені бар Павлодар университеті құрылды.",
+            "en": "Pavlodar University was organized with a multi-level education complex."
+          },
+          "sourceUrl": "https://ineu.edu.kz/ru/istorija.html",
+          "sourceTitle": "ИнЕУ: История успеха",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 2006,
+          "title": {
+            "ru": "Современное название",
+            "kk": "Қазіргі атауы",
+            "en": "Current name"
+          },
+          "text": {
+            "ru": "Павлодарский университет переименован в Инновационный Евразийский университет.",
+            "kk": "Павлодар университеті Инновациялық Еуразия университеті болып өзгертілді.",
+            "en": "Pavlodar University was renamed Innovative University of Eurasia."
+          },
+          "sourceUrl": "https://ineu.edu.kz/ru/istorija.html",
+          "sourceTitle": "ИнЕУ: История успеха",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "partners": [
+        {
+          "name": "University of Szeged",
+          "type": "university",
+          "cooperation": {
+            "ru": "Включён в официальный список зарубежных партнёров ИнЕУ; конкретные условия и даты обменов не указаны.",
+            "kk": "ИнЕУ ресми шетелдік серіктестер тізіміне енгізілген; алмасудың нақты шарттары мен даталары көрсетілмеген.",
+            "en": "Included in InEU’s official foreign-partner list; specific exchange dates and conditions are not stated."
+          },
+          "sourceUrl": "https://ineu.edu.kz/ru/mezhdunarodnoe-sotrudnichestvo/48-vuzy.html",
+          "sourceTitle": "ИнЕУ: зарубежные вузы-партнёры",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "name": "ERG",
+          "type": "company",
+          "cooperation": {
+            "ru": "Официальный сайт абитуриента перечисляет сотрудничество с павлодарскими алюминиевым и электролизным предприятиями ERG.",
+            "kk": "Ресми талапкер сайты ERG Павлодар алюминий және электролиз кәсіпорындарымен ынтымақтастықты атайды.",
+            "en": "The official admissions site names collaboration with ERG’s Pavlodar aluminium and electrolysis enterprises."
+          },
+          "sourceUrl": "https://abit.ineu.edu.kz/",
+          "sourceTitle": "Официальный абитуриентский сайт ИнЕУ: сотрудничество с работодателями",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "missing": [
+        {
+          "field": "founder",
+          "note": {
+            "ru": "В проверенных официальных материалах основатель как отдельное лицо не установлен. Первый руководитель не приравнен к основателю.",
+            "kk": "Тексерілген ресми материалдарда жеке негізін қалаушы анықталмады. Алғашқы басшы негізін қалаушы деп есептелмейді.",
+            "en": "The reviewed official sources do not establish an individual founder. The first head is not treated as the founder."
+          }
+        },
+        {
+          "field": "namedAfter",
+          "note": {
+            "ru": "Посвящение названия конкретному человеку официальными материалами не подтверждено.",
+            "kk": "Атаудың нақты тұлғаға арналуы ресми материалдармен расталмады.",
+            "en": "The official material does not establish a person after whom the institution is named."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ksu",
+      "foundedYear": 1939,
+      "founder": null,
+      "namedAfter": {
+        "ru": "Ахмет Байтұрсынұлы",
+        "kk": "Ахмет Байтұрсынұлы",
+        "en": "Akhmet Baitursynuly"
+      },
+      "overview": {
+        "ru": "Истоки относятся к учительскому институту 1939 года. Современный региональный вуз сформирован слиянием университетов в 2020 году; решение о реорганизации принято в 2019 году.",
+        "kk": "Бастауы 1939 жылғы мұғалімдер институтына жатады. Қазіргі өңірлік оқу орны 2020 жылы бірігуден қалыптасты; қайта ұйымдастыру шешімі 2019 жылы қабылданды.",
+        "en": "The lineage begins with a 1939 teachers’ institute. The present regional institution emerged from the 2020 merger following a 2019 reorganization decision."
+      },
+      "fieldSources": {
+        "foundedYear": {
+          "sourceUrl": "https://www.ksu.edu.kz/about/istoriya-universiteta/",
+          "sourceTitle": "КРУ: история университета",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        "founder": null,
+        "namedAfter": {
+          "sourceUrl": "https://ksu.edu.kz/about/history/",
+          "sourceTitle": "КРУ: История в лицах первых руководителей",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      },
+      "history": [
+        {
+          "year": 1939,
+          "title": {
+            "ru": "Учительский институт — предшественник",
+            "kk": "Алдыңғы мұғалімдер институты",
+            "en": "Predecessor teachers’ institute"
+          },
+          "text": {
+            "ru": "21 августа принято решение об организации Кустанайского учительского института.",
+            "kk": "21 тамызда Қостанай мұғалімдер институтын ұйымдастыру туралы шешім қабылданды.",
+            "en": "A 21 August decision established the Kustanai teachers’ institute."
+          },
+          "sourceUrl": "https://www.ksu.edu.kz/about/istoriya-universiteta/",
+          "sourceTitle": "КРУ: история университета",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 1996,
+          "title": {
+            "ru": "Имя Ахмета Байтурсынова",
+            "kk": "Ахмет Байтұрсынұлы есімі",
+            "en": "Baitursynuly naming"
+          },
+          "text": {
+            "ru": "3 апреля постановлением № 384 государственному университету присвоено имя Ахмета Байтурсынова.",
+            "kk": "3 сәуірдегі № 384 қаулымен мемлекеттік университетке Ахмет Байтұрсынұлы аты берілді.",
+            "en": "Resolution 384 of 3 April assigned Akhmet Baitursynuly’s name to the state university."
+          },
+          "sourceUrl": "https://ksu.edu.kz/about/history/",
+          "sourceTitle": "КРУ: История в лицах первых руководителей",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 2020,
+          "title": {
+            "ru": "Региональный университет: слияние",
+            "kk": "Өңірлік университет: бірігу",
+            "en": "Regional university merger"
+          },
+          "text": {
+            "ru": "В июле объединены государственный университет имени Байтурсынова и педагогический университет имени Султангазина.",
+            "kk": "Шілдеде Байтұрсынұлы атындағы мемлекеттік және Сұлтанғазин атындағы педагогикалық университеттер біріктірілді.",
+            "en": "The Baitursynuly state and Sultangazin pedagogical universities merged in July."
+          },
+          "sourceUrl": "https://ksu.edu.kz/files/document/guide-22-23-ru.pdf",
+          "sourceTitle": "КРУ: справочник-путеводитель 2022–2023",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "partners": [
+        {
+          "name": "Vytautas Magnus University",
+          "type": "university",
+          "cooperation": {
+            "ru": "На странице двудипломного образования указана программа 6B04103 «Учет и аудит» с литовским вузом.",
+            "kk": "Қос диплом бетінде Литва оқу орнымен 6B04103 «Есеп және аудит» бағдарламасы көрсетілген.",
+            "en": "The double-degree page lists the Lithuanian partner for 6B04103 Accounting and Audit."
+          },
+          "sourceUrl": "https://www.ksu.edu.kz/educational-activity/double-degree-education/",
+          "sourceTitle": "КРУ: действующая страница двудипломного образования",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "name": "University of Minnesota",
+          "type": "university",
+          "cooperation": {
+            "ru": "Указан партнёром программы 6B06104 Computer science; условия конкретного набора требуется уточнить.",
+            "kk": "6B06104 Computer science бағдарламасының серіктесі ретінде көрсетілген; нақты қабылдау шарттары нақтыланады.",
+            "en": "Listed as the 6B06104 Computer Science partner; confirm conditions for a particular intake."
+          },
+          "sourceUrl": "https://www.ksu.edu.kz/educational-activity/double-degree-education/",
+          "sourceTitle": "КРУ: действующая страница двудипломного образования",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "name": "Dong-Eui University",
+          "type": "university",
+          "cooperation": {
+            "ru": "Указан для 6B07106 «Инжиниринг автомобильной промышленности»; не распространять на все программы университета.",
+            "kk": "6B07106 «Автомобиль өнеркәсібі инжинирингі» үшін көрсетілген; барлық бағдарламаға қолданылмайды.",
+            "en": "Listed for 6B07106 Automotive Industry Engineering; this does not apply to every university programme."
+          },
+          "sourceUrl": "https://www.ksu.edu.kz/educational-activity/double-degree-education/",
+          "sourceTitle": "КРУ: действующая страница двудипломного образования",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "missing": [
+        {
+          "field": "founder",
+          "note": {
+            "ru": "В проверенных официальных материалах основатель как отдельное лицо не установлен. Первый руководитель не приравнен к основателю.",
+            "kk": "Тексерілген ресми материалдарда жеке негізін қалаушы анықталмады. Алғашқы басшы негізін қалаушы деп есептелмейді.",
+            "en": "The reviewed official sources do not establish an individual founder. The first head is not treated as the founder."
+          }
+        },
+        {
+          "field": "foundedYear.scope",
+          "note": {
+            "ru": "1939 — предшественник, а не дата создания нынешнего НАО;2019 решение и 2020 слияние отражены отдельно.",
+            "kk": "1939 — қазіргі КЕАҚ құрылған жыл емес, алдыңғы институт;2019 шешім мен 2020 бірігу бөлек көрсетілген.",
+            "en": "1939 refers to the predecessor, not the present company; the 2019 decision and 2020 merger are separate."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kineu",
+      "foundedYear": 1996,
+      "founder": null,
+      "namedAfter": {
+        "ru": "Мыржакып Дулатов",
+        "kk": "Міржақып Дулатов",
+        "en": "Myrzhakyp Dulatov"
+      },
+      "overview": {
+        "ru": "Основа университета — Институт бизнеса и управления 1996 года. Имя Мыржакыпа Дулатова присвоено в мае 2003 года.",
+        "kk": "Университеттің негізі —1996 жылғы бизнес және басқару институты. Міржақып Дулатов есімі 2003 жылы мамырда берілді.",
+        "en": "The university developed from the 1996 Institute of Business and Management. Myrzhakyp Dulatov’s name was assigned in May 2003."
+      },
+      "fieldSources": {
+        "foundedYear": {
+          "sourceUrl": "https://kineu.edu.kz/ru/o-nas",
+          "sourceTitle": "КИнЭУ: О нас",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        "founder": null,
+        "namedAfter": {
+          "sourceUrl": "https://kineu.edu.kz/ru/o-nas",
+          "sourceTitle": "КИнЭУ: О нас",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      },
+      "history": [
+        {
+          "year": 1996,
+          "title": {
+            "ru": "Институт бизнеса и управления",
+            "kk": "Бизнес және басқару институты",
+            "en": "Business and Management Institute"
+          },
+          "text": {
+            "ru": "Отчёт называет Исмуратова зарегистрировавшим ТОО, а Жапарова — первым ректором. Эти роли различаются.",
+            "kk": "Есеп Исмуратовты ЖШС тіркеушісі, Жапаровты алғашқы ректор деп атайды. Бұл рөлдер бөлек.",
+            "en": "The report distinguishes Ismuratov as registering the company from Zhaparov as its first rector."
+          },
+          "sourceUrl": "https://kineu.edu.kz/images/files/%D0%98%D1%82%D0%BE%D0%B3%D0%B8%20%D0%B4%D0%B5%D1%8F%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8%20%D0%9A%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%B0%D0%B9%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D0%BD%D0%BE-%D1%8D%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82%D0%B0%20%D0%B7%D0%B0%202023-2024%20%D1%83%D1%87.%D0%B3%D0%BE%D0%B4.pdf",
+          "sourceTitle": "КИнЭУ: итоги 2023–2024, историческая справка",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 2003,
+          "title": {
+            "ru": "Имя Мыржакыпа Дулатова",
+            "kk": "Міржақып Дулатов есімі",
+            "en": "Dulatov naming"
+          },
+          "text": {
+            "ru": "В мае постановлением Правительства присвоено имя общественного деятеля Мыржакыпа Дулатова.",
+            "kk": "Мамырда Үкімет қаулысымен қоғам қайраткері Міржақып Дулатов аты берілді.",
+            "en": "A May government resolution assigned public figure Myrzhakyp Dulatov’s name."
+          },
+          "sourceUrl": "https://kineu.edu.kz/ru/o-nas",
+          "sourceTitle": "КИнЭУ: О нас",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "partners": [
+        {
+          "name": "Josip Juraj Strossmayer University of Osijek",
+          "type": "university",
+          "cooperation": {
+            "ru": "Публикация 24.11.2025 подтверждает соглашение по итогам International Week 2025 о научно-образовательном взаимодействии.",
+            "kk": "24.11.2025 жарияланымы International Week 2025 аясында ғылыми-білім беру келісімін растайды.",
+            "en": "The 24 November 2025 report confirms an International Week agreement for academic and research cooperation."
+          },
+          "sourceUrl": "https://kineu.edu.kz/ru/novosti/item/3496-ukreplyaem-mezhdunarodnoe-sotrudnichestvo",
+          "sourceTitle": "КИнЭУ: соглашения International Week 2025,24.11.2025",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "name": "ТОО «Жас-Канат 2006»",
+          "type": "company",
+          "cooperation": {
+            "ru": "В той же публикации 24.11.2025 названо соглашение о сотрудничестве с предприятием Костанайской области.",
+            "kk": "24.11.2025 жарияланымында Қостанай облысы кәсіпорнымен ынтымақтастық келісімі аталған.",
+            "en": "The 24 November 2025 publication also confirms a cooperation agreement with this Kostanay-region company."
+          },
+          "sourceUrl": "https://kineu.edu.kz/ru/novosti/item/3496-ukreplyaem-mezhdunarodnoe-sotrudnichestvo",
+          "sourceTitle": "КИнЭУ: соглашения International Week 2025,24.11.2025",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "missing": [
+        {
+          "field": "founder",
+          "note": {
+            "ru": "Отчёт подтверждает регистрацию ТОО Сабитом Исмуратовым, но не раскрывает исходный состав учредителей; первый ректор указан отдельно.",
+            "kk": "Есеп Сабит Исмуратовтың ЖШС тіркегенін растайды, бірақ бастапқы құрылтайшылар құрамын ашпайды; алғашқы ректор бөлек көрсетілген.",
+            "en": "The report confirms company registration by Sabit Ismuratov but does not establish the original founders’ composition; the first rector is separately identified."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kosstu",
+      "foundedYear": 1999,
+      "founder": {
+        "ru": "Алдамжар Зулхарнай Алдамжарулы",
+        "kk": "Алдамжар Зұлхарнай Алдамжарұлы",
+        "en": "Zulkarnay Aldamzhar"
+      },
+      "namedAfter": {
+        "ru": "Зулхарнай Алдамжар",
+        "kk": "Зұлхарнай Алдамжар",
+        "en": "Zulkarnay Aldamzhar"
+      },
+      "overview": {
+        "ru": "Историческая страница связывает создание Костанайской социальной академии с Алдамжаром и 1999 годом. Позднее академия стала социально-техническим университетом.",
+        "kk": "Тарих беті Қостанай әлеуметтік академиясының құрылуын Алдамжармен және 1999 жылмен байланыстырады. Кейін академия әлеуметтік-техникалық университет болды.",
+        "en": "The history page credits Aldamzhar with founding the Kostanay Social Academy in 1999. It later became the Social-Technical University."
+      },
+      "fieldSources": {
+        "foundedYear": {
+          "sourceUrl": "https://kosstu.edu.kz/istoriya-kstu/",
+          "sourceTitle": "КСТУ: история и биография основателя",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        "founder": {
+          "sourceUrl": "https://kosstu.edu.kz/istoriya-kstu/",
+          "sourceTitle": "КСТУ: история и биография основателя",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        "namedAfter": {
+          "sourceUrl": "https://kosstu.edu.kz/istoriya-kstu/",
+          "sourceTitle": "КСТУ: история и биография основателя",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      },
+      "history": [
+        {
+          "year": 1999,
+          "title": {
+            "ru": "Социальная академия",
+            "kk": "Әлеуметтік академия",
+            "en": "Social Academy"
+          },
+          "text": {
+            "ru": "По официальной биографии Алдамжар создал Костанайскую социальную академию, предшественницу университета.",
+            "kk": "Ресми өмірбаян бойынша Алдамжар университеттің алдындағы Қостанай әлеуметтік академиясын құрды.",
+            "en": "The official biography credits Aldamzhar with establishing the academy preceding the university."
+          },
+          "sourceUrl": "https://kosstu.edu.kz/istoriya-kstu/",
+          "sourceTitle": "КСТУ: история и биография основателя",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 2022,
+          "title": {
+            "ru": "Межвузовский договор",
+            "kk": "ЖООаралық келісім",
+            "en": "Inter-university agreement"
+          },
+          "text": {
+            "ru": "Реестр фиксирует соглашение с Уральским государственным экономическим университетом от 27 июля 2022 до 27 июля 2027.",
+            "kk": "Тізілім Орал мемлекеттік экономикалық университетімен 27 шілде 2022–27 шілде 2027 келісімін көрсетеді.",
+            "en": "The register records an agreement with Ural State University of Economics for 27 July 2022–27 July 2027."
+          },
+          "sourceUrl": "https://kosstu.edu.kz/mezhdunarodnoe-sotrudnichestvo/",
+          "sourceTitle": "КСТУ: международные договоры, состояние на 01.05.2026",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "partners": [
+        {
+          "name": "Уральский государственный экономический университет",
+          "type": "university",
+          "cooperation": {
+            "ru": "Соглашение о сотрудничестве 27.07.2022–27.07.2027 указано в официальном реестре; отдельные обмены уточняются.",
+            "kk": "27.07.2022–27.07.2027 ынтымақтастық келісімі ресми тізілімде бар; нақты алмасулар нақтыланады.",
+            "en": "The official register lists cooperation for 27 July 2022–27 July 2027; specific exchanges require confirmation."
+          },
+          "sourceUrl": "https://kosstu.edu.kz/mezhdunarodnoe-sotrudnichestvo/",
+          "sourceTitle": "КСТУ: международные договоры, состояние на 01.05.2026",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "name": "Санкт-Петербургский государственный электротехнический университет «ЛЭТИ»",
+          "type": "university",
+          "cooperation": {
+            "ru": "Реестр на 01.05.2026 указывает меморандум 01.09.2022–01.09.2027; это срок документа, не обещание доступного места.",
+            "kk": "01.05.2026 тізілімі 01.09.2022–01.09.2027 меморандумын көрсетеді; бұл құжат мерзімі, орын кепілдігі емес.",
+            "en": "The 1 May 2026 register lists a 1 September 2022–1 September 2027 memorandum; its term does not guarantee an available place."
+          },
+          "sourceUrl": "https://kosstu.edu.kz/mezhdunarodnoe-sotrudnichestvo/",
+          "sourceTitle": "КСТУ: международные договоры, состояние на 01.05.2026",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "missing": [
+        {
+          "field": "history.reorganizationAndNamingDates",
+          "note": {
+            "ru": "Годы преобразования академии в университет и присвоения имени на проверенной исторической странице не указаны; точные даты не добавлены.",
+            "kk": "Тексерілген тарих бетінде академияның университетке айналу және есім беру жылдары көрсетілмеген; нақты даталар қосылмады.",
+            "en": "The checked history page does not date the academy-to-university conversion or naming; exact years are omitted."
+          }
+        }
+      ]
+    }
+  ]
+}

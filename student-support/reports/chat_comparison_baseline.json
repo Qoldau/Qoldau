@@ -1,0 +1,808 @@
+{
+  "checked_at": "2026-12-01T21:52:21.344Z",
+  "scope": "Current published version 11; five fresh public API sessions, without assumptions about previous failures",
+  "endpoint": "https://qoldau-student-ai-kz.kobeevalmas2.chatgpt.site/api/chat",
+  "client_limits_ms": {
+    "connect": 15000,
+    "idle": 15000,
+    "total": 100000
+  },
+  "checks": [
+    {
+      "id": "greeting",
+      "payload": {
+        "session_id": "current-baseline-3a33a70d-5a19-4a18-b773-7861e6548c7b",
+        "message": "Привет",
+        "lang": "auto",
+        "language_explicit": false,
+        "university_id": "aiu",
+        "city_id": "astana",
+        "history": []
+      },
+      "expected_lang": "ru",
+      "http_status": 200,
+      "headers_ms": 561,
+      "first_byte_ms": 569,
+      "first_event_ms": 569,
+      "first_text_ms": 1258,
+      "heartbeat_times_ms": [],
+      "network_error_code": null,
+      "response_headers": {
+        "content-type": "text/event-stream; charset=utf-8",
+        "x-request-id": "5c0f707d-e904-4b86-bb92-eb973eb230ee",
+        "cf-ray": "a635518aac61984c-AKX",
+        "server": "cloudflare",
+        "date": "Tue, 01 Dec 2026 21:52:22 GMT"
+      },
+      "status": "ok",
+      "provider_status": "ok",
+      "request_id": "5c0f707d-e904-4b86-bb92-eb973eb230ee",
+      "lang": "ru",
+      "university_id": "aiu",
+      "answer": "Привет! Рад тебя видеть.",
+      "sources": [],
+      "timings": {
+        "total_ms": 679,
+        "first_token_ms": 593,
+        "attempts": 1,
+        "client_total_ms": 1259,
+        "client_first_event_ms": 569
+      },
+      "total_ms": 1260,
+      "events": [
+        {
+          "event": "meta",
+          "elapsed_ms": 569,
+          "request_id": "5c0f707d-e904-4b86-bb92-eb973eb230ee"
+        },
+        {
+          "event": "status",
+          "elapsed_ms": 569,
+          "phase": "connecting",
+          "attempt": 1
+        },
+        {
+          "event": "status",
+          "elapsed_ms": 1139,
+          "phase": "generating",
+          "attempt": 1
+        },
+        {
+          "event": "status",
+          "elapsed_ms": 1257,
+          "phase": "verifying",
+          "attempt": 1
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 1258,
+          "characters": 24
+        },
+        {
+          "event": "result",
+          "elapsed_ms": 1258,
+          "request_id": "5c0f707d-e904-4b86-bb92-eb973eb230ee"
+        }
+      ],
+      "delta_count": 1,
+      "content_review": "Brief natural Russian greeting; no university template."
+    },
+    {
+      "id": "derivative",
+      "payload": {
+        "session_id": "current-baseline-f85712c7-8d9c-4bea-95cf-b49cfd6361db",
+        "message": "Объясни производную простыми словами",
+        "lang": "auto",
+        "language_explicit": false,
+        "university_id": "aiu",
+        "city_id": "astana",
+        "history": []
+      },
+      "expected_lang": "ru",
+      "http_status": 200,
+      "headers_ms": 493,
+      "first_byte_ms": 494,
+      "first_event_ms": 494,
+      "first_text_ms": 1303,
+      "heartbeat_times_ms": [],
+      "network_error_code": null,
+      "response_headers": {
+        "content-type": "text/event-stream; charset=utf-8",
+        "x-request-id": "5b6569c9-9629-4c4e-b07f-1f812051229e",
+        "cf-ray": "a63551921d8fb85e-AKX",
+        "server": "cloudflare",
+        "date": "Tue, 01 Dec 2026 21:52:23 GMT"
+      },
+      "status": "ok",
+      "provider_status": "ok",
+      "request_id": "5b6569c9-9629-4c4e-b07f-1f812051229e",
+      "lang": "ru",
+      "university_id": "aiu",
+      "answer": "Представь, что ты едешь на машине и смотришь на спидометр. Он показывает скорость в данный конкретный момент — например, 60 км/ч. Вот эта мгновенная скорость и есть **производная** от расстояния, которое ты проехал.\n\nПроизводная показывает **скорость изменения** чего-либо в определенный момент времени или в конкретной точке. \n\n### Небольшой пример\n\nДопустим, ты скачиваешь файл, и шкала времени показывает, сколько мегабайт скачалось к каждой секунде:\n* Прошла 1 секунда — скачалось 2 МБ.\n* Прошло 2 секунды — скачалось 5 МБ.\n* Прошло 3 секунды — скачалось 10 МБ.\n\nСама по себе функция (путь или объем скачанного) просто говорит, *сколько* всего накоплено. А производная отвечает на вопрос: **«С какой скоростью всё это растет или падает прямо сейчас?»** В одну секунду файл качался быстрее, в другую медленнее — вот эти изменения и ловит производная. \n\nВ математике она измеряет крутизну графика: чем круче горка вверх, тем больше значение производной в этой точке.",
+      "sources": [],
+      "timings": {
+        "total_ms": 1660,
+        "first_token_ms": 677,
+        "attempts": 1,
+        "client_total_ms": 2105,
+        "client_first_event_ms": 494
+      },
+      "total_ms": 2105,
+      "events": [
+        {
+          "event": "meta",
+          "elapsed_ms": 494,
+          "request_id": "5b6569c9-9629-4c4e-b07f-1f812051229e"
+        },
+        {
+          "event": "status",
+          "elapsed_ms": 494,
+          "phase": "connecting",
+          "attempt": 1
+        },
+        {
+          "event": "status",
+          "elapsed_ms": 1186,
+          "phase": "generating",
+          "attempt": 1
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 1303,
+          "characters": 5
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 1308,
+          "characters": 102
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 1419,
+          "characters": 101
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 1436,
+          "characters": 93
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 1529,
+          "characters": 84
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 1639,
+          "characters": 59
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 1643,
+          "characters": 56
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 1762,
+          "characters": 78
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 1871,
+          "characters": 91
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 1988,
+          "characters": 101
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 1999,
+          "characters": 81
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 2104,
+          "characters": 65
+        },
+        {
+          "event": "status",
+          "elapsed_ms": 2104,
+          "phase": "verifying",
+          "attempt": 1
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 2104,
+          "characters": 52
+        },
+        {
+          "event": "result",
+          "elapsed_ms": 2104,
+          "request_id": "5b6569c9-9629-4c4e-b07f-1f812051229e"
+        }
+      ],
+      "delta_count": 13,
+      "content_review": "Substantive Russian explanation with an example; general content streams in multiple deltas."
+    },
+    {
+      "id": "ru_unt_preparation",
+      "payload": {
+        "session_id": "current-baseline-36b0ed14-fd89-4c25-baaa-89e4a56d95f0",
+        "message": "Как подготовиться к ҰБТ за 2 месяца?",
+        "lang": "auto",
+        "language_explicit": false,
+        "university_id": "aiu",
+        "city_id": "astana",
+        "history": []
+      },
+      "expected_lang": "ru",
+      "http_status": 200,
+      "headers_ms": 390,
+      "first_byte_ms": 391,
+      "first_event_ms": 391,
+      "first_text_ms": 1163,
+      "heartbeat_times_ms": [],
+      "network_error_code": null,
+      "response_headers": {
+        "content-type": "text/event-stream; charset=utf-8",
+        "x-request-id": "28f323c8-46fe-42d5-80bc-51a836bdcd3e",
+        "cf-ray": "a635519e6f49e4c4-AKX",
+        "server": "cloudflare",
+        "date": "Tue, 01 Dec 2026 21:52:25 GMT"
+      },
+      "status": "ok",
+      "provider_status": "ok",
+      "request_id": "28f323c8-46fe-42d5-80bc-51a836bdcd3e",
+      "lang": "ru",
+      "university_id": "aiu",
+      "answer": "Два месяца — это сжатый, но вполне рабочий срок, если заниматься целенаправленно и без паники. Главное здесь — не пытаться выучить всё подряд, а сделать упор на практику и повторение самых частых тем.\n\nВот пошаговый план, как выжать максимум из этого времени:\n\n1. **Диагностика (первые 2–3 дня).** \n   Решите 2–3 пробных теста по каждому предмету на время. Посмотрите, где больше всего ошибок. Это ваш «красный список» тем — именно с них нужно начать подготовку, а не с того, что вам просто нравится учить.\n\n2. **Составьте жесткое расписание.**\n   Времени мало, поэтому каждый день должен быть расписан. \n   * Уделите по 1.5–2 часа профильным предметам и по часу — обязательным (история Казахстана, математическая грамотность, грамотность чтения).\n   * Чередуйте предметы, чтобы мозг успевал переключаться.\n\n3. **Сместите фокус на практику.**\n   Теорию учите прямо через тесты. Решили вариант — разобрали каждую ошибку: почему правильный ответ именно такой, в чем была ловушка в вопросе. База вопросов ҰБТ часто повторяет типы прошлых лет.\n\n4. **История Казахстана — учить системно.**\n   Здесь много дат и личностей. Сделайте хронологические таблицы по периодам (особенно уделите внимание XX веку и независимости) и прогоняйте их через карточки для запоминания (например, Quizlet).\n\n5. **Работа с формулами и логикой (математическая грамотность).**\n   Там не нужны глубокие познания высшей математики, важна скорость и алгоритмы решения типовых задач (на движение, проценты, работу, комбинаторику). Нарешивайте именно их.\n\n6. **Симуляция экзамена каждую неделю.**\n   Хотя бы раз в неделю садитесь за полный пробный тест в условиях, приближенных к реальным: без телефона, с таймером на компьютере. Это приучит вашу психику к формату и научит распределять 4 часа времени.\n\nПоследняя неделя перед ҰБТ должна быть легкой: только повторение основных формул, дат и терминов, никакого заучивания ночами — отдых и сон важнее. Удачи, у вас всё получится!",
+      "sources": [],
+      "timings": {
+        "total_ms": 2711,
+        "first_token_ms": 702,
+        "attempts": 1,
+        "client_total_ms": 3099,
+        "client_first_event_ms": 391
+      },
+      "total_ms": 3099,
+      "events": [
+        {
+          "event": "meta",
+          "elapsed_ms": 391,
+          "request_id": "28f323c8-46fe-42d5-80bc-51a836bdcd3e"
+        },
+        {
+          "event": "status",
+          "elapsed_ms": 391,
+          "phase": "connecting",
+          "attempt": 1
+        },
+        {
+          "event": "status",
+          "elapsed_ms": 1100,
+          "phase": "generating",
+          "attempt": 1
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 1163,
+          "characters": 34
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 1298,
+          "characters": 91
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 1413,
+          "characters": 85
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 1413,
+          "characters": 64
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 1529,
+          "characters": 105
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 1538,
+          "characters": 96
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 1653,
+          "characters": 84
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 1767,
+          "characters": 81
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 1883,
+          "characters": 96
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 1883,
+          "characters": 70
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 2003,
+          "characters": 105
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 2104,
+          "characters": 90
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 2230,
+          "characters": 88
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 2604,
+          "characters": 100
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 2606,
+          "characters": 97
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 2607,
+          "characters": 98
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 2613,
+          "characters": 98
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 2617,
+          "characters": 97
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 2833,
+          "characters": 92
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 2862,
+          "characters": 90
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 3095,
+          "characters": 92
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 3095,
+          "characters": 40
+        },
+        {
+          "event": "status",
+          "elapsed_ms": 3098,
+          "phase": "verifying",
+          "attempt": 1
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 3099,
+          "characters": 52
+        },
+        {
+          "event": "result",
+          "elapsed_ms": 3099,
+          "request_id": "28f323c8-46fe-42d5-80bc-51a836bdcd3e"
+        }
+      ],
+      "delta_count": 23,
+      "content_review": "Russian study plan despite the Kazakh exam acronym; no university RAG attribution."
+    },
+    {
+      "id": "nu_grant",
+      "payload": {
+        "session_id": "current-baseline-94689c88-8549-4cab-a3c6-e470a6368237",
+        "message": "Какой проходной балл на грант NU?",
+        "lang": "auto",
+        "language_explicit": false,
+        "university_id": "aiu",
+        "city_id": "astana",
+        "history": []
+      },
+      "expected_lang": "ru",
+      "http_status": 200,
+      "headers_ms": 794,
+      "first_byte_ms": 795,
+      "first_event_ms": 795,
+      "first_text_ms": 1688,
+      "heartbeat_times_ms": [],
+      "network_error_code": null,
+      "response_headers": {
+        "content-type": "text/event-stream; charset=utf-8",
+        "x-request-id": "cbed0621-ab59-4fc7-911b-d2dd0cc3e378",
+        "cf-ray": "a63551b38c64e4ca-AKX",
+        "server": "cloudflare",
+        "date": "Tue, 01 Dec 2026 21:52:28 GMT"
+      },
+      "status": "ok",
+      "provider_status": "ok",
+      "request_id": "cbed0621-ab59-4fc7-911b-d2dd0cc3e378",
+      "lang": "ru",
+      "university_id": "nu",
+      "answer": "В Назарбаев Университете нет фиксированного единого проходного балла на грант, который гарантировал бы поступление. Конкурс основывается на результатах стандартизированных тестов (таких как IELTS, TOEFL, SAT, NUET в зависимости от программы), а также на общем конкурсе заявок среди абитуриентов [S1]. \n\nИсторические конкурсные баллы меняются каждый год в зависимости от количества мест и общего уровня претендентов. Уточнить актуальные требования к тестам и подать заявку можно на официальном сайте [https://nu.edu.kz/](https://nu.edu.kz/).",
+      "sources": [
+        {
+          "id": "S1",
+          "url": "https://nu.edu.kz/",
+          "title": "NU",
+          "university_id": "nu"
+        },
+        {
+          "id": "S39",
+          "url": "https://nu.edu.kz/admissions/how-to-apply/foundation-undergraduate/regular-admissions/",
+          "title": "NU: опубликованные условия и стоимость 2026–2027",
+          "university_id": "nu"
+        },
+        {
+          "id": "S64",
+          "url": "https://nu.edu.kz/",
+          "title": "NU",
+          "university_id": "nu"
+        },
+        {
+          "id": "S2",
+          "url": "https://nu.edu.kz/about/contacts/",
+          "title": "NU",
+          "university_id": "nu"
+        },
+        {
+          "id": "S3",
+          "url": "https://nu.edu.kz/about/contacts/",
+          "title": "NU",
+          "university_id": "nu"
+        },
+        {
+          "id": "S4",
+          "url": "https://nu.edu.kz/about/contacts/",
+          "title": "NU",
+          "university_id": "nu"
+        },
+        {
+          "id": "S5",
+          "url": "https://nu.edu.kz/about/contacts/",
+          "title": "NU",
+          "university_id": "nu"
+        },
+        {
+          "id": "S6",
+          "url": "https://nu.edu.kz/about/contacts/",
+          "title": "NU",
+          "university_id": "nu"
+        }
+      ],
+      "timings": {
+        "total_ms": 1111,
+        "first_token_ms": 605,
+        "attempts": 1,
+        "client_total_ms": 1688,
+        "client_first_event_ms": 795
+      },
+      "total_ms": 1688,
+      "events": [
+        {
+          "event": "meta",
+          "elapsed_ms": 795,
+          "request_id": "cbed0621-ab59-4fc7-911b-d2dd0cc3e378"
+        },
+        {
+          "event": "status",
+          "elapsed_ms": 795,
+          "phase": "connecting",
+          "attempt": 1
+        },
+        {
+          "event": "status",
+          "elapsed_ms": 1226,
+          "phase": "generating",
+          "attempt": 1
+        },
+        {
+          "event": "status",
+          "elapsed_ms": 1688,
+          "phase": "verifying",
+          "attempt": 1
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 1688,
+          "characters": 540
+        },
+        {
+          "event": "result",
+          "elapsed_ms": 1688,
+          "request_id": "cbed0621-ab59-4fc7-911b-d2dd0cc3e378"
+        }
+      ],
+      "delta_count": 1,
+      "content_review": "Selects NU, does not invent a numeric competitive cutoff, and links the official site."
+    },
+    {
+      "id": "kk_preparation",
+      "payload": {
+        "session_id": "current-baseline-47972ae1-cc0d-41b1-8797-f910d9cd26dc",
+        "message": "ҰБТ-ға екі айда қалай дайындалуға болады?",
+        "lang": "auto",
+        "language_explicit": false,
+        "university_id": "aiu",
+        "city_id": "astana",
+        "history": []
+      },
+      "expected_lang": "kk",
+      "http_status": 200,
+      "headers_ms": 449,
+      "first_byte_ms": 449,
+      "first_event_ms": 449,
+      "first_text_ms": 1105,
+      "heartbeat_times_ms": [],
+      "network_error_code": null,
+      "response_headers": {
+        "content-type": "text/event-stream; charset=utf-8",
+        "x-request-id": "d01980f8-cde3-4e91-805e-da2543954489",
+        "cf-ray": "a63551bc4ee6e4c1-AKX",
+        "server": "cloudflare",
+        "date": "Tue, 01 Dec 2026 21:52:30 GMT"
+      },
+      "status": "ok",
+      "provider_status": "ok",
+      "request_id": "d01980f8-cde3-4e91-805e-da2543954489",
+      "lang": "kk",
+      "university_id": "aiu",
+      "answer": "ҰБТ-ға екі ай қалғанда уақытты тиімді бөліп, тек ең қажетті материалдарға назар аудару маңызды. Мына қадамдарды қолданып көріңіз:\n\n1. **Диагностика жасаңыз.** Алғашқы күні бір нұсқа тестті уақытқа қарап толық орындап шығыңыз. Қай тақырыптардан қате кеткенін көріп, \"ақ дақтарды\" (әлсіз тұстарыңызды) анықтайсыз.\n2. **Топтастырылған кесте құрыңыз.** Барлық тақырыпты басынан оқуға уақыт жетпейді. Сондықтан ҰБТ-да жиі кездесетін негізгі тарауларға басымдық беріңіз. Күн сайын 1-2 тақырыпты оқып, міндетті түрде тестпен бекітіңіз.\n3. **Формулалар мен ережелер картасы.** Қиын формулалар, даталар немесе ерекше ережелерді кішкентай стикерлерге жазып, көрінетін жерге іліп қойыңыз. Күніне бір рет шолып шығу жақсы есте сақтайды.\n4. **Уақытпен жұмыс істеу (Тайм-менеджмент).** Аптасына кемінде 2 рет нақты ҰБТ форматындағы онлайн немесе офлайн пробный тест тапсырыңыз. Бұл сұрақтарға жылдам жауап беріп, уақытты дұрыс бөлуге үйретеді.\n5. **Қателермен жұмыс.** Тесттен кейін қате кеткен сұрақтарға қайта оралып, неге қате жібергеніңізді талдаңыз. Дәл сондай сұрақ емтиханда кездессе, мүдірмейтін болыңыз.\n\nЕң бастысы — күн сайын жүйелі түрде дайындалып, психологиялық тұрғыдан тыныштықты сақтау. Сәттілік!",
+      "sources": [],
+      "timings": {
+        "total_ms": 2505,
+        "first_token_ms": 667,
+        "attempts": 1,
+        "client_total_ms": 2866,
+        "client_first_event_ms": 449
+      },
+      "total_ms": 2866,
+      "events": [
+        {
+          "event": "meta",
+          "elapsed_ms": 449,
+          "request_id": "d01980f8-cde3-4e91-805e-da2543954489"
+        },
+        {
+          "event": "status",
+          "elapsed_ms": 449,
+          "phase": "connecting",
+          "attempt": 1
+        },
+        {
+          "event": "status",
+          "elapsed_ms": 991,
+          "phase": "generating",
+          "attempt": 1
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 1105,
+          "characters": 51
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 1221,
+          "characters": 58
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 1338,
+          "characters": 55
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 1452,
+          "characters": 55
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 1452,
+          "characters": 47
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 1578,
+          "characters": 67
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 1578,
+          "characters": 55
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 1686,
+          "characters": 46
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 1803,
+          "characters": 51
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 1911,
+          "characters": 72
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 1911,
+          "characters": 59
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 1972,
+          "characters": 59
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 2160,
+          "characters": 53
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 2161,
+          "characters": 63
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 2273,
+          "characters": 57
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 2389,
+          "characters": 42
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 2389,
+          "characters": 68
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 2522,
+          "characters": 54
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 2627,
+          "characters": 56
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 2753,
+          "characters": 69
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 2865,
+          "characters": 10
+        },
+        {
+          "event": "status",
+          "elapsed_ms": 2865,
+          "phase": "verifying",
+          "attempt": 1
+        },
+        {
+          "event": "delta",
+          "elapsed_ms": 2866,
+          "characters": 52
+        },
+        {
+          "event": "result",
+          "elapsed_ms": 2866,
+          "request_id": "d01980f8-cde3-4e91-805e-da2543954489"
+        }
+      ],
+      "delta_count": 22,
+      "content_review": "Kazakh study advice with no university RAG attribution."
+    }
+  ],
+  "summary": {
+    "completed": 5,
+    "ok": 5,
+    "errors": 0,
+    "all_http_200": true,
+    "all_provider_status_ok": true,
+    "all_first_attempt": true,
+    "headers_ms": {
+      "min": 390,
+      "max": 794,
+      "mean": 537
+    },
+    "first_event_ms": {
+      "min": 391,
+      "max": 795,
+      "mean": 540
+    },
+    "first_text_ms": {
+      "min": 1105,
+      "max": 1688,
+      "mean": 1303
+    },
+    "total_ms": {
+      "min": 1260,
+      "max": 3099,
+      "mean": 2204
+    },
+    "heartbeat_observation": "No public request lasted four seconds; heartbeat delivery was exercised by the controlled mock test instead.",
+    "current_timeout_reproduced": false
+  },
+  "revision": {
+    "published_source_commit": "53bb95da237d5ce798a8cb9e54ef31901207e869",
+    "local_compiled_worker_bytes": 2266227
+  },
+  "connectivity_controls": {
+    "metadata_health": {
+      "status": 200,
+      "elapsed_ms": 615,
+      "provider_probe": false
+    },
+    "google": {
+      "status": 200,
+      "elapsed_ms": 813
+    },
+    "provider_calls_beyond_five_chat_requests": 0
+  },
+  "source_review": {
+    "worker_meta": "Emitted before waiting for the provider; public first events arrived with the response headers.",
+    "heartbeat_interval_ms": 4000,
+    "provider_attempt_timeout_ms": 25000,
+    "max_total_attempts": 3,
+    "max_backoff_each_ms": 1500,
+    "max_configured_provider_budget_ms": 78000,
+    "grounding_repair": "At most one regeneration and only within the same total attempt budget.",
+    "redirect": "manual",
+    "client_limits_ms": {
+      "connect": 15000,
+      "idle": 15000,
+      "total": 100000
+    },
+    "python_local": "Uses a producer task and four-second queue heartbeat after meta; _prepare_chat runs before constructing StreamingResponse. This Python path is not used by the published Worker."
+  },
+  "controlled_tests": {
+    "scope": "Existing local mock tests only: pending upstream/meta, four-second heartbeat, timeout/reader cancellation, three-attempt budget, repair cancellation, and JSON compatibility.",
+    "passed": 14,
+    "failed": 0,
+    "elapsed_ms": 11492,
+    "log": "work/chat-current-controlled-tests.log",
+    "real_provider_calls": 0
+  },
+  "conclusion": {
+    "finding": "The reported current connection timeout was not reproduced in these five requests. No backend defect was demonstrated by the source review or controlled tests.",
+    "causality": "Successful current requests do not establish the cause of the user failure. No cold-start or old-code explanation is asserted.",
+    "limitations": "The failing user request and its transport trace were not available. Current reachability does not exclude intermittent network, routing, browser-session or hosting failures.",
+    "product_changes": [],
+    "additional_chat_calls": 0
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "history_years": [
+    2025
+  ],
+  "history_rows": 40,
+  "backtest_rows": 0,
+  "backtest_years": [],
+  "mae": null,
+  "baseline_mae": null,
+  "ridge_mae": null,
+  "ridge_comparison_baseline_mae": null,
+  "selected_method": "last_observed_threshold",
+  "interval_80_temporal_coverage": null,
+  "interval_calibration_rows": 0,
+  "probability_calibration": null,
+  "roc_auc": null,
+  "brier_score": null,
+  "limited_data": true,
+  "uncertainty_assumed": true,
+  "note": "Нет временного бэктеста: доступен только один год.",
+  "v2": {
+    "active": false,
+    "reviewed_rows": 0,
+    "required_rows": 50,
+    "reason": "Недостаточно проверенных реальных исходов с временной контрольной выборкой.",
+    "comparison": null
+  }
+}

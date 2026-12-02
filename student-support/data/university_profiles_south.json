@@ -1,0 +1,1518 @@
+{
+  "updatedAt": "2026-12-02",
+  "universities": [
+    {
+      "id": "aiu",
+      "foundedYear": 2018,
+      "founder": {
+        "ru": "Международный научный комплекс «Астана»",
+        "kk": "«Астана» халықаралық ғылыми кешені",
+        "en": "International Science Complex “ASTANA”"
+      },
+      "namedAfter": null,
+      "overview": {
+        "ru": "AIU создан в Астане как университет на исследовательской основе. Студенческий путеводитель прямо называет организацию-учредителя; имя первого руководителя не подменяет её.",
+        "kk": "AIU Астанада зерттеуге негізделген университет ретінде құрылды. Студент нұсқаулығында құрылтайшы ұйым нақты аталған; бірінші басшының аты оны алмастырмайды.",
+        "en": "AIU was established in Astana with a research foundation. Its student guide explicitly identifies the founding organization; the first leader is not substituted for it."
+      },
+      "fieldSources": {
+        "foundedYear": {
+          "sourceUrl": "https://old.aiu.kz/pdfjs/web/viewer.html?file=%2Ffiles%2Fstudent-guide.pdf",
+          "sourceTitle": "AIU — Путеводитель студента: краткая историческая справка",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        "founder": {
+          "sourceUrl": "https://old.aiu.kz/pdfjs/web/viewer.html?file=%2Ffiles%2Fstudent-guide.pdf",
+          "sourceTitle": "AIU — Путеводитель студента: краткая историческая справка",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        "namedAfter": null
+      },
+      "history": [
+        {
+          "year": 2018,
+          "title": {
+            "ru": "Создание AIU",
+            "kk": "AIU құрылуы",
+            "en": "AIU established"
+          },
+          "text": {
+            "ru": "Университет создан 24 апреля; учредитель — Международный научный комплекс «Астана».",
+            "kk": "Университет 24 сәуірде құрылды; құрылтайшысы — «Астана» халықаралық ғылыми кешені.",
+            "en": "Established on 24 April by the International Science Complex “ASTANA”."
+          },
+          "sourceUrl": "https://old.aiu.kz/pdfjs/web/viewer.html?file=%2Ffiles%2Fstudent-guide.pdf",
+          "sourceTitle": "AIU — Путеводитель студента: краткая историческая справка",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 2018,
+          "title": {
+            "ru": "Лицензия на образовательную деятельность",
+            "kk": "Білім беру қызметіне лицензия",
+            "en": "Education licence"
+          },
+          "text": {
+            "ru": "11 июня получена лицензия; 25 июня пройдена первичная институциональная аккредитация.",
+            "kk": "11 маусымда лицензия алынды;25 маусымда алғашқы институционалдық аккредитациядан өтті.",
+            "en": "The education licence followed on 11 June; initial institutional accreditation on 25 June."
+          },
+          "sourceUrl": "https://old.aiu.kz/pdfjs/web/viewer.html?file=%2Ffiles%2Fstudent-guide.pdf",
+          "sourceTitle": "AIU — Путеводитель студента: краткая историческая справка",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 2024,
+          "title": {
+            "ru": "Открытие BLCU Kazakhstan",
+            "kk": "BLCU Kazakhstan ашылуы",
+            "en": "BLCU Kazakhstan opens"
+          },
+          "text": {
+            "ru": "3 июля открыт брэнч-кампус Пекинского университета языка и культуры на базе AIU.",
+            "kk": "3 шілдеде AIU базасында Бейжің тіл және мәдениет университетінің филиалы ашылды.",
+            "en": "The Beijing Language and Culture University branch campus at AIU opened on 3 July."
+          },
+          "sourceUrl": "https://www.aiu.kz/programs/partner/program/10?lang=ru",
+          "sourceTitle": "BLCU Kazakhstan | AIU",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "partners": [
+        {
+          "name": "Beijing Language and Culture University (BLCU)",
+          "type": "university",
+          "cooperation": {
+            "ru": "Совместный брэнч-кампус открыт в 2024 году; партнёрство подтверждено страницей программы. Приём и места зависят от отдельного конкурса.",
+            "kk": "Бірлескен филиал 2024 жылы ашылды; әріптестік бағдарлама бетімен расталған. Қабылдау мен орындар бөлек конкурсқа байланысты.",
+            "en": "A joint branch campus opened in 2024, documented by the programme page. Admissions and places depend on the relevant selection process."
+          },
+          "sourceUrl": "https://www.aiu.kz/programs/partner/program/10?lang=ru",
+          "sourceTitle": "BLCU Kazakhstan | AIU",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "name": "InUni Global (Global University Systems)",
+          "type": "company",
+          "cooperation": {
+            "ru": "В сентябре 2026 подписан меморандум об образовательных партнёрствах и интернационализации. Это сообщение о соглашении, без гарантии конкретного обмена.",
+            "kk": "2026 жылғы қыркүйекте білім беру әріптестігі мен интернационалдандыру меморандумы жасалды. Бұл нақты алмасу орнының кепілдігі емес.",
+            "en": "A September 2026 memorandum concerns educational partnerships and internationalization. It records an agreement, without guaranteeing a particular exchange place."
+          },
+          "sourceUrl": "https://old.aiu.kz/en/relationship/news/1514",
+          "sourceTitle": "ASTANA INTERNATIONAL UNIVERSITY | AIU",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "missing": [
+        {
+          "field": "namedAfter",
+          "note": {
+            "ru": "В проверенных материалах не установлено посвящение названия конкретному человеку.",
+            "kk": "Тексерілген деректерде атаудың нақты адамға арналуы анықталмады.",
+            "en": "The reviewed sources do not establish a personal namesake."
+          }
+        }
+      ]
+    },
+    {
+      "id": "nu",
+      "foundedYear": 2010,
+      "founder": {
+        "ru": "Правительство Республики Казахстан",
+        "kk": "Қазақстан Республикасының Үкіметі",
+        "en": "Government of the Republic of Kazakhstan"
+      },
+      "namedAfter": {
+        "ru": "Нурсултан Назарбаев",
+        "kk": "Нұрсұлтан Назарбаев",
+        "en": "Nursultan Nazarbayev"
+      },
+      "overview": {
+        "ru": "NU открылся как исследовательский университет международного уровня. Правительство является юридическим учредителем; президентская инициатива описана отдельно в истории.",
+        "kk": "NU халықаралық деңгейдегі зерттеу университеті ретінде ашылды. Заңды құрылтайшысы — Үкімет; президент бастамасы тарихта бөлек берілген.",
+        "en": "NU opened as an internationally oriented research university. The Government is its legal founder; the presidential initiative is identified separately in its history."
+      },
+      "fieldSources": {
+        "foundedYear": {
+          "sourceUrl": "https://nu.edu.kz/about/history-of-the-university/",
+          "sourceTitle": "NU — History of the University",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        "founder": {
+          "sourceUrl": "https://old.adilet.zan.kz/rus/docs/Z1100000394",
+          "sourceTitle": "О статусе \"Назарбаев Университет\", \"Назарбаев Интеллектуальные школы\" и \"Назарбаев Фонд\" - ИПС \"Әділет\"",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        "namedAfter": {
+          "sourceUrl": "https://nu.edu.kz/about/history-of-the-university/",
+          "sourceTitle": "NU — History of the University",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      },
+      "history": [
+        {
+          "year": 2006,
+          "title": {
+            "ru": "Объявлена инициатива",
+            "kk": "Бастама жарияланды",
+            "en": "Initiative announced"
+          },
+          "text": {
+            "ru": "Первый президент Казахстана объявил намерение создать университет мирового уровня.",
+            "kk": "Қазақстанның Тұңғыш Президенті әлемдік деңгейдегі университет құру ниетін жариялады.",
+            "en": "Kazakhstan’s First President announced plans for a world-class university."
+          },
+          "sourceUrl": "https://nu.edu.kz/about/history-of-the-university/",
+          "sourceTitle": "NU — History of the University",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 2009,
+          "title": {
+            "ru": "Организация проекта",
+            "kk": "Жобаны ұйымдастыру",
+            "en": "Project established"
+          },
+          "text": {
+            "ru": "Постановлением Правительства №957 создано АО «Новый университет Астаны».",
+            "kk": "Үкіметтің №957 қаулысымен «Астананың жаңа университеті» АҚ құрылды.",
+            "en": "Government resolution 957 established New University of Astana JSC."
+          },
+          "sourceUrl": "https://nu.edu.kz/about/history-of-the-university/",
+          "sourceTitle": "NU — History of the University",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 2010,
+          "title": {
+            "ru": "Открытие университета",
+            "kk": "Университеттің ашылуы",
+            "en": "University opens"
+          },
+          "text": {
+            "ru": "В июне состоялось открытие; в сентябре началась программа Foundation.",
+            "kk": "Маусымда ашылу рәсімі өтті; қыркүйекте Foundation бағдарламасы басталды.",
+            "en": "The university opened in June; its Foundation programme began in September."
+          },
+          "sourceUrl": "https://nu.edu.kz/about/history-of-the-university/",
+          "sourceTitle": "NU — History of the University",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 2011,
+          "title": {
+            "ru": "Особый правовой статус",
+            "kk": "Ерекше құқықтық мәртебе",
+            "en": "Special legal status"
+          },
+          "text": {
+            "ru": "Закон №394-IV от 19 января закрепил автономный статус и Правительство как учредителя.",
+            "kk": "19 қаңтардағы №394-IV заң автономдық мәртебені және Үкіметті құрылтайшы ретінде бекітті.",
+            "en": "Law 394-IV of 19 January established autonomy and designated the Government as founder."
+          },
+          "sourceUrl": "https://old.adilet.zan.kz/rus/docs/Z1100000394",
+          "sourceTitle": "О статусе \"Назарбаев Университет\", \"Назарбаев Интеллектуальные школы\" и \"Назарбаев Фонд\" - ИПС \"Әділет\"",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "partners": [
+        {
+          "name": "National University of Singapore — Lee Kuan Yew School of Public Policy",
+          "type": "university",
+          "cooperation": {
+            "ru": "Указан в текущем разделе стратегических партнёров для Высшей школы государственной политики NU. Индивидуальные условия участия не следуют из списка.",
+            "kk": "NU Мемлекеттік саясат жоғары мектебінің қазіргі стратегиялық әріптестер тізімінде бар. Жеке қатысу шарттары тізімнен туындамайды.",
+            "en": "Listed as a current strategic partner for NU’s Graduate School of Public Policy. The listing does not establish individual participation terms."
+          },
+          "sourceUrl": "https://nu.edu.kz/about/partners/strategic-partners/",
+          "sourceTitle": "Strategic Partners - Nazarbayev University",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "name": "Duke University — Fuqua School of Business",
+          "type": "university",
+          "cooperation": {
+            "ru": "Текущий стратегический партнёр Высшей школы бизнеса NU. Это сотрудничество конкретного подразделения, а не автоматическое зачисление в Duke.",
+            "kk": "NU Бизнес жоғары мектебінің қазіргі стратегиялық әріптесі. Бұл Duke-ке автоматты қабылдау емес, нақты бөлімшенің ынтымақтастығы.",
+            "en": "Current strategic partner for NU’s Graduate School of Business. This is a school-level relationship, not automatic admission to Duke."
+          },
+          "sourceUrl": "https://nu.edu.kz/about/partners/strategic-partners/",
+          "sourceTitle": "Strategic Partners - Nazarbayev University",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "name": "Lawrence Berkeley National Laboratory",
+          "type": "organization",
+          "cooperation": {
+            "ru": "В текущем списке обозначен партнёром National Laboratory Astana; направление — исследовательское сотрудничество.",
+            "kk": "Қазіргі тізімде National Laboratory Astana әріптесі ретінде берілген; бағыты — зерттеу ынтымақтастығы.",
+            "en": "Listed among current partners for National Laboratory Astana, in research cooperation."
+          },
+          "sourceUrl": "https://nu.edu.kz/about/partners/strategic-partners/",
+          "sourceTitle": "Strategic Partners - Nazarbayev University",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "missing": [
+        {
+          "field": "partners",
+          "note": {
+            "ru": "Список выборочный. Cambridge 2012–2023 и Colorado School of Mines 2013–2025 на странице вынесены в исторические партнёры.",
+            "kk": "Тізім таңдаулы. Бетте Cambridge 2012–2023 және Colorado School of Mines 2013–2025 тарихи әріптестерге бөлінген.",
+            "en": "This is a selected list. The page classifies Cambridge 2012–2023 and Colorado School of Mines 2013–2025 as historical partners."
+          }
+        }
+      ]
+    },
+    {
+      "id": "enu",
+      "foundedYear": 1996,
+      "founder": null,
+      "namedAfter": {
+        "ru": "Лев Николаевич Гумилев",
+        "kk": "Лев Николаевич Гумилев",
+        "en": "Lev Nikolayevich Gumilyov"
+      },
+      "overview": {
+        "ru": "ЕНУ создан объединением двух целиноградских вузов. Их более ранняя история показана как предыстория, а не другой год основания ЕНУ.",
+        "kk": "ЕҰУ Целиноградтағы екі жоғары оқу орнының бірігуінен құрылды. Олардың ертеректегі тарихы ЕҰУ-дың басқа құрылған жылы ретінде берілмейді.",
+        "en": "ENU was created by merging two Tselinograd institutions. Their earlier histories are predecessors’ milestones, not alternative founding dates for ENU."
+      },
+      "fieldSources": {
+        "foundedYear": {
+          "sourceUrl": "https://lib.enu.kz/ru/page/about-us/history",
+          "sourceTitle": "История | Научная библиотека",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        "founder": null,
+        "namedAfter": {
+          "sourceUrl": "https://web.enu.kz/ru/page/university%2Fabout-us",
+          "sourceTitle": "О нас | Евразийский национальный университет имени Л.Н. Гумилева",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      },
+      "history": [
+        {
+          "year": 1962,
+          "title": {
+            "ru": "Начало истории библиотеки",
+            "kk": "Кітапхана тарихының басталуы",
+            "en": "Library origins"
+          },
+          "text": {
+            "ru": "Научная библиотека ведёт историю с 1962 года; сам ЕНУ создан позднее.",
+            "kk": "Ғылыми кітапхана тарихы 1962 жылдан басталады; ЕҰУ-дың өзі кейін құрылды.",
+            "en": "The research library traces its origins to 1962; ENU itself was established later."
+          },
+          "sourceUrl": "https://lib.enu.kz/ru/page/about-us/history",
+          "sourceTitle": "История | Научная библиотека",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 1996,
+          "title": {
+            "ru": "Создание ЕНУ",
+            "kk": "ЕҰУ құрылуы",
+            "en": "ENU established"
+          },
+          "text": {
+            "ru": "23 мая объединены Целиноградский инженерно-строительный и государственный педагогический институты. Создание по инициативе Нурсултана Назарбаева отмечено в университетской статье 2021 года.",
+            "kk": "23 мамырда Целиноград инженерлік-құрылыс және мемлекеттік педагогикалық институттары біріктірілді.2021 университет мақаласында Нұрсұлтан Назарбаев бастамасы аталады.",
+            "en": "The Tselinograd civil-engineering and state pedagogical institutes merged on 23 May. A 2021 university article identifies Nursultan Nazarbayev’s initiative."
+          },
+          "sourceUrl": "https://bulpedps.enu.kz/index.php/main/article/download/1459/480/10520#page=1",
+          "sourceTitle": "ЕНУ — К.Р. Калкеева, «Огниво кузницы кадров» (2021)",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 2001,
+          "title": {
+            "ru": "Центр «Отырар кітапханасы»",
+            "kk": "«Отырар кітапханасы» орталығы",
+            "en": "Otyrar Kitapkhanasy centre"
+          },
+          "text": {
+            "ru": "На базе научной библиотеки создан центр по постановлению Правительства №924.",
+            "kk": "Ғылыми кітапхана негізінде Үкіметтің №924 қаулысымен орталық құрылды.",
+            "en": "Government resolution 924 created the centre on the university research library’s base."
+          },
+          "sourceUrl": "https://lib.enu.kz/ru/page/about-us/history",
+          "sourceTitle": "История | Научная библиотека",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "partners": [
+        {
+          "name": "Technological and Higher Education Institute of Hong Kong (THEi)",
+          "type": "university",
+          "cooperation": {
+            "ru": "9 октября 2026 сообщено о подписании меморандума: обсуждались совместные исследования, обмен опытом и разработка программ. Конкретные открытые места не объявлены.",
+            "kk": "2026 жылғы 9 қазанда меморандум жасалғаны хабарланды: бірлескен зерттеу, тәжірибе алмасу, бағдарламалар әзірлеу талқыланды. Нақты ашық орындар жарияланбаған.",
+            "en": "An October 9, 2026 report documents a memorandum on research, experience sharing and programme development. It does not announce specific available places."
+          },
+          "sourceUrl": "https://enu.enu.kz/ru/news/8275",
+          "sourceTitle": "ЕНУ развивает партнерство с Гонконгским институтом технологий и высшего образования",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "missing": [
+        {
+          "field": "founder",
+          "note": {
+            "ru": "Проверена дата объединения; точное юридическое лицо первоначального учредителя в прочитанных материалах не указано.",
+            "kk": "Бірігу күні расталды; оқылған деректерде бастапқы заңды құрылтайшы нақты көрсетілмеген.",
+            "en": "The merger date is verified; the reviewed materials do not explicitly identify the original legal founder."
+          }
+        },
+        {
+          "field": "partners",
+          "note": {
+            "ru": "Нужен отдельный действующий конкурс для подтверждения сроков, квот и финансирования мобильности.",
+            "kk": "Ұтқырлық мерзімі, квотасы мен қаржыландыруы үшін бөлек ағымдағы конкурс қажет.",
+            "en": "Current mobility deadlines, quotas and funding require a separate active call."
+          }
+        }
+      ]
+    },
+    {
+      "id": "aitu",
+      "foundedYear": 2019,
+      "founder": null,
+      "namedAfter": null,
+      "overview": {
+        "ru": "AITU — университет цифровых технологий, созданный в 2019 году в рамках развития цифрового образования. Устав и лицензия подтверждаются официальной страницей учебного процесса.",
+        "kk": "AITU — цифрлық білім беруді дамыту аясында 2019 жылы құрылған технологиялық университет. Жарғысы мен лицензиясы оқу процесінің ресми бетінде расталады.",
+        "en": "AITU is a digital-technology university established in 2019. Its official education-process page documents the charter and education licence."
+      },
+      "fieldSources": {
+        "foundedYear": {
+          "sourceUrl": "https://astanait.edu.kz/wp-content/uploads/2024/02/FDP-Brochure.pdf#page=1",
+          "sourceTitle": "AITU — Faculty Development Programme brochure (2024)",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        "founder": null,
+        "namedAfter": null
+      },
+      "history": [
+        {
+          "year": 2019,
+          "title": {
+            "ru": "Устав и лицензия",
+            "kk": "Жарғы мен лицензия",
+            "en": "Charter and licence"
+          },
+          "text": {
+            "ru": "Устав утверждён решением учредителя 5 февраля; лицензия выдана 2 апреля.",
+            "kk": "Жарғы құрылтайшының 5 ақпандағы шешімімен бекітілді; лицензия 2 сәуірде берілді.",
+            "en": "The founder approved the charter on 5 February; the licence was issued on 2 April."
+          },
+          "sourceUrl": "https://astanait.edu.kz/study-at-aitu",
+          "sourceTitle": "Astana IT University",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 2020,
+          "title": {
+            "ru": "Аккредитация IAAR",
+            "kk": "IAAR аккредитациясы",
+            "en": "IAAR accreditation"
+          },
+          "text": {
+            "ru": "Брошюра 2024 года фиксирует институциональную и программную аккредитацию, полученную в 2020 году.",
+            "kk": "2024 жылғы брошюрада 2020 жылғы институционалдық және бағдарламалық аккредитация тіркелген.",
+            "en": "A 2024 brochure records institutional and programme accreditation obtained in 2020."
+          },
+          "sourceUrl": "https://astanait.edu.kz/wp-content/uploads/2024/02/FDP-Brochure.pdf#page=1",
+          "sourceTitle": "AITU — Faculty Development Programme brochure (2024)",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 2026,
+          "title": {
+            "ru": "Образовательное партнёрство MIT IDSS",
+            "kk": "MIT IDSS білім беру әріптестігі",
+            "en": "MIT IDSS education partnership"
+          },
+          "text": {
+            "ru": "4 мая объявлено участие AITU в программе Strategic Partnership in Education MIT IDSS.",
+            "kk": "4 мамырда AITU-дың MIT IDSS Strategic Partnership in Education бағдарламасына қосылғаны жарияланды.",
+            "en": "AITU’s participation in MIT IDSS’s Strategic Partnership in Education was announced on 4 May."
+          },
+          "sourceUrl": "https://astanait.edu.kz/en/mit-munther-dahleh-3-day-bootcamp",
+          "sourceTitle": "Astana IT University",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "partners": [
+        {
+          "name": "Massachusetts Institute of Technology — Institute for Data, Systems, and Society (MIT IDSS)",
+          "type": "university",
+          "cooperation": {
+            "ru": "В 2026 подтверждено участие в образовательной партнёрской программе по ИИ и науке о данных. Это не выдача диплома MIT всем студентам AITU.",
+            "kk": "2026 жылы ЖИ және деректер ғылымы бойынша білім беру әріптестік бағдарламасына қатысу расталды. Бұл AITU студенттерінің бәріне MIT дипломын беру емес.",
+            "en": "The 2026 announcement confirms an education partnership in AI and data science, not MIT degrees for all AITU students."
+          },
+          "sourceUrl": "https://astanait.edu.kz/en/mit-munther-dahleh-3-day-bootcamp",
+          "sourceTitle": "Astana IT University",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "name": "University of Cassino and Southern Lazio",
+          "type": "university",
+          "cooperation": {
+            "ru": "Официальный конкурс 2026–2027 относится к двойному диплому Smart Technology для второго курса; апрельский дедлайн уже прошёл. Личные расходы отдельно.",
+            "kk": "Ресми 2026–2027 конкурс екінші курс Smart Technology қос дипломына қатысты; сәуір мерзімі өткен. Жеке шығындар бөлек.",
+            "en": "A 2026–2027 double-degree call covers second-year Smart Technology students; its April deadline has passed. Personal expenses remain separate."
+          },
+          "sourceUrl": "https://astanait.edu.kz/en/double-degree-italy-cassino-southlazio",
+          "sourceTitle": "Astana IT University",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "missing": [
+        {
+          "field": "founder",
+          "note": {
+            "ru": "Страница устава содержит решение учредителя, но не его наименование; юридический учредитель оставлен неизвестным.",
+            "kk": "Жарғы бетінде құрылтайшы шешімі бар, бірақ атауы жоқ; заңды құрылтайшы белгісіз қалдырылды.",
+            "en": "The charter page cites a founder’s resolution but does not name that founder."
+          }
+        },
+        {
+          "field": "namedAfter",
+          "note": {
+            "ru": "Посвящение названия конкретному человеку не подтверждено.",
+            "kk": "Атаудың нақты адамға арналуы расталмады.",
+            "en": "No personal namesake was confirmed."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kazatu",
+      "foundedYear": 1957,
+      "founder": {
+        "ru": "Совет Министров СССР и Министерство сельского хозяйства СССР — создание института-предшественника",
+        "kk": "КСРО Министрлер Кеңесі және КСРО Ауыл шаруашылығы министрлігі — ізашар институтты құру",
+        "en": "USSR Council of Ministers and Ministry of Agriculture — establishment of the predecessor institute"
+      },
+      "namedAfter": {
+        "ru": "Сакен Сейфуллин",
+        "kk": "Сәкен Сейфуллин",
+        "en": "Saken Seifullin"
+      },
+      "overview": {
+        "ru": "История КазАТИУ начинается с Акмолинского сельскохозяйственного института. Исследовательская трансформация — более поздний этап, отдельно от основания 1957 года.",
+        "kk": "ҚАТЗУ тарихы Ақмола ауыл шаруашылығы институтынан басталады. Зерттеу трансформациясы —1957 жылғы құрылудан бөлек кейінгі кезең.",
+        "en": "KATRU traces its origins to the Akmola Agricultural Institute. Its research transformation is a later phase, distinct from its 1957 establishment."
+      },
+      "fieldSources": {
+        "foundedYear": {
+          "sourceUrl": "https://kazatu.edu.kz/ru/pages/universitet/o-nas/istoriceskaa-spravka",
+          "sourceTitle": "Историческая справка",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        "founder": {
+          "sourceUrl": "https://kazatu.edu.kz/ru/pages/universitet/o-nas/istoriceskaa-spravka",
+          "sourceTitle": "Историческая справка",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        "namedAfter": {
+          "sourceUrl": "https://bulletinofscience.kazatu.edu.kz/index.php/bulletinofscience/article/download/1997/1436/14895#page=1",
+          "sourceTitle": "КазАТИУ — Вестник науки имени Сакена Сейфуллина, №3 (127),2025",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      },
+      "history": [
+        {
+          "year": 1957,
+          "title": {
+            "ru": "Акмолинский сельскохозяйственный институт",
+            "kk": "Ақмола ауыл шаруашылығы институты",
+            "en": "Akmola Agricultural Institute"
+          },
+          "text": {
+            "ru": "Постановление 3 октября и приказ 9 октября создали институт с тремя исходными факультетами.",
+            "kk": "3 қазан қаулысы және 9 қазан бұйрығы үш бастапқы факультеті бар институт құрды.",
+            "en": "An October 3 resolution and October 9 order established the institute with three original faculties."
+          },
+          "sourceUrl": "https://kazatu.edu.kz/ru/pages/universitet/o-nas/istoriceskaa-spravka",
+          "sourceTitle": "Историческая справка",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 2013,
+          "title": {
+            "ru": "Инициатива исследовательской трансформации",
+            "kk": "Зерттеу трансформациясының бастамасы",
+            "en": "Research-transformation initiative"
+          },
+          "text": {
+            "ru": "23 мая предложено развивать на базе КАТУ международный аграрный исследовательский университет.",
+            "kk": "23 мамырда ҚАТУ базасында халықаралық аграрлық зерттеу университетін дамыту ұсынылды.",
+            "en": "On 23 May, a proposal called for developing an international agricultural research university from KATU."
+          },
+          "sourceUrl": "https://kazatu.edu.kz/ru/pages/universitet/o-nas/istoriceskaa-spravka",
+          "sourceTitle": "Историческая справка",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 2023,
+          "title": {
+            "ru": "Новый исследовательский этап",
+            "kk": "Жаңа зерттеу кезеңі",
+            "en": "New research phase"
+          },
+          "text": {
+            "ru": "Официальная история выделяет этап с 2023 года; далее разработана программа развития 2024–2029.",
+            "kk": "Ресми тарих 2023 жылдан басталатын кезеңді бөледі; кейін 2024–2029 даму бағдарламасы әзірленді.",
+            "en": "The official history identifies a phase from 2023, followed by the 2024–2029 development programme."
+          },
+          "sourceUrl": "https://kazatu.edu.kz/ru/pages/universitet/o-nas/istoriceskaa-spravka",
+          "sourceTitle": "Историческая справка",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "partners": [
+        {
+          "name": "Hochschule Weihenstephan-Triesdorf (HSWT)",
+          "type": "university",
+          "cooperation": {
+            "ru": "Встреча 14 апреля 2026 подтвердила длительное сотрудничество по аграрному образованию, прикладной подготовке и исследованиям; обсуждалось его дальнейшее развитие.",
+            "kk": "2026 жылғы 14 сәуір кездесуі аграрлық білім, қолданбалы даярлық және зерттеудегі ұзақ әріптестікті растады; әрі қарай дамыту талқыланды.",
+            "en": "The 14 April 2026 meeting confirms longstanding cooperation in agricultural education, applied training and research, with further development discussed."
+          },
+          "sourceUrl": "https://kazatu.edu.kz/ru/news/katzu-vajenstefan-trizdorf-koldanbaly-gylymdar-universitetimen-halykaralyk-riptestikti-damytyp-keledi",
+          "sourceTitle": "КАТИУ развивает международное партнёрство с Университетом прикладных наук Вайенштефан-Триздорф",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "name": "AgroParisTech",
+          "type": "university",
+          "cooperation": {
+            "ru": "Указан партнёром совместной программы 6B08105 «Передовая агрономическая наука» в плане 2024–2028. Конкретный текущий приём следует проверять отдельно.",
+            "kk": "2024–2028 жоспарында 6B08105 «Алдыңғы қатарлы агрономиялық ғылым» бірлескен бағдарламасының әріптесі. Ағымдағы қабылдау бөлек тексеріледі.",
+            "en": "Named as partner for the joint 6B08105 Advanced Agronomic Science programme in its 2024–2028 plan. Check the current intake separately."
+          },
+          "sourceUrl": "https://kazatu.edu.kz/ru/facultet/kafedra-zemledelia-i-rastenievodstva",
+          "sourceTitle": "Группа образовательных программ \"Растениеводство\"",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "missing": [
+        {
+          "field": "namedAfter",
+          "note": {
+            "ru": "Имя Сакена Сейфуллина подтверждено названием вуза; отдельный акт и дата присвоения имени здесь не импортированы.",
+            "kk": "Сәкен Сейфуллин есімі ЖОО атауымен расталады; атау беру актісі мен күні мұнда импортталмады.",
+            "en": "The institution’s name confirms Saken Seifullin as namesake; the separate naming act/date was not imported."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kaznu",
+      "foundedYear": 1934,
+      "founder": {
+        "ru": "Совет Народных Комиссаров СССР — постановление об открытии 1933 года",
+        "kk": "КСРО Халық Комиссарлары Кеңесі —1933 жылғы ашу қаулысы",
+        "en": "USSR Council of People’s Commissars — the 1933 opening resolution"
+      },
+      "namedAfter": {
+        "ru": "Абу Наср аль-Фараби",
+        "kk": "Әбу Насыр әл-Фараби",
+        "en": "Abu Nasr al-Farabi"
+      },
+      "overview": {
+        "ru": "КазНУ — многопрофильный университет Алматы. Решение об открытии 1933 года, начало работы 1934 года и исследовательский статус 2022 года различаются.",
+        "kk": "ҚазҰУ — Алматыдағы көпсалалы университет.1933 жылғы ашу шешімі,1934 жылғы жұмыс басталуы және 2022 зерттеу мәртебесі бөлек көрсетілген.",
+        "en": "KazNU is a multidisciplinary Almaty university. The 1933 opening decision,1934 start and 2022 research status are separate milestones."
+      },
+      "fieldSources": {
+        "foundedYear": {
+          "sourceUrl": "https://www.farabi.university/university/about?lang=ru",
+          "sourceTitle": "Казахский национальный университет имени аль-Фараби",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        "founder": {
+          "sourceUrl": "https://farabi.university/storage/files/285148609168d6616ca1ce6451722735_%D0%91%D1%83%D0%BA%D0%BB%D0%B5%D1%82%20%D0%9A%D0%B0%D0%B7%D0%9D%D0%A3%202025.pdf#page=6",
+          "sourceTitle": "КазНУ — буклет FARABI UNIVERSITY2025: история университета",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        "namedAfter": {
+          "sourceUrl": "https://www.farabi.university/university/about?lang=ru",
+          "sourceTitle": "Казахский национальный университет имени аль-Фараби",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      },
+      "history": [
+        {
+          "year": 1933,
+          "title": {
+            "ru": "Решение об открытии",
+            "kk": "Ашу туралы шешім",
+            "en": "Opening decision"
+          },
+          "text": {
+            "ru": "Совнарком СССР принял постановление №2293 об открытии государственного университета.",
+            "kk": "КСРО Халық Комиссарлары Кеңесі мемлекеттік университет ашу туралы №2293 қаулы қабылдады.",
+            "en": "The USSR government adopted resolution 2293 to open the state university."
+          },
+          "sourceUrl": "https://farabi.university/storage/files/285148609168d6616ca1ce6451722735_%D0%91%D1%83%D0%BA%D0%BB%D0%B5%D1%82%20%D0%9A%D0%B0%D0%B7%D0%9D%D0%A3%202025.pdf#page=6",
+          "sourceTitle": "КазНУ — буклет FARABI UNIVERSITY2025: история университета",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 1934,
+          "title": {
+            "ru": "Начало работы",
+            "kk": "Жұмыстың басталуы",
+            "en": "Teaching begins"
+          },
+          "text": {
+            "ru": "Началась подготовка на биологическом и физико-математическом факультетах.",
+            "kk": "Биология және физика-математика факультеттерінде даярлық басталды.",
+            "en": "Teaching began in biology and physics/mathematics."
+          },
+          "sourceUrl": "https://farabi.university/storage/files/285148609168d6616ca1ce6451722735_%D0%91%D1%83%D0%BA%D0%BB%D0%B5%D1%82%20%D0%9A%D0%B0%D0%B7%D0%9D%D0%A3%202025.pdf#page=6",
+          "sourceTitle": "КазНУ — буклет FARABI UNIVERSITY2025: история университета",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 1991,
+          "title": {
+            "ru": "Имя аль-Фараби",
+            "kk": "Әл-Фараби есімі",
+            "en": "Al-Farabi namesake"
+          },
+          "text": {
+            "ru": "23 октября университету присвоено имя Абу Насра аль-Фараби.",
+            "kk": "23 қазанда университетке Әбу Насыр әл-Фараби есімі берілді.",
+            "en": "The university was named after Abu Nasr al-Farabi on 23 October."
+          },
+          "sourceUrl": "https://www.farabi.university/university/about?lang=ru",
+          "sourceTitle": "Казахский национальный университет имени аль-Фараби",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 2022,
+          "title": {
+            "ru": "Исследовательский статус",
+            "kk": "Зерттеу мәртебесі",
+            "en": "Research status"
+          },
+          "text": {
+            "ru": "25 июля Правительство присвоило статус исследовательского университета.",
+            "kk": "25 шілдеде Үкімет зерттеу университеті мәртебесін берді.",
+            "en": "The Government granted research-university status on 25 July."
+          },
+          "sourceUrl": "https://www.farabi.university/university/about?lang=ru",
+          "sourceTitle": "Казахский национальный университет имени аль-Фараби",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "partners": [
+        {
+          "name": "Huawei Technologies Kazakhstan",
+          "type": "company",
+          "cooperation": {
+            "ru": "20 ноября 2026 КазНУ провёл национальный финал Huawei ICT Competition 2026–2027. Подтверждено конкретное образовательное мероприятие, без гарантии трудоустройства.",
+            "kk": "2026 жылғы 20 қарашада ҚазҰУ Huawei ICT Competition 2026–2027 ұлттық финалын өткізді. Нақты білім беру іс-шарасы расталған, жұмысқа орналасу кепілдігі жоқ.",
+            "en": "KazNU hosted the Huawei ICT Competition 2026–2027 national final on 20 November 2026. This verifies an educational activity, without an employment guarantee."
+          },
+          "sourceUrl": "https://www.farabi.university/news/108932?lang=en",
+          "sourceTitle": "KazNU Hosts the Huawei ICT Competition 2026–2027 National Final",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "missing": [
+        {
+          "field": "partners",
+          "note": {
+            "ru": "Приведён подтверждённый пример; это не полный реестр международных соглашений КазНУ.",
+            "kk": "Расталған мысал берілді; бұл ҚазҰУ халықаралық келісімдерінің толық тізімі емес.",
+            "en": "A verified example is provided, not KazNU’s complete international-agreement register."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kbtu",
+      "foundedYear": 2001,
+      "founder": {
+        "ru": "Правительство Республики Казахстан — учреждение АО в 2001 году",
+        "kk": "Қазақстан Республикасының Үкіметі —2001 жылы АҚ құру",
+        "en": "Government of the Republic of Kazakhstan — establishment of the JSC in 2001"
+      },
+      "namedAfter": null,
+      "overview": {
+        "ru": "КБТУ создан как казахстанско-британский образовательный проект. Государственное учреждение университета и последующая смена собственника показаны как разные исторические события.",
+        "kk": "ҚБТУ қазақстандық-британдық білім беру жобасы ретінде құрылды. Мемлекеттің университетті құруы мен кейінгі меншік өзгерісі бөлек тарихи оқиғалар.",
+        "en": "KBTU began as a Kazakh-British education project. Government establishment and later ownership changes are distinct historical events."
+      },
+      "fieldSources": {
+        "foundedYear": {
+          "sourceUrl": "https://kbtu.edu.kz/ru/ob-universitete/history",
+          "sourceTitle": "История",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        "founder": {
+          "sourceUrl": "https://kbtu.edu.kz/ru/ob-universitete/history",
+          "sourceTitle": "История",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        "namedAfter": null
+      },
+      "history": [
+        {
+          "year": 2000,
+          "title": {
+            "ru": "Казахстанско-британские договорённости",
+            "kk": "Қазақстан-Британия уағдаластығы",
+            "en": "Kazakh-British groundwork"
+          },
+          "text": {
+            "ru": "Ноябрьские договорённости и меморандум предшествовали созданию вуза; инициатором идеи назван Нурсултан Назарбаев.",
+            "kk": "Қараша уағдаластығы мен меморандум университет құрылуына негіз болды; идея бастамашысы ретінде Нұрсұлтан Назарбаев аталады.",
+            "en": "November agreements preceded establishment; the history identifies Nursultan Nazarbayev as the initiative’s originator."
+          },
+          "sourceUrl": "https://kbtu.edu.kz/ru/ob-universitete/history",
+          "sourceTitle": "История",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 2001,
+          "title": {
+            "ru": "Учреждение КБТУ",
+            "kk": "ҚБТУ құрылуы",
+            "en": "KBTU established"
+          },
+          "text": {
+            "ru": "3 августа Правительство учредило университет постановлением №1027.",
+            "kk": "3 тамызда Үкімет №1027 қаулымен университет құрды.",
+            "en": "Government resolution 1027 established the university on 3 August."
+          },
+          "sourceUrl": "https://kbtu.edu.kz/ru/ob-universitete/history",
+          "sourceTitle": "История",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 2018,
+          "title": {
+            "ru": "Историческая смена собственника",
+            "kk": "Тарихи меншік өзгерісі",
+            "en": "Historical ownership change"
+          },
+          "text": {
+            "ru": "Пакет акций приобретён общественным «Фондом образования Нурсултана Назарбаева». Это событие 2018 года, не определение первоначального учредителя.",
+            "kk": "Акциялар пакетін «Нұрсұлтан Назарбаевтың білім қоры» қоғамдық қоры сатып алды. Бұл 2018 оқиғасы, бастапқы құрылтайшының анықтамасы емес.",
+            "en": "The Nursultan Nazarbayev Education Foundation acquired the shareholding. This 2018 transaction is distinct from the original founding."
+          },
+          "sourceUrl": "https://kbtu.edu.kz/ru/ob-universitete/history",
+          "sourceTitle": "История",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "partners": [
+        {
+          "name": "University of London",
+          "type": "university",
+          "cooperation": {
+            "ru": "Сообщение 20 декабря 2023 подтверждает сотрудничество с 2005 года и одобрение программы Business and Management; академическое руководство — LSE. Текущий приём проверяется отдельно.",
+            "kk": "2023 жылғы 20 желтоқсан хабарламасы 2005 жылдан ынтымақтастықты және Business and Management бағдарламасының мақұлдануын растайды; академиялық жетекшілік — LSE. Қазіргі қабылдауды бөлек тексеріңіз.",
+            "en": "A20 December 2023 report confirms collaboration since 2005 and approval of Business and Management, with LSE academic direction. Verify current admission separately."
+          },
+          "sourceUrl": "https://kbtu.edu.kz/en/news/4028-kbtu-business-school-to-open-a-double-degree-program-with-the-university-of-london",
+          "sourceTitle": "KBTU BUSINESS SCHOOL TO OPEN A DOUBLE DEGREE PROGRAM WITH THE UNIVERSITY OF LONDON",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "missing": [
+        {
+          "field": "namedAfter",
+          "note": {
+            "ru": "Посвящение названия конкретному человеку не подтверждено.",
+            "kk": "Атаудың нақты адамға арналуы расталмады.",
+            "en": "No personal namesake was confirmed."
+          }
+        },
+        {
+          "field": "partners",
+          "note": {
+            "ru": "Источник программы датирован 2023 годом; не выдан за действующий открытый конкурс 2026 года.",
+            "kk": "Бағдарлама дерегі 2023 жылға жатады;2026 жылғы ашық конкурс ретінде берілмейді.",
+            "en": "The programme source is dated 2023 and is not presented as an active 2026 call."
+          }
+        }
+      ]
+    },
+    {
+      "id": "abau",
+      "foundedYear": 1928,
+      "founder": null,
+      "namedAfter": {
+        "ru": "Абай",
+        "kk": "Абай",
+        "en": "Abai"
+      },
+      "overview": {
+        "ru": "Университет Абая начал работу как Казахский государственный университет с педагогической подготовкой. Поздние изменения названия и статуса не меняют исходный год 1928.",
+        "kk": "Абай университеті педагогикалық даярлығы бар Қазақ мемлекеттік университеті ретінде ашылды. Кейінгі атау мен мәртебе өзгерістері бастапқы 1928 жылды өзгертпейді.",
+        "en": "Abai University began as the Kazakh State University with teacher education. Later name and status changes do not replace its 1928 founding year."
+      },
+      "fieldSources": {
+        "foundedYear": {
+          "sourceUrl": "https://www.abai.university/ru/about-us/istoriia/istoriia-1UOr5",
+          "sourceTitle": "История становления и развития первого вуза Казахстана – КазНПУ им. Абая | Abai University",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        "founder": null,
+        "namedAfter": {
+          "sourceUrl": "https://www.abai.university/ru/about-us/istoriia/istoriia-1UOr5",
+          "sourceTitle": "История становления и развития первого вуза Казахстана – КазНПУ им. Абая | Abai University",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      },
+      "history": [
+        {
+          "year": 1928,
+          "title": {
+            "ru": "Открытие в Алматы",
+            "kk": "Алматыда ашылуы",
+            "en": "Opening in Almaty"
+          },
+          "text": {
+            "ru": "1 октября начал работу Казахский государственный университет — историческая основа современного вуза.",
+            "kk": "1 қазанда Қазақ мемлекеттік университеті ашылды — қазіргі ЖОО-ның тарихи негізі.",
+            "en": "The Kazakh State University opened on 1 October, forming today’s institution’s historical foundation."
+          },
+          "sourceUrl": "https://abai.university/en/news/1892-s-dnem-rozdeniia-kaznpu",
+          "sourceTitle": "С днём рождения, КазНПУ!",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 1930,
+          "title": {
+            "ru": "Педагогический институт",
+            "kk": "Педагогикалық институт",
+            "en": "Pedagogical institute"
+          },
+          "text": {
+            "ru": "Вуз преобразован в Казахский государственный педагогический институт.",
+            "kk": "ЖОО Қазақ мемлекеттік педагогикалық институты болып қайта құрылды.",
+            "en": "The institution became the Kazakh State Pedagogical Institute."
+          },
+          "sourceUrl": "https://www.abai.university/ru/about-us/istoriia/istoriia-1UOr5",
+          "sourceTitle": "История становления и развития первого вуза Казахстана – КазНПУ им. Абая | Abai University",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 1935,
+          "title": {
+            "ru": "Присвоение имени Абая",
+            "kk": "Абай есімінің берілуі",
+            "en": "Named after Abai"
+          },
+          "text": {
+            "ru": "Институт получил имя Абая — отдельная веха после основания.",
+            "kk": "Институтқа Абай есімі берілді — құрылудан кейінгі бөлек кезең.",
+            "en": "The institute was named after Abai, a milestone after its establishment."
+          },
+          "sourceUrl": "https://www.abai.university/ru/about-us/istoriia/istoriia-1UOr5",
+          "sourceTitle": "История становления и развития первого вуза Казахстана – КазНПУ им. Абая | Abai University",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 2003,
+          "title": {
+            "ru": "Национальный статус",
+            "kk": "Ұлттық мәртебе",
+            "en": "National status"
+          },
+          "text": {
+            "ru": "Указом №1201 закреплены национальный статус и соответствующее название университета.",
+            "kk": "№1201 жарлықпен ұлттық мәртебе мен университеттің тиісті атауы бекітілді.",
+            "en": "Decree 1201 established national status and the corresponding university name."
+          },
+          "sourceUrl": "https://www.abai.university/ru/about-us/istoriia/istoriia-1UOr5",
+          "sourceTitle": "История становления и развития первого вуза Казахстана – КазНПУ им. Абая | Abai University",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "partners": [
+        {
+          "name": "Université de Lorraine",
+          "type": "university",
+          "cooperation": {
+            "ru": "На встрече 9 октября 2026 обсуждалось развитие филиала и совместных инициатив; подписано письмо о намерениях. Запуск каждой программы требует отдельного подтверждения.",
+            "kk": "2026 жылғы 9 қазанда филиал мен бірлескен бастамаларды дамыту талқыланып, ниет хаты жасалды. Әр бағдарламаның іске қосылуы бөлек расталуы керек.",
+            "en": "The 9 October 2026 meeting concerned the branch and joint initiatives and produced a letter of intent. Each programme’s launch requires separate confirmation."
+          },
+          "sourceUrl": "https://abai.university/ru/news/1968-strategiceskoe-partnerstvo-s-universitetami-francii-ukrepliaetsia",
+          "sourceTitle": "СТРАТЕГИЧЕСКОЕ ПАРТНЁРСТВО С УНИВЕРСИТЕТАМИ ФРАНЦИИ УКРЕПЛЯЕТСЯ",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "name": "Université de Reims Champagne-Ardenne",
+          "type": "university",
+          "cooperation": {
+            "ru": "Участвует в четырёхстороннем письме о намерениях 2026 года по развитию французского академического сотрудничества. Это не гарантия студенту обменного места.",
+            "kk": "2026 жылғы француз академиялық ынтымақтастығын дамыту төртжақты ниет хатына қатысады. Бұл студентке алмасу орнының кепілдігі емес.",
+            "en": "A signatory to the 2026 four-university letter of intent on French academic cooperation. This does not guarantee an exchange place."
+          },
+          "sourceUrl": "https://abai.university/ru/news/1968-strategiceskoe-partnerstvo-s-universitetami-francii-ukrepliaetsia",
+          "sourceTitle": "СТРАТЕГИЧЕСКОЕ ПАРТНЁРСТВО С УНИВЕРСИТЕТАМИ ФРАНЦИИ УКРЕПЛЯЕТСЯ",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "missing": [
+        {
+          "field": "founder",
+          "note": {
+            "ru": "Источник называет деятелей у истоков вуза, но не устанавливает единственного юридического учредителя. Первый ректор не записан как основатель.",
+            "kk": "Дерек ЖОО бастауындағы қайраткерлерді атайды, бірақ жалғыз заңды құрылтайшыны белгілемейді. Бірінші ректор негізін қалаушы деп жазылмады.",
+            "en": "Sources identify contributors to the institution’s creation, without establishing a sole legal founder. The first rector is not labelled founder."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sdu",
+      "foundedYear": 1996,
+      "founder": null,
+      "namedAfter": {
+        "ru": "Сулейман Демирель — историческое название до ребрендинга SDU University",
+        "kk": "Сүлейман Демирел — SDU University ребрендингіне дейінгі тарихи атау",
+        "en": "Süleyman Demirel — the historical name before SDU University rebranding"
+      },
+      "overview": {
+        "ru": "SDU возник как казахстанско-турецкий проект. Современный кампус расположен в Каскелене; каталог объединяет его с алматинским регионом, не меняя фактический город.",
+        "kk": "SDU қазақстандық-түркиялық жоба ретінде пайда болды. Қазіргі кампус Қаскелеңде; каталог оны Алматы өңірімен біріктіреді, нақты қаланы өзгертпейді.",
+        "en": "SDU began as a Kazakh-Turkish project. Its current campus is in Kaskelen; the catalogue’s Almaty regional grouping does not change that location."
+      },
+      "fieldSources": {
+        "foundedYear": {
+          "sourceUrl": "https://sdu.edu.kz/en/about-us-3/1000/",
+          "sourceTitle": "About us - SDU University",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        "founder": null,
+        "namedAfter": {
+          "sourceUrl": "https://sdu.edu.kz/why/",
+          "sourceTitle": "why - SDU University",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      },
+      "history": [
+        {
+          "year": 1996,
+          "title": {
+            "ru": "Открытие университета",
+            "kk": "Университеттің ашылуы",
+            "en": "University opens"
+          },
+          "text": {
+            "ru": "Казахстанско-турецкий проект открылся с участием Нурсултана Назарбаева и Сулеймана Демиреля.",
+            "kk": "Қазақстандық-түркиялық жоба Нұрсұлтан Назарбаев пен Сүлейман Демирелдің қатысуымен ашылды.",
+            "en": "The Kazakh-Turkish initiative opened with Nursultan Nazarbayev and Süleyman Demirel participating."
+          },
+          "sourceUrl": "https://sdu.edu.kz/why/",
+          "sourceTitle": "why - SDU University",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 2011,
+          "title": {
+            "ru": "Новый кампус",
+            "kk": "Жаңа кампус",
+            "en": "New campus"
+          },
+          "text": {
+            "ru": "Официальная хронология фиксирует открытие нового кампуса.",
+            "kk": "Ресми хронология жаңа кампустың ашылуын тіркейді.",
+            "en": "The official timeline records the new campus opening."
+          },
+          "sourceUrl": "https://sdu.edu.kz/en/about-us-3/1000/",
+          "sourceTitle": "About us - SDU University",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 2023,
+          "title": {
+            "ru": "Ребрендинг SDU University",
+            "kk": "SDU University ребрендингі",
+            "en": "SDU University rebranding"
+          },
+          "text": {
+            "ru": "Хронология отмечает ребрендинг и открытие культурно-спортивного комплекса SDU Life.",
+            "kk": "Хронология ребрендинг пен SDU Life мәдени-спорт кешенінің ашылуын көрсетеді.",
+            "en": "The timeline records rebranding and the opening of the SDU Life cultural/sports complex."
+          },
+          "sourceUrl": "https://sdu.edu.kz/en/about-us-3/1000/",
+          "sourceTitle": "About us - SDU University",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "partners": [
+        {
+          "name": "New Jersey Institute of Technology (NJIT)",
+          "type": "university",
+          "cooperation": {
+            "ru": "В 2026 подписан меморандум; программа 1+1 обсуждается как первая совместная инициатива. Набор и выдача двух дипломов не объявляются гарантированными.",
+            "kk": "2026 жылы меморандум жасалды;1+1 бағдарламасы алғашқы бірлескен бастама ретінде талқылануда. Қабылдау мен қос диплом кепілдендірілмейді.",
+            "en": "A 2026 memorandum identifies a1+1 programme as a proposed first initiative. Admission and dual degrees are not treated as guaranteed."
+          },
+          "sourceUrl": "https://sdu.edu.kz/en/sdu-university-and-new-jersey-institute-of-technology-sign-memorandum-of-cooperation/",
+          "sourceTitle": "SDU University and New Jersey Institute of Technology Sign Memorandum of Cooperation - SDU University",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "name": "IDP IELTS Kazakhstan",
+          "type": "organization",
+          "cooperation": {
+            "ru": "16 апреля 2026 открыт компьютерный IELTS-центр в Каскелене и подписано соглашение с SDU Extension Center. Это экзаменационное сотрудничество.",
+            "kk": "2026 жылғы 16 сәуірде Қаскелеңде компьютерлік IELTS орталығы ашылып, SDU Extension Center-мен келісім жасалды. Бұл емтихан әріптестігі.",
+            "en": "A computer IELTS centre opened in Kaskelen on 16 April 2026, with an SDU Extension Center agreement. This is an examination partnership."
+          },
+          "sourceUrl": "https://sdu.edu.kz/en/ielts-on-computer-test-center-begins-operations-at-sdu-university/",
+          "sourceTitle": "IELTS on Computer Test Center Begins Operations at SDU University - SDU University",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "name": "Pacific Asian Society (PAS)",
+          "type": "organization",
+          "cooperation": {
+            "ru": "15 января 2026 подписано соглашение; проведён совместный языковой лагерь DemAll. Это подтверждённое образовательное и культурное взаимодействие.",
+            "kk": "2026 жылғы 15 қаңтарда келісім жасалды; DemAll тіл лагері өткізілді. Нақты білім және мәдени өзара іс-қимыл расталған.",
+            "en": "A15 January 2026 agreement and the joint DemAll language camp document educational and cultural cooperation."
+          },
+          "sourceUrl": "https://sdu.edu.kz/en/sdu-university-and-pacific-asian-society-hold-an-official-meeting-to-strengthen-cooperation/",
+          "sourceTitle": "SDU University and Pacific Asian Society Hold an Official Meeting to Strengthen Cooperation - SDU University",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "missing": [
+        {
+          "field": "founder",
+          "note": {
+            "ru": "Участие президентов в открытии не определяет юридического учредителя; его имя в проверенных источниках не установлено.",
+            "kk": "Президенттердің ашылуға қатысуы заңды құрылтайшыны анықтамайды; тексерілген деректерде ол белгіленбеді.",
+            "en": "Presidential participation in the opening does not identify a legal founder; none was established in the reviewed sources."
+          }
+        }
+      ]
+    },
+    {
+      "id": "auezov",
+      "foundedYear": 1943,
+      "founder": {
+        "ru": "Совет Народных Комиссаров СССР — создание технологического института-предшественника",
+        "kk": "КСРО Халық Комиссарлары Кеңесі — ізашар технологиялық институтты құру",
+        "en": "USSR Council of People’s Commissars — establishment of the predecessor technological institute"
+      },
+      "namedAfter": {
+        "ru": "Мухтар Ауэзов",
+        "kk": "Мұхтар Әуезов",
+        "en": "Mukhtar Auezov"
+      },
+      "overview": {
+        "ru": "История Auezov University отсчитывается от технологического института 1943 года. Объединение технического и гуманитарного университетов 1998 года выделено отдельно.",
+        "kk": "Auezov University тарихы 1943 жылғы технологиялық институттан басталады.1998 жылғы техникалық және гуманитарлық университеттердің бірігуі бөлек көрсетілген.",
+        "en": "Auezov University traces its history to the 1943 technological institute. The 1998 merger of technical and humanities universities is recorded separately."
+      },
+      "fieldSources": {
+        "foundedYear": {
+          "sourceUrl": "https://auezov.edu.kz/history.html",
+          "sourceTitle": "История университета — Auezov University",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        "founder": {
+          "sourceUrl": "https://auezov.edu.kz/history.html",
+          "sourceTitle": "История университета — Auezov University",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        "namedAfter": {
+          "sourceUrl": "https://auezov.edu.kz/news/14890",
+          "sourceTitle": "Ауэзов университет и ТОО «Daryn.Online» подписали меморандум о сотрудничестве — Auezov University",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      },
+      "history": [
+        {
+          "year": 1943,
+          "title": {
+            "ru": "Технологический предшественник",
+            "kk": "Технологиялық ізашар",
+            "en": "Technological predecessor"
+          },
+          "text": {
+            "ru": "19 июня учреждён институт технологии строительных материалов в Чимкенте.",
+            "kk": "19 маусымда Шымкентте құрылыс материалдары технологиясы институты құрылды.",
+            "en": "An institute of construction-materials technology was established in Chimkent on 19 June."
+          },
+          "sourceUrl": "https://auezov.edu.kz/history.html",
+          "sourceTitle": "История университета — Auezov University",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 1958,
+          "title": {
+            "ru": "Джамбулский филиал",
+            "kk": "Жамбыл филиалы",
+            "en": "Dzhambul branch"
+          },
+          "text": {
+            "ru": "В Джамбуле открыт вечерний филиал Казахского технологического института.",
+            "kk": "Жамбылда Қазақ технологиялық институтының кешкі филиалы ашылды.",
+            "en": "An evening branch of the Kazakh Technological Institute opened in Dzhambul."
+          },
+          "sourceUrl": "https://auezov.edu.kz/history.html",
+          "sourceTitle": "История университета — Auezov University",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 1998,
+          "title": {
+            "ru": "Объединение двух университетов",
+            "kk": "Екі университеттің бірігуі",
+            "en": "Merger of two universities"
+          },
+          "text": {
+            "ru": "Постановление №256 объединило технический и гуманитарный университеты в ЮКГУ имени М.Ауэзова.",
+            "kk": "№256 қаулы техникалық және гуманитарлық университеттерді М.Әуезов атындағы ОҚМУ-ға біріктірді.",
+            "en": "Resolution 256 merged the technical and humanities universities into M.Auezov South Kazakhstan State University."
+          },
+          "sourceUrl": "https://auezov.edu.kz/history.html",
+          "sourceTitle": "История университета — Auezov University",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "partners": [
+        {
+          "name": "Daryn.Online",
+          "type": "company",
+          "cooperation": {
+            "ru": "31 октября 2026 сообщено о меморандуме по профориентации и подготовке абитуриентов. Это подтверждение соглашения, не гарантированного результата ЕНТ.",
+            "kk": "2026 жылғы 31 қазанда кәсіби бағдар мен талапкерлер даярлау меморандумы хабарланды. Бұл ҰБТ нәтижесінің кепілдігі емес.",
+            "en": "An October 31, 2026 memorandum concerns career guidance and applicant preparation. It does not guarantee UNT results."
+          },
+          "sourceUrl": "https://auezov.edu.kz/news/14890",
+          "sourceTitle": "Ауэзов университет и ТОО «Daryn.Online» подписали меморандум о сотрудничестве — Auezov University",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "name": "Департамент Агентства РК по делам государственной службы по городу Шымкент",
+          "type": "organization",
+          "cooperation": {
+            "ru": "18 июня 2026 оформлен меморандум по антикоррупционной культуре и академической честности; совместные лекции входят в планы соглашения.",
+            "kk": "2026 жылғы 18 маусымда сыбайлас жемқорлыққа қарсы мәдениет пен академиялық адалдық меморандумы жасалды; бірлескен дәрістер жоспарланған.",
+            "en": "A June 18, 2026 memorandum concerns anti-corruption culture and academic integrity, with joint lectures among its plans."
+          },
+          "sourceUrl": "https://next.auezov.edu.kz/news/15277",
+          "sourceTitle": "Университет имени М. Ауэзова и агентство по делам государственной службы подписали меморандум — Auezov University",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "missing": [
+        {
+          "field": "founder",
+          "note": {
+            "ru": "Указанный государственный орган относится к институту 1943 года; юридический учредитель организации после реорганизаций отдельно не установлен.",
+            "kk": "Көрсетілген мемлекеттік орган 1943 институтына қатысты; қайта ұйымдастырудан кейінгі заңды құрылтайшы бөлек анықталмады.",
+            "en": "The named state body concerns the 1943 institute; the post-reorganization entity’s legal founder was not separately established."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shymkent-university",
+      "foundedYear": 2001,
+      "founder": null,
+      "namedAfter": null,
+      "overview": {
+        "ru": "Шымкентский университет — многопрофильный вуз, ведущий историю с 2001 года. Современная официальная историческая страница подтверждает этот год, без подмены другим вузом города.",
+        "kk": "Шымкент университеті — тарихын 2001 жылдан бастайтын көпсалалы ЖОО. Қазіргі ресми тарих беті осы жылды растайды; қаланың басқа ЖОО-сымен алмастырылмайды.",
+        "en": "Shymkent University is a multidisciplinary institution established in 2001, as confirmed by its current official history page. It is not conflated with another city institution."
+      },
+      "fieldSources": {
+        "foundedYear": {
+          "sourceUrl": "https://univershu.edu.kz/ru/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F/%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F-%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82%D0%B0",
+          "sourceTitle": "История университета",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        "founder": null,
+        "namedAfter": null
+      },
+      "history": [
+        {
+          "year": 2001,
+          "title": {
+            "ru": "Создание университета",
+            "kk": "Университеттің құрылуы",
+            "en": "University established"
+          },
+          "text": {
+            "ru": "Официальная история указывает 2001 год как начало университета.",
+            "kk": "Ресми тарих университеттің басталуын 2001 жылмен белгілейді.",
+            "en": "The official history identifies 2001 as the university’s establishment."
+          },
+          "sourceUrl": "https://univershu.edu.kz/ru/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F/%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F-%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82%D0%B0",
+          "sourceTitle": "История университета",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 2026,
+          "title": {
+            "ru": "Сотрудничество с Батуми",
+            "kk": "Батумимен ынтымақтастық",
+            "en": "Batumi cooperation"
+          },
+          "text": {
+            "ru": "В октябре подписано двустороннее соглашение о научно-образовательном сотрудничестве.",
+            "kk": "Қазанда ғылыми-білім ынтымақтастығы туралы екіжақты келісім жасалды.",
+            "en": "A bilateral academic and research cooperation agreement was signed in October."
+          },
+          "sourceUrl": "https://univershu.edu.kz/ru/novosti-i-ob-yavleniya-universiteta/2553-%D1%88%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82%D1%81%D0%BA%D0%B8%D0%B9-%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82-%D0%B8-%D0%B1%D0%B0%D1%82%D1%83%D0%BC%D1%81%D0%BA%D0%B8%D0%B9-%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9-%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82-%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D0%B0%D0%BB%D0%B8-%D1%81%D0%BE%D0%B3%D0%BB%D0%B0%D1%88%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BE-%D0%BC%D0%B5%D0%B6%D0%B4%D1%83%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%BE%D0%BC-%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%B5",
+          "sourceTitle": "Шымкентский университет и Батумский государственный университет подписали соглашение о международном сотрудничестве",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "partners": [
+        {
+          "name": "Batumi Shota Rustaveli State University",
+          "type": "university",
+          "cooperation": {
+            "ru": "Во время визита 19–22 октября 2026 подписано соглашение по мобильности, исследованиям и совместным мероприятиям. Отдельные конкурсы и квоты не приведены.",
+            "kk": "2026 жылғы 19–22 қазан сапарында ұтқырлық, зерттеу және бірлескен іс-шаралар келісімі жасалды. Бөлек конкурс пен квота көрсетілмеген.",
+            "en": "The 19–22 October 2026 visit produced an agreement on mobility, research and joint events. Separate calls and quotas are not specified."
+          },
+          "sourceUrl": "https://univershu.edu.kz/ru/novosti-i-ob-yavleniya-universiteta/2553-%D1%88%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82%D1%81%D0%BA%D0%B8%D0%B9-%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82-%D0%B8-%D0%B1%D0%B0%D1%82%D1%83%D0%BC%D1%81%D0%BA%D0%B8%D0%B9-%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9-%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82-%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D0%B0%D0%BB%D0%B8-%D1%81%D0%BE%D0%B3%D0%BB%D0%B0%D1%88%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BE-%D0%BC%D0%B5%D0%B6%D0%B4%D1%83%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%BE%D0%BC-%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%B5",
+          "sourceTitle": "Шымкентский университет и Батумский государственный университет подписали соглашение о международном сотрудничестве",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "name": "Istanbul Gelişim University",
+          "type": "university",
+          "cooperation": {
+            "ru": "27 апреля 2026 подписано соглашение о совместной программе «Физическая культура и спорт»; детали индивидуального участия следует проверять отдельно.",
+            "kk": "2026 жылғы 27 сәуірде «Дене шынықтыру және спорт» бірлескен бағдарламасы келісімі жасалды; жеке қатысу шарттары бөлек тексеріледі.",
+            "en": "An April 27, 2026 agreement concerns a joint Physical Education and Sports programme. Confirm individual participation conditions separately."
+          },
+          "sourceUrl": "https://univershu.edu.kz/ru/novosti-i-ob-yavleniya-universiteta/2374-%D1%88%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82%D1%81%D0%BA%D0%B8%D0%B9-%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82-%D0%B8-%D1%81%D1%82%D0%B0%D0%BC%D0%B1%D1%83%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B9-%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82-%D0%B3%D0%B5%D0%BB%D0%B8%D1%88%D0%B8%D0%BC-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D0%BB%D0%B8-%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D1%91%D1%80%D1%81%D1%82%D0%B2%D0%BE",
+          "sourceTitle": "Шымкентский университет и Стамбульский университет Гелишим установили стратегическое партнёрство.",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "missing": [
+        {
+          "field": "founder",
+          "note": {
+            "ru": "Юридический учредитель или подтверждённый персональный основатель в прочитанных официальных страницах не указан.",
+            "kk": "Оқылған ресми беттерде заңды құрылтайшы не расталған жеке негізін қалаушы көрсетілмеген.",
+            "en": "The reviewed official pages do not identify a legal or verified individual founder."
+          }
+        },
+        {
+          "field": "namedAfter",
+          "note": {
+            "ru": "Именование в честь человека не установлено.",
+            "kk": "Нақты адам құрметіне атау анықталмады.",
+            "en": "A personal namesake was not established."
+          }
+        }
+      ]
+    },
+    {
+      "id": "miras",
+      "foundedYear": 1997,
+      "founder": null,
+      "namedAfter": null,
+      "overview": {
+        "ru": "«Мирас» возник на базе научно-учебного центра, связанного с МКТУ имени А.Ясави. Создание центра 1996 года и университета 1997 года — разные события.",
+        "kk": "«Мирас» А.Ясауи атындағы ХҚТУ-мен байланысты ғылыми-оқу орталығы негізінде пайда болды.1996 орталық пен 1997 университеттің құрылуы — бөлек оқиғалар.",
+        "en": "Miras developed from an academic centre associated with A.Yassawi International Kazakh-Turkish University. The centre’s 1996 establishment and university’s 1997 foundation are distinct."
+      },
+      "fieldSources": {
+        "foundedYear": {
+          "sourceUrl": "https://www.miras.edu.kz/university/index.php/ru/about-ru/history-ru",
+          "sourceTitle": "www.miras.edu.kz",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        "founder": null,
+        "namedAfter": null
+      },
+      "history": [
+        {
+          "year": 1996,
+          "title": {
+            "ru": "Научно-учебный предшественник",
+            "kk": "Ғылыми-оқу ізашары",
+            "en": "Academic predecessor"
+          },
+          "text": {
+            "ru": "В августе создан научно-учебный центр МКТУ имени А.Ясави; это ещё не университет «Мирас».",
+            "kk": "Тамызда А.Ясауи атындағы ХҚТУ ғылыми-оқу орталығы құрылды; бұл әлі «Мирас» университеті емес.",
+            "en": "An A.Yassawi university academic centre was created in August, before Miras itself."
+          },
+          "sourceUrl": "https://www.miras.edu.kz/university/index.php/ru/about-ru/history-ru",
+          "sourceTitle": "www.miras.edu.kz",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "year": 1997,
+          "title": {
+            "ru": "Создание университета «Мирас»",
+            "kk": "«Мирас» университетінің құрылуы",
+            "en": "Miras University established"
+          },
+          "text": {
+            "ru": "В мае на базе центра образован университет «Мирас».",
+            "kk": "Мамырда орталық негізінде «Мирас» университеті құрылды.",
+            "en": "Miras University was established from the centre in May."
+          },
+          "sourceUrl": "https://www.miras.edu.kz/university/index.php/ru/about-ru/history-ru",
+          "sourceTitle": "www.miras.edu.kz",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "partners": [
+        {
+          "name": "Kyrgyz State University named after I.Arabaev",
+          "type": "university",
+          "cooperation": {
+            "ru": "Назван в официальном перечне зарубежных партнёров академической мобильности. Дата соглашения, текущие места и финансирование не опубликованы в этой таблице.",
+            "kk": "Академиялық ұтқырлықтың ресми шетелдік әріптестер тізімінде бар. Келісім күні, қазіргі орындар мен қаржыландыру бұл кестеде жарияланбаған.",
+            "en": "Listed as a foreign academic-mobility partner. The table does not provide the agreement date, current places or funding."
+          },
+          "sourceUrl": "https://www.miras.edu.kz/university/index.php/ru/struktura/international-ru",
+          "sourceTitle": "www.miras.edu.kz",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        },
+        {
+          "name": "Gazi University",
+          "type": "university",
+          "cooperation": {
+            "ru": "Указан в официальной таблице партнёров «Мирас». Список подтверждает институциональную связь, но не наличие открытого конкурса сейчас.",
+            "kk": "«Мирас» ресми әріптестер кестесінде көрсетілген. Тізім ұйымдар байланысын растайды, бірақ қазір ашық конкурс барын білдірмейді.",
+            "en": "Named in Miras’s official partner table. This documents an institutional link, not an active open call."
+          },
+          "sourceUrl": "https://www.miras.edu.kz/university/index.php/ru/struktura/international-ru",
+          "sourceTitle": "www.miras.edu.kz",
+          "checkedAt": "2026-12-02",
+          "verified": true
+        }
+      ],
+      "missing": [
+        {
+          "field": "founder",
+          "note": {
+            "ru": "История подтверждает организацию-предшественника, но не называет юридического учредителя университета; предшественник не подменён учредителем.",
+            "kk": "Тарих ізашар ұйымды растайды, бірақ университеттің заңды құрылтайшысын атамайды; ізашар құрылтайшымен алмастырылмады.",
+            "en": "The history identifies a predecessor organization, not the university’s legal founder; these roles are not conflated."
+          }
+        },
+        {
+          "field": "namedAfter",
+          "note": {
+            "ru": "Посвящение названия конкретному человеку не подтверждено.",
+            "kk": "Атаудың нақты адамға арналуы расталмады.",
+            "en": "No personal namesake was confirmed."
+          }
+        },
+        {
+          "field": "partners",
+          "note": {
+            "ru": "Официальная таблица не датирована; актуальность квот и договоров необходимо уточнять в отделе международного сотрудничества.",
+            "kk": "Ресми кесте даталанбаған; квота мен шарттың өзектілігін халықаралық ынтымақтастық бөлімінен нақтылау керек.",
+            "en": "The official table is undated; confirm current quotas and agreements with the international cooperation office."
+          }
+        }
+      ]
+    }
+  ]
+}
