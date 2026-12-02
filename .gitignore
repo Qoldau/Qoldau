@@ -1,0 +1,14 @@
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+__pycache__/
+.pytest_cache/
+*.pyc
+data/chat_log.csv
+data/collected_questions.csv
+data/feedback.csv
+work/
